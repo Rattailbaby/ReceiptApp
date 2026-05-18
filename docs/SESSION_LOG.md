@@ -1,5 +1,10 @@
 # SESSION LOG
 
+## 2026-05-18 — ARIA web: graph layout optimized (edge crossings 194 -> 13)
+
+- `docs/aria/web/ARIA_GRAPH.json` — deduped a redundant `git_web<->archaeology_nav` edge (both directions, same type) — edge count 48 -> 47. Then ran a simulated-annealing layout optimizer over `fixed_position` only: edge crossings cut from 194 to 13 (93.3% reduction), 0 node overlaps. Thesis stayed fixed at center; category cohesion, related-node closeness, and the START HERE path kept as soft constraints. Avg node drift 96px. Category zone spread loosened 142px -> 159px — an unavoidable structural tradeoff, since tight category clustering is itself a major cause of crossings.
+- Positions only — no labels, meanings, glossary, paths, edges, or node content changed; `ARIA_WEB.html` untouched (the renderer fetches the new coordinates). Confirmed working on the live Pages URL — the graph reads as a followable map rather than a tangled net.
+
 ## 2026-05-16 — ARIA web: glossary panel
 
 - `docs/aria/web/ARIA_WEB.html` — added a "glossary" button to the top bar that opens an overlay listing the 17 `words_to_know` term definitions from `ARIA_GRAPH.json`. Fully data-driven from the canonical file; additive only — graph, layout, zones, START HERE, drag, hover, panels untouched. First feature to consume the post-cutover canonical pipeline. Confirmed working on the live Pages URL.
