@@ -138,6 +138,8 @@ input::placeholder{color:#ffffff22}
     <div id="pc"></div>
     <div id="pt"></div>
     <div class="pfe" id="pem" style="display:none"></div>
+    <div id="pwcc-w" style="display:none"><div class="pfl">WHY CALEB CARED</div><div class="pfv" id="pwcc"></div></div>
+    <div id="prex-w" style="display:none"><div class="pfl">REAL EXAMPLE</div><div class="pfv" id="prex"></div></div>
     <div class="pfl">PLAIN MEANING</div><div class="pfv" id="ppm"></div>
     <div class="pfl">WHY IT EXISTS</div><div class="pfv" id="pwy"></div>
     <div class="pfl">CAME FROM</div><div class="pfv" id="pcf"></div>
@@ -171,6 +173,8 @@ function showPanel(nd){
   document.getElementById('pc').style.color=col;document.getElementById('pc').textContent=nd.cat.toUpperCase()+' · '+{shipped:'● SHIPPED',designed:'◎ DESIGNED',idea:'○ IDEA'}[nd.bs];
   document.getElementById('pt').textContent=nd.lb;
   const em=document.getElementById('pem');if(nd.em){em.textContent=nd.em;em.style.display='block';}else em.style.display='none';
+  const wccW=document.getElementById('pwcc-w');if(nd.wcc){document.getElementById('pwcc').textContent=nd.wcc;wccW.style.display='block';}else wccW.style.display='none';
+  const rexW=document.getElementById('prex-w');if(nd.rex){document.getElementById('prex').textContent=nd.rex;rexW.style.display='block';}else rexW.style.display='none';
   document.getElementById('ppm').textContent=nd.pm;document.getElementById('pwy').textContent=nd.wy;document.getElementById('pcf').textContent=nd.cf;document.getElementById('pbs').innerHTML=bsLabel(nd.bs);
   const conn=getConn(nd.id);const cl=document.getElementById('pcl2');cl.innerHTML='';
   document.getElementById('pconns').textContent='CONNECTED TO ('+conn.length+')';
@@ -277,7 +281,7 @@ function showLoadError(){
 fetch('./ARIA_GRAPH.json')
   .then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json();})
   .then(j=>{
-    N=j.nodes.map(n=>({id:n.id,short:n.short,lb:n.label,cat:n.category,x:n.fixed_position.x,y:n.fixed_position.y,start:!!n.start_node,bs:n.build_status,pm:n.plain_meaning,wy:n.why_it_exists,em:n.emergence,cf:n.came_from,sw:n.saved_where}));
+    N=j.nodes.map(n=>({id:n.id,short:n.short,lb:n.label,cat:n.category,x:n.fixed_position.x,y:n.fixed_position.y,start:!!n.start_node,bs:n.build_status,pm:n.plain_meaning,wy:n.why_it_exists,em:n.emergence,cf:n.came_from,sw:n.saved_where,wcc:n.why_caleb_cared,rex:n.real_example}));
     E=j.edges.map(e=>({f:e.from,t:e.to,col:e.type==='collision'}));
     PATHS=j.start_paths;
     GLOSSARY=j.words_to_know||[];
