@@ -64,7 +64,8 @@ the card shows the same type word in the same color. Confirmed working.
 ### Graph currentization / rebuild
 - Goal: bring ARIA_GRAPH.json current — add the ~12 post-2026-05-15 concepts as nodes and wire their edges to existing nodes, so the web shows ARIA's real evolution instead of a frozen 2026-05-15 snapshot.
 - Why it matters: the graph froze at 29 nodes; it no longer represents the project (selection-under-abundance, relationship meaning, concept governance, personal overlays are all missing).
-- File scope: docs/aria/web/ARIA_GRAPH.json (data). Spec: docs/aria/web/GRAPH_REBUILD_SPEC.md (the 12 nodes + connections). Narrative: docs/aria/ARIA_REAL_STORY.md.
+- File scope: docs/aria/web/ARIA_GRAPH.json (data). Triaged spec: docs/aria/web/GRAPH_REBUILD_SPEC.md (the cleaner 12 nodes + connections). Raw candidate pool (~60, needs triage): docs/aria/web/GRAPH_CURRENTIZATION_NOTES.md. Narrative: docs/aria/ARIA_REAL_STORY.md.
+- First sub-step: triage the candidate pool — promote / merge / glossary-only / defer / discard — before any node is added.
 - Approach (GPT's rule): add concepts GRADUALLY, not all 12 at once; preserve uncertainty; the graph should show the response chain, not just 12 new bubbles. Multi-step — scope into its own thread when ready.
 - Status: DEFERRED — sourced and ready; needs scoping into steps before it runs.
 
