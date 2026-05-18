@@ -6432,6 +6432,24 @@ Cross-AI Decision Receipt candidate. Worth promoting to the user
 shorthand family.
 
 Surfaced by Caleb 2026-05-18 (side-quest before a break).
+
+Refinements (GPT + Claude review, 2026-05-18 — both agreed, VS = MERGED):
+- Skeptic mode needs an explicit TRIGGER word — e.g. "skeptic:" or
+  "pressure test:" — so any AI knows "stop helping, start stress-testing."
+  A trigger is cleaner than a permanently-adversarial AI (a permanent
+  skeptic drifts into an anti-progress role generating friction to
+  justify itself).
+- "+" should be promoted to the user shorthand family / saved as a
+  candidate rule alongside VS Section. Behavior on "+": answer normally,
+  assume other AI responses are coming, do not over-finalize or collapse
+  into agreement early, preserve your own position, prepare for VS
+  reconciliation.
+- Gemini = a named "Gemini pass": periodic external skeptic / fresh-eyes
+  / large-context deep-read scan — NOT a standing trio seat. Its value is
+  outside-the-room perspective, not continuity.
+- The two Claude substrates are genuinely different jobs, fine if scoped:
+  Claude Code web = repo-aware reasoning/traversal (read-only); Claude
+  chat app = planning / SOC capture / human meaning / continuity.
 ═══════════════════════════════════════════════
 🔭 EXTERNAL RESEARCH
 ═══════════════════════════════════════════════
