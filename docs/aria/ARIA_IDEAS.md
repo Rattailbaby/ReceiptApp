@@ -6327,6 +6327,40 @@ Debt, Edge Receipt), Claude (capture the forming moment, not just the
 finished idea). Save-only, 2026-05-18.
 
 ═══════════════════════════════════════════════
+[2026-05-18] BUILD QUEUE / GREENLIT TASK CHANNEL
+═══════════════════════════════════════════════
+
+Status: ADOPTED — implemented as docs/aria/web/BUILD_QUEUE.md.
+
+The problem: Caleb generates good ideas faster than Code can finish the
+already-approved ones, and relaying each prompt one by one is friction.
+
+The fix — and the key realization: you do NOT need the LLMs to talk to
+each other. You need a shared FILE and one trigger word. The file is the
+channel. A Build Queue holds only greenlit, fully-scoped, low-risk tasks;
+Code self-feeds from it (one item, commit, next) instead of Caleb pasting
+each prompt.
+
+The distinction that makes it work:
+- ARIA_IDEAS.md = undecided ideas (need selection / judgment).
+- BUILD_QUEUE.md = decided + scoped tasks (just need doing).
+Keeping those separate is the Idea Abundance fix applied to tasks.
+
+ARIA already had the seed: Night Mode (CLAUDE.md) is the ad-hoc version
+("here are 3-5 safe tasks, go"); the Build Queue is Night Mode with a
+permanent address. CURRENT_HANDOFF.json's next_step is a one-item version.
+
+Safety net (Caleb's requirement): one commit per item; validate after
+each; stop on the first failure; never bundle failures; on return Code
+gives a briefing (commits + HEADs, plain-English changes, what to test,
+what broke + rollback, next item). Batch only small single-file renderer
+tasks — never schema changes, data migrations, new modes, or multi-file
+work.
+
+Convergence note: GPT and Claude independently arrived at the same
+structure — real convergence, not groupthink. Designed 2026-05-18.
+
+═══════════════════════════════════════════════
 🔭 EXTERNAL RESEARCH
 ═══════════════════════════════════════════════
 
