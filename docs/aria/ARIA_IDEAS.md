@@ -6280,6 +6280,53 @@ layout). Extend that rather than waiting on a separate aria_state.json.
 Save-only. Framing by Code, endorsed by Claude and GPT, 2026-05-18.
 
 ═══════════════════════════════════════════════
+[2026-05-18] EMERGENCE CAPTURE PROTOCOL / RELATIONSHIP DEBT
+═══════════════════════════════════════════════
+
+Status: SAVE ONLY — design detail behind the "Creation Carries Reason"
+candidate (docs/system/CANDIDATE_ATTRIBUTES.md). Do not build
+enforcement yet.
+
+THE CORE: ARIA has saved finished ideas well but saved the REASONING
+that produced them poorly — the friction, the collision, the reframe,
+the why a connection exists. The graph shows where we ended up, not how
+we got there. That quietly violates the thesis ("traversable without
+flattening") one layer down: the reasoning itself gets flattened.
+
+RELATIONSHIP DEBT (GPT's term — the most useful new concept from this
+exchange): the accumulated cost of drawing connections without recording
+why they exist. Same structure as Orientation Debt, one layer deeper.
+Orientation Debt = losing your place in the work. Relationship Debt =
+losing the reason the work is connected at all. They are INDEPENDENT —
+you can have zero Orientation Debt and still have maximum Relationship
+Debt.
+
+SIX CAPTURE TRIGGERS — moments worth capturing as they happen:
+- Friction: something breaks, feels wrong, or creates pressure.
+- Collision: AIs / ideas / directions disagree and the disagreement
+  produces a better decision.
+- Reframe: the question itself changes into a deeper question.
+- Crystallization: a small observation suddenly names a larger pattern.
+- Relationship: two ideas get connected — capture why the edge exists.
+- Visual meaning: a visual channel (color/shape/size/border/opacity/
+  glow) gains meaning — capture what it represents.
+
+RELATED SUB-CONCEPTS:
+- Edge Receipt — every important edge should carry type + why +
+  evidence + confidence.
+- Line-Without-a-Why Warning — edges lacking why text could render
+  faint/incomplete: the graph showing its own Relationship Debt, and
+  growing crisper as the debt is paid down.
+- Edge Archaeology Mode — a future cleanup view of unexplained,
+  low-confidence, or inferred relationships.
+- Connection Gate — before adding an edge, ARIA asks: what kind of
+  relationship, why does it exist, how sure are we?
+
+Contributors: Code (visual channels carry meaning), GPT (Relationship
+Debt, Edge Receipt), Claude (capture the forming moment, not just the
+finished idea). Save-only, 2026-05-18.
+
+═══════════════════════════════════════════════
 🔭 EXTERNAL RESEARCH
 ═══════════════════════════════════════════════
 
