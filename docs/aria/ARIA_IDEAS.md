@@ -6392,6 +6392,47 @@ Do not build until edge direction is corrected in the data and the
 causal-vs-chronological question is settled. Surfaced by Caleb 2026-05-18.
 
 ═══════════════════════════════════════════════
+[2026-05-18] ROLE ASSIGNMENT ACROSS AI SUBSTRATES + THE SKEPTIC + "+"
+═══════════════════════════════════════════════
+
+Status: SAVE ONLY — side-quest capture (before a break). Ideas, not a
+locked plan.
+
+Context: more AI substrates are now in play — Claude chat, Claude Code
+(web/browser), Claude Code (PowerShell = the current Code), GPT, possibly
+Gemini. Caleb asked how to assign roles and whether to add a Skeptic.
+
+Key ideas:
+- Roles are FUNCTIONS, not tools — assign by function, not by product.
+  Current trio: sequencing (GPT), traversal/meaning (Claude), execution
+  (Code). The Skeptic is a 4th function: adversarial pressure-testing.
+- The Skeptic is best as a MODE, not a permanent seat (the repo already
+  has a "Skeptic Pass — mode, not permanent role" candidate). Invoke a
+  skeptic pass when an idea is solid enough to attack — no 4th always-on
+  AI needed.
+- If a dedicated skeptic instance IS used, it should be the AI that did
+  NOT co-create the idea — independence is the whole value (same logic
+  as Blind Trio Round). That is exactly where Gemini fits: OUTSIDE the
+  trio, no stake in ARIA's ideas, no co-authorship. Gemini's role is not
+  "good at X" — it is "the one who wasn't in the room": natural skeptic
+  + stranger-test voice.
+- Do not run the same model in multiple builder shells. Claude Code web
+  = the Claude role with repo eyes (read-only). PowerShell = Code, the
+  executor. A third Claude (chat app) is redundant — one model, one seat.
+- Non-negotiable that holds it together: ONE writer commits. Add
+  functions freely; never add writers.
+
+The "+" convention:
+When Caleb ends a question with "+", it means he is asking all the LLMs
+the same question and will likely relay their answers back. "+" = an
+inline lightweight Blind Trio Round signal: answer INDEPENDENTLY (do not
+assume what the others said), and expect a VS Section reconciliation to
+follow. Pairs directly with Blind Trio Round and the VS Section /
+Cross-AI Decision Receipt candidate. Worth promoting to the user
+shorthand family.
+
+Surfaced by Caleb 2026-05-18 (side-quest before a break).
+═══════════════════════════════════════════════
 🔭 EXTERNAL RESEARCH
 ═══════════════════════════════════════════════
 
