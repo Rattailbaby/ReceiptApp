@@ -6204,6 +6204,31 @@ distillation of the mind-map exploration.
 Saved at Caleb's request 2026-05-18.
 
 ═══════════════════════════════════════════════
+[2026-05-18] LAYOUT CLEANUP MODES (web)
+═══════════════════════════════════════════════
+
+Status: SAVE ONLY — future feature, after undo/redo lands.
+
+An "arrange" / "clean up" button on the ARIA web that offers several
+one-tap layout passes over the existing node positions (gentle nudges,
+not full scrambles; thesis stays fixed):
+- least tangled — reduce edge-edge crossings
+- preserve rooms — keep category zones tight
+- story-path layout — arrange the START HERE path readably
+- compact layout
+- clear paths — no lines passing through unrelated nodes
+- restore saved layout
+
+"Clear paths" is its own real graph-layout problem: edge-node collision /
+line-of-sight protection — when a line from A to B passes through an
+unrelated node C, move C (or reroute the edge). Distinct from the
+edge-edge crossing problem the layout optimizer already solved.
+
+Caleb noticed the need while dragging nodes on the live web 2026-05-18.
+Belongs in the Thought Sandbox / Playable Cognition family. Do not build
+until undo/redo is shipped and the idea is scoped.
+
+═══════════════════════════════════════════════
 🔭 EXTERNAL RESEARCH
 ═══════════════════════════════════════════════
 

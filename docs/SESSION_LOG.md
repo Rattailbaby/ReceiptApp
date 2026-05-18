@@ -1,5 +1,9 @@
 # SESSION LOG
 
+## 2026-05-18 — ARIA web: drag safety + persistent personal layout
+
+- `docs/aria/web/ARIA_WEB.html` — added collision repulsion during node drag (a dragged node softly pushes overlapping neighbours away; collision radius = visual radius + 8px; thesis never pushed), a settle pass on drag end, a "save layout" button (writes node positions to `localStorage` key `aria_web_layout_v1`, restored on load), and a "reset layout" button (clears `localStorage`, restores canonical positions from `ARIA_GRAPH.json`). Invalid `localStorage` data is ignored. `ARIA_GRAPH.json` untouched — personal layout is an overlay. Confirmed working live (drag shield, save, reload-persist, reset all verified).
+
 ## 2026-05-18 — ARIA web: Node Understanding Spec fields in node panel
 
 - `docs/aria/web/ARIA_WEB.html` — the node detail panel now renders WHY CALEB CARED and REAL EXAMPLE sections (from `why_caleb_cared` / `real_example` in `ARIA_GRAPH.json`), placed near the top just below the emergence note. Each section shows only if the selected node has that field — currently only the thesis node does, so other panels are unchanged. Existing panel styles reused; no layout, graph, color, edge, START HERE, or glossary change. Confirmed working on the live Pages URL.
