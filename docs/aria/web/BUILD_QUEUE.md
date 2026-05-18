@@ -61,6 +61,13 @@ Clicking a typed edge highlights the line in its relationship-type color;
 the card shows the same type word in the same color. Confirmed working.
 
 ## DEFERRED
+### Graph currentization / rebuild
+- Goal: bring ARIA_GRAPH.json current — add the ~12 post-2026-05-15 concepts as nodes and wire their edges to existing nodes, so the web shows ARIA's real evolution instead of a frozen 2026-05-15 snapshot.
+- Why it matters: the graph froze at 29 nodes; it no longer represents the project (selection-under-abundance, relationship meaning, concept governance, personal overlays are all missing).
+- File scope: docs/aria/web/ARIA_GRAPH.json (data). Spec: docs/aria/web/GRAPH_REBUILD_SPEC.md (the 12 nodes + connections). Narrative: docs/aria/ARIA_REAL_STORY.md.
+- Approach (GPT's rule): add concepts GRADUALLY, not all 12 at once; preserve uncertainty; the graph should show the response chain, not just 12 new bubbles. Multi-step — scope into its own thread when ready.
+- Status: DEFERRED — sourced and ready; needs scoping into steps before it runs.
+
 ### Edge Direction Indicators
 - Goal: show CAUSAL direction on edges as a small pointed tip on the source node's circle, rotating to point toward the target node.
 - Why it matters: plain lines can't show which idea produced which; causal direction makes the graph readable as logic, not just geometry.
