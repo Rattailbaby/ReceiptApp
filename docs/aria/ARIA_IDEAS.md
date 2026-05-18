@@ -6184,6 +6184,26 @@ Status: save only. Do not build. Comparison written by Claude; saved at
 Caleb's request 2026-05-18.
 
 ═══════════════════════════════════════════════
+[2026-05-18] ARIA WEB/PHONE — 5 DISTILLED DESIGN PRINCIPLES
+═══════════════════════════════════════════════
+
+Status: SAVE ONLY — design principles, not a build spec. The keep-worthy
+distillation of the mind-map exploration.
+
+1. Phone is NOT a tiny graph. Phone = cards, trails, quick re-entry,
+   "where was I?" — capture and re-orientation, not full-map manipulation.
+2. Desktop/web CAN be terrain. The full map, rooms, zones, relationships,
+   and layout belong on the big screen.
+3. LLMs change what a mind map is. The map can explain, adapt, guide, and
+   rephrase — not just display static nodes.
+4. The real gap is mobile NAVIGATION. Existing tools do phone capture
+   fine but are weak at navigating a dense thought system on a phone.
+5. ARIA's edge is provenance + trajectory: where an idea came from, where
+   it is going, what changed, what needs work.
+
+Saved at Caleb's request 2026-05-18.
+
+═══════════════════════════════════════════════
 🔭 EXTERNAL RESEARCH
 ═══════════════════════════════════════════════
 
