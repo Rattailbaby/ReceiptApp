@@ -1,5 +1,9 @@
 # SESSION LOG
 
+## 2026-05-18 — ARIA web: clicked edge highlights in relationship-type color
+
+- `docs/aria/web/ARIA_WEB.html` — clicking a typed edge now highlights the line itself in a color keyed to its relationship type (caused / revealed / supports / part-of / protects-against / example-of), and the relationship card shows the matching type word in the same color, so line + type + card are visibly linked. Highlight clears when the card closes. Confirmed working live.
+
 ## 2026-05-18 — ARIA web: edge why is click-to-reveal
 
 - `docs/aria/web/ARIA_WEB.html` — edge relationship cards are now click-to-reveal instead of hover. Clicking an edge that has a `why` opens its card (from -> to / type / why); clicking a no-why edge, a node, or the background closes it. Hover-to-show was removed, and the "edge tips" toggle button (plus its localStorage) was removed too — with click-to-reveal there is no noisy hover left to toggle. Confirmed working live.

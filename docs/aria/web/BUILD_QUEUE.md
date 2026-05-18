@@ -60,9 +60,17 @@ Confirmed working live.
 
 ### Edge type-color highlight (C + A) — commit 2bffbf4
 Clicking a typed edge highlights the line in its relationship-type color;
-the card shows the same type word in the same color. Pending Caleb's y/n.
+the card shows the same type word in the same color. Confirmed working.
 
 ## DEFERRED
+### Edge Direction Indicators
+- Goal: show CAUSAL direction on edges as a small pointed tip on the source node's circle, rotating to point toward the target node.
+- Why it matters: plain lines can't show which idea produced which; causal direction makes the graph readable as logic, not just geometry.
+- File scope: docs/aria/web/ARIA_WEB.html (renderer) + docs/aria/web/ARIA_GRAPH.json (direction verification pass first).
+- Prerequisite: an edge-direction data pass — verify each edge's from->to matches CAUSAL direction (A produced/revealed/caused B), not layout convenience. This pass comes before any render work.
+- Direction type: CAUSAL, not chronological (decided 2026-05-18).
+- Status: DEFERRED — move to READY only after the edge-direction data pass.
+
 - Save-as / named layout versions
 - Auto-arrange / cleanup layout modes
 - Edge-node collision avoidance (no line through unrelated nodes)
