@@ -93,7 +93,7 @@
       "Inline cleanup logic still exists alongside txNeedsCleanup concept",
       "Clone tool must be removed before release"
     ],
-    "next_step": "Inspect flagged transaction flow in app/(tabs)/explore.tsx and app/client-detail.tsx to verify filtering logic, match mode interaction, and cleanup resolution behavior when marking transactions as reviewed."
+    "next_step": "ARIA web is the active workstream (docs/aria/web/). docs/aria/web/BUILD_QUEUE.md is the execution queue — READY is empty (all renderer items shipped); the next major thread is the 6-step graph rebuild to currentize ARIA_GRAPH.json. The original Uncrumple flagged-transaction-flow inspection remains parked (see unresolved_threads) — pick it up only if Caleb redirects to app work."
   },
 
   "assistant_behavior_clone": {
@@ -790,5 +790,24 @@
       "Blind Trio Round folder template (docs/trio_rounds/_TEMPLATE/)"
     ],
     "what_fresh_clone_most_needs_to_know": "Today's session was idea harvest + cross-AI synthesis, NOT app work. Original next_step (flagged transaction flow inspection) is preserved verbatim. Before app work, ask user about notes-app intake — the ARIA idea backlog processed today was likely NOT the phone notes app list. If user confirms it was, mark complete; otherwise notes-app intake is still pending. Do not perpetuate the harvest wave by default — let user direct. Read docs/user/USER_DASHBOARD.md for human-facing state. Final HEAD will update after this commit."
+  },
+
+  "session_2026_05_14_to_18_aria_web": {
+    "context": "Multi-day session 2026-05-14 to 2026-05-18, almost entirely ARIA web work — building docs/aria/web/ into a real interactive concept graph. No Uncrumple app code changed.",
+    "what_shipped": [
+      "ARIA web split into canonical data (docs/aria/web/ARIA_GRAPH.json) + renderer (ARIA_WEB.html); renderer fetches the JSON at load, no embedded data",
+      "Layout optimizer: edge crossings cut 194 -> 13 (Tune B); deduped a redundant edge (48 -> 47)",
+      "Drag shield (collision repulsion), settle pass, save/reset layout (localStorage), undo/redo for node moves",
+      "Glossary panel (words_to_know); Node Understanding Spec fields rendered in node panel (why_caleb_cared, real_example)",
+      "Node Understanding Spec added to ARIA_GRAPH.json schema; meta.origin block; edge archaeology — 14 edges given relationship type + why",
+      "Edge click cards (click-to-reveal relationship + why), edge type-color highlight",
+      "Category hide/show toggles; relationship why on node-panel connection chips; user marks (understood/fuzzy/important/revisit, localStorage)",
+      "docs/aria/web/BUILD_QUEUE.md created — DOING/READY/DONE/DEFERRED execution queue with a safety net"
+    ],
+    "gpt_clone_harvest": "GPT was degrading; cloned via a Level 3 harvest into 5 files: docs/system/GPT_CLONE_2026-05-18.md, docs/aria/ARIA_REAL_STORY.md, docs/aria/GPT_PRE_CLONE_MISSING_STORY.md, docs/aria/web/GRAPH_REBUILD_SPEC.md, docs/aria/web/GRAPH_CURRENTIZATION_NOTES.md. Harvest is closed; GPT safe to reset (keep Claude as Loaded Witness).",
+    "next_real_work": "BUILD_QUEUE.md READY is empty (all renderer items shipped). The big deferred thread is the graph rebuild — a 6-step plan in BUILD_QUEUE.md to currentize ARIA_GRAPH.json (it froze at 29 nodes on 2026-05-15; ~12+ concepts coined since are missing). Steps 1-2 (consolidate the 5 harvest files, triage candidates) need Caleb in the loop.",
+    "new_concepts_coined": "Idea Abundance Problem, Relationship Debt, Creation Carries Reason, Build Queue, Concept Glossary, New Concept Card Rule, Edge Archaeology, Visual Channels Carry Meaning, Thought Sandbox / Playable Cognition, plus proposed master nodes Emergence Integrity and Selection Under Abundance. All defined in docs/aria/CONCEPT_GLOSSARY.md (new this session) and ARIA_IDEAS.md.",
+    "candidate_added": "Creation Carries Reason — added to CANDIDATE_ATTRIBUTES.md Pending Review (capture WHY a node/edge/rule exists at creation, not via later archaeology).",
+    "deepest_shift": "ARIA started as 'do not lose the idea' (capture era); this session it became 'do not lose WHY the idea exists' — selection, traversal, relationship meaning, emergence integrity. GPT's thesis: not 'store conclusions' but 'preserve how the conclusions became true.'"
   }
 }
