@@ -179,3 +179,76 @@ capture the full missing story now (done — this file), then promote
 carefully.
 
 — GPT, 2026-05-18
+
+---
+
+# PART 2 — Ten more second-era layers (GPT, 2026-05-18)
+
+A second harvest pass. Same triage rule applies — source material, not
+nodes.
+
+**1. Testing-as-truth layer** — Reality Test Loop · Feeling Sentence ·
+Human Perception Packet · Caleb as Lived Sensor. The web improved not when
+the AIs reasoned harder, but when Caleb *used* it and said "it feels
+lost," "the lines are tangled," "the panel is too small." The human using
+the system is the real sensor.
+
+**2. Visual debugging layer** — Screenshot as Evidence · Visual
+Perception Packet · Spatial Friction · Image-to-Fix Translation.
+Screenshots exposed squeezed graph / neon overload / panel density / line
+chaos faster than text could. Code can't see screenshots, so GPT became
+the visual interpreter → implementation-prompt writer.
+
+**3. Phone reality layer** — Phone Is Not Tiny Desktop · Card Stack Mode ·
+Re-entry First · Quick Inject · Today Surface · Pocket Continuity. The
+phone version should be "where was I? / what matters now? / one card at a
+time / quick capture / quick return" — not a small graph.
+
+**4. Tool-role evolution layer** — Artifact-Type Role Split · GPT
+Sequencer · Claude Traversal Designer · Code Repo Builder · Caleb
+Perception Layer. The trio got healthier when each role produced a
+*different artifact type* (sequence / feeling / committed files / lived
+reality) instead of everyone generating idea lists.
+
+**5. Safety/autonomy layer** — Mini-Autonomy · One Commit Per Task · Stop
+On Failure · Return Checklist · Queue Safety Net · No Unattended
+Divergence. AIs work through known tasks without shepherding every step,
+but safely — the Build Queue model.
+
+**6. Style-as-cognition layer** — Calm Tactile Theme · Visual Meaning
+Drift · Shape/Border Language · Shine as Attention · No Paint Program.
+The style discussion was never "make it pretty" — visuals affect
+cognition; customization either helps thinking or becomes decoration.
+
+**7. Map-type evolution layer** — Adaptive Map Modes · Question-Based
+Modes · Origin Map · Return Map · Room Map · Trail Map · Causality Map ·
+Confidence Map · Heat Map · Collision Map. One graph can't answer every
+brain question; different questions need different maps.
+
+**8. Known product relatives layer** — Obsidian (local notes/graph) ·
+Tana (context graph) · Heptabase (visual cards) · Napkin AI
+(text-to-visual) · Logseq (local outliner/history). Parts of ARIA exist
+elsewhere; the full combination — active cognition continuity across
+humans, files, AI agents, interruptions, and idea abundance — does not.
+
+**9. Map-should-teach-itself layer** — Node Understanding Spec · Why
+Caleb Cared · Real Example · What Was Breaking · How To Use This · Open
+Questions. Nodes stopped being definitions and became explanations:
+term → explanation became problem → reason → concept.
+
+**10. Relationship UI layer** — Click Edge to Explain · Edge Type Color ·
+Quiet By Default · Relationship Card · No Always-On Labels. Nodes = click
+to inspect an idea; edges = click to inspect a relationship.
+
+## The bigger missing story
+
+ARIA did not just evolve its content — it evolved its own development
+method. It learned how to capture ideas, stop idea floods, assign AI
+roles, test friction, preserve vocabulary, explain relationships, safely
+automate builds, and clone itself.
+
+### Proposed master node: Self-Building Continuity System
+Plain meaning: ARIA is both the product and the method used to build the
+product — a system learning how to build itself without losing itself.
+
+— GPT, 2026-05-18 (Part 2)
