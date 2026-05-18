@@ -1,5 +1,9 @@
 # SESSION LOG
 
+## 2026-05-18 — ARIA web: edge why is click-to-reveal
+
+- `docs/aria/web/ARIA_WEB.html` — edge relationship cards are now click-to-reveal instead of hover. Clicking an edge that has a `why` opens its card (from -> to / type / why); clicking a no-why edge, a node, or the background closes it. Hover-to-show was removed, and the "edge tips" toggle button (plus its localStorage) was removed too — with click-to-reveal there is no noisy hover left to toggle. Confirmed working live.
+
 ## 2026-05-18 — ARIA web: edge hover tooltip (relationship why)
 
 - `docs/aria/web/ARIA_WEB.html` — hovering an edge that has a `why` field now shows a calm tooltip (node-tooltip style): "from -> to" title plus the relationship type and the why sentence. Edges without `why` show nothing — no clutter, no always-on labels. A transparent 14px hit-line layer makes the thin edges hoverable without affecting node hover/click/drag. The fetch transform now carries `type` + `why` through from `ARIA_GRAPH.json`. Confirmed working live.
