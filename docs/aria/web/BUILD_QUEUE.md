@@ -60,13 +60,47 @@ Clicking a typed edge highlights the line in its relationship-type color;
 the card shows the same type word in the same color. Confirmed working.
 
 ## DEFERRED
-### Graph currentization / rebuild
-- Goal: bring ARIA_GRAPH.json current — add the ~12 post-2026-05-15 concepts as nodes and wire their edges to existing nodes, so the web shows ARIA's real evolution instead of a frozen 2026-05-15 snapshot.
-- Why it matters: the graph froze at 29 nodes; it no longer represents the project (selection-under-abundance, relationship meaning, concept governance, personal overlays are all missing).
-- File scope: docs/aria/web/ARIA_GRAPH.json (data). Triaged spec: docs/aria/web/GRAPH_REBUILD_SPEC.md (the cleaner 12 nodes + connections). Raw candidate pool (~60, needs triage): docs/aria/web/GRAPH_CURRENTIZATION_NOTES.md. Narrative: docs/aria/ARIA_REAL_STORY.md.
-- First sub-step: triage the candidate pool — promote / merge / glossary-only / defer / discard — before any node is added.
-- Approach (GPT's rule): add concepts GRADUALLY, not all 12 at once; preserve uncertainty; the graph should show the response chain, not just 12 new bubbles. Multi-step — scope into its own thread when ready.
-- Status: DEFERRED — sourced and ready; needs scoping into steps before it runs.
+### Graph currentization / rebuild — 6-step plan
+Why: the graph froze at 29 nodes on 2026-05-15 and no longer represents the project — selection-under-abundance, relationship meaning, concept governance, and personal overlays are all missing. This rebuild makes the web show ARIA's real evolution.
+Sources: ARIA_REAL_STORY.md (narrative lineage), GRAPH_REBUILD_SPEC.md (clean 12-concept spec), GRAPH_CURRENTIZATION_NOTES.md (raw ~60-candidate pool), GPT_PRE_CLONE_MISSING_STORY.md (20 layers), docs/system/GPT_CLONE_2026-05-18.md.
+GPT's rule: add nodes GRADUALLY (3-5 at a time, never ~40 at once); preserve uncertainty; the graph should show the response chain, not just new bubbles.
+Status: DEFERRED — scoped and ready. Steps 1-2 are decision work that needs Caleb; run as its own focused thread.
+
+**Step 1 — Consolidate harvest files**
+- Goal: merge the 5 overlapping harvest files into one clean rebuild source.
+- File scope: one new consolidated source file in docs/aria/web/; the 5 harvest files stay as archive.
+- Success test: one file holds every candidate concept once, deduplicated, each with a confidence note.
+- In the loop: Caleb (light) — confirm nothing important got dropped.
+
+**Step 2 — Triage candidates**
+- Goal: for each candidate, decide — promote to node / merge into an existing node / glossary-only / defer / discard.
+- File scope: the consolidated source (annotate decisions); no graph change yet.
+- Success test: every candidate has a decision; the promote list is finalized.
+- In the loop: Caleb (heavy) — promote-vs-merge is a judgment call; this is a sit-down decision pass.
+
+**Step 3 — Add nodes in small batches**
+- Goal: add promoted concepts to ARIA_GRAPH.json as nodes, 3-5 at a time.
+- File scope: docs/aria/web/ARIA_GRAPH.json (nodes); each new node needs a fixed_position.
+- Success test: per batch — JSON valid, web still loads, new nodes render in place.
+- In the loop: Code builds; Caleb tests each batch live.
+
+**Step 4 — Wire edges with causal direction**
+- Goal: for each batch's new nodes, add edges with type + why + correct causal direction.
+- File scope: docs/aria/web/ARIA_GRAPH.json (edges).
+- Success test: each new edge has type + why; direction matches the harvest's causal account.
+- In the loop: Code — directions sourced from the harvest files, not inferred.
+
+**Step 5 — Update start_paths**
+- Goal: revise start_paths so the guided walk reflects the new story shape (the response chain).
+- File scope: docs/aria/web/ARIA_GRAPH.json (start_paths).
+- Success test: START HERE walks a coherent, updated story.
+- In the loop: Caleb — confirm the path tells the story right.
+
+**Step 6 — Renderer pass (if needed)**
+- Goal: any renderer change the larger graph needs — e.g. a narrated story mode, family-grouping visuals.
+- File scope: docs/aria/web/ARIA_WEB.html.
+- Success test: the bigger graph stays readable and navigable.
+- In the loop: Caleb tests feel.
 
 ### Edge Direction Indicators
 - Goal: show CAUSAL direction on edges as a small pointed tip on the source node's circle, rotating to point toward the target node.
