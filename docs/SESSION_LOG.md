@@ -1,5 +1,9 @@
 # SESSION LOG
 
+## 2026-05-18 — ARIA web: Node Understanding Spec fields in node panel
+
+- `docs/aria/web/ARIA_WEB.html` — the node detail panel now renders WHY CALEB CARED and REAL EXAMPLE sections (from `why_caleb_cared` / `real_example` in `ARIA_GRAPH.json`), placed near the top just below the emergence note. Each section shows only if the selected node has that field — currently only the thesis node does, so other panels are unchanged. Existing panel styles reused; no layout, graph, color, edge, START HERE, or glossary change. Confirmed working on the live Pages URL.
+
 ## 2026-05-18 — ARIA web: graph layout optimized (edge crossings 194 -> 13)
 
 - `docs/aria/web/ARIA_GRAPH.json` — deduped a redundant `git_web<->archaeology_nav` edge (both directions, same type) — edge count 48 -> 47. Then ran a simulated-annealing layout optimizer over `fixed_position` only: edge crossings cut from 194 to 13 (93.3% reduction), 0 node overlaps. Thesis stayed fixed at center; category cohesion, related-node closeness, and the START HERE path kept as soft constraints. Avg node drift 96px. Category zone spread loosened 142px -> 159px — an unavoidable structural tradeoff, since tight category clustering is itself a major cause of crossings.
