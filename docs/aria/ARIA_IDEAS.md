@@ -6361,6 +6361,37 @@ Convergence note: GPT and Claude independently arrived at the same
 structure — real convergence, not groupthink. Designed 2026-05-18.
 
 ═══════════════════════════════════════════════
+[2026-05-18] EDGE DIRECTION INDICATORS
+═══════════════════════════════════════════════
+
+Status: SAVE ONLY — idea; needs design + has a data prerequisite.
+
+Problem: the ARIA web renders edges as plain undirected lines. In a dense
+web you cannot tell which idea came first and which came after — the
+direction of travel is invisible.
+
+Caleb's rendering idea: instead of an arrowhead on the edge, turn a tiny
+part of the SOURCE node's circle into a small point/tip aimed at the node
+it connects to. The tip rotates around the circle as the node is dragged.
+The receiving node may not need its own indicator if the tip already
+shows direction.
+
+Prerequisite (important): to show direction truthfully, each edge's
+from->to in ARIA_GRAPH.json must actually BE the correct direction. Right
+now ~half the edges are stored "thesis-outward" / parent->child for
+layout reasons, NOT in causal or chronological order — the direction
+issue Claude flagged during the edge archaeology. Rendering arrows on
+today's data would point ~half of them the wrong way. An edge-direction
+pass is needed first.
+
+Open question: does the graph mean CAUSAL direction (A caused B) or
+CHRONOLOGICAL (A came before B)? They are not always the same, and the
+answer changes what the tip should point at.
+
+Do not build until edge direction is corrected in the data and the
+causal-vs-chronological question is settled. Surfaced by Caleb 2026-05-18.
+
+═══════════════════════════════════════════════
 🔭 EXTERNAL RESEARCH
 ═══════════════════════════════════════════════
 
