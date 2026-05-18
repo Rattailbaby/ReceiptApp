@@ -251,6 +251,10 @@ function draw(){
   if(!walkMode)drawZones(g,vN,sx,sy);
   const tt=document.getElementById('tooltip');
   linkSel=g.append('g').selectAll('line').data(vE).join('line').attr('x1',d=>sx(nMap[d.f].x)).attr('y1',d=>sy(nMap[d.f].y)).attr('x2',d=>sx(nMap[d.t].x)).attr('y2',d=>sy(nMap[d.t].y)).attr('stroke','#ffffff20').attr('stroke-width',0.8).attr('stroke-dasharray',d=>d.col?'5 4':'none');
+  const hitSel=g.append('g').selectAll('line').data(vE).join('line').attr('x1',d=>sx(nMap[d.f].x)).attr('y1',d=>sy(nMap[d.f].y)).attr('x2',d=>sx(nMap[d.t].x)).attr('y2',d=>sy(nMap[d.t].y)).attr('stroke','transparent').attr('stroke-width',14).style('cursor',d=>d.why?'help':'default');
+  hitSel.on('mouseenter',(ev,d)=>{if(!d.why)return;document.getElementById('tt-title').textContent=nMap[d.f].lb+' → '+nMap[d.t].lb;document.getElementById('tt-body').textContent=(d.type&&d.type!=='connects-to'?d.type.replace(/-/g,' ')+' · ':'')+d.why;tt.style.display='block';})
+    .on('mousemove',(ev)=>{const rect=document.getElementById('wrap').getBoundingClientRect();let tx=ev.clientX-rect.left+15,ty=ev.clientY-rect.top+15;if(tx+225>W)tx=ev.clientX-rect.left-230;tt.style.left=tx+'px';tt.style.top=ty+'px';})
+    .on('mouseleave',()=>{tt.style.display='none';});
   const drag=d3.drag().subject(function(ev,d){const t=d3.zoomTransform(svg.node());return{x:t.applyX(sx(d.x)),y:t.applyY(sy(d.y))};})
     .on('start',(ev,d)=>{d._dragging=false;})
     .on('drag',(ev,d)=>{if(d.start||walkMode)return;d._dragging=true;const t=d3.zoomTransform(svg.node());const gx=t.invertX(ev.x),gy=t.invertY(ev.y);d.x=Math.max(80,Math.min(760,Math.round(dX0+(gx-offX)/scale)));d.y=Math.max(55,Math.min(590,Math.round(dY0+(gy-offY)/scale)));d3.select(ev.sourceEvent.target.closest('.ng')).attr('transform',`translate(${sx(d.x)},${sy(d.y)})`);linkSel.filter(e=>e.f===d.id).attr('x1',sx(d.x)).attr('y1',sy(d.y));linkSel.filter(e=>e.t===d.id).attr('x2',sx(d.x)).attr('y2',sy(d.y));
@@ -307,7 +311,7 @@ fetch('./ARIA_GRAPH.json')
   .then(j=>{
     N=j.nodes.map(n=>({id:n.id,short:n.short,lb:n.label,cat:n.category,x:n.fixed_position.x,y:n.fixed_position.y,jx:n.fixed_position.x,jy:n.fixed_position.y,start:!!n.start_node,bs:n.build_status,pm:n.plain_meaning,wy:n.why_it_exists,em:n.emergence,cf:n.came_from,sw:n.saved_where,wcc:n.why_caleb_cared,rex:n.real_example}));
     applySavedLayout();
-    E=j.edges.map(e=>({f:e.from,t:e.to,col:e.type==='collision'}));
+    E=j.edges.map(e=>({f:e.from,t:e.to,col:e.type==='collision',type:e.type,why:e.why}));
     PATHS=j.start_paths;
     GLOSSARY=j.words_to_know||[];
     computeDerived();
