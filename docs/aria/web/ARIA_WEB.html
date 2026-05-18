@@ -185,7 +185,7 @@ function showPanel(nd){
   document.getElementById('ppm').textContent=nd.pm;document.getElementById('pwy').textContent=nd.wy;document.getElementById('pcf').textContent=nd.cf;document.getElementById('pbs').innerHTML=bsLabel(nd.bs);
   const conn=getConn(nd.id);const cl=document.getElementById('pcl2');cl.innerHTML='';
   document.getElementById('pconns').textContent='CONNECTED TO ('+conn.length+')';
-  conn.forEach(cn=>{const p=document.createElement('span');p.className='cp';p.textContent=cn.lb;p.style.color=C[cn.cat];p.style.borderColor=C[cn.cat]+'38';p.style.background=C[cn.cat]+'0c';p.onclick=()=>{if(!walkMode){showPanel(cn);updateViz();}};cl.appendChild(p);});
+  conn.forEach(cn=>{const p=document.createElement('span');p.className='cp';p.textContent=cn.lb;p.style.color=C[cn.cat];p.style.borderColor=C[cn.cat]+'38';p.style.background=C[cn.cat]+'0c';const ed=E.find(e=>(e.f===nd.id&&e.t===cn.id)||(e.f===cn.id&&e.t===nd.id));if(ed&&ed.why){p.title=(ed.type&&ed.type!=='connects-to'?ed.type.replace(/-/g,' ')+': ':'')+ed.why;p.style.textDecoration='underline dotted';}p.onclick=()=>{if(!walkMode){showPanel(cn);updateViz();}};cl.appendChild(p);});
   document.getElementById('panel').classList.add('open');
 }
 function hidePanel(){sel=null;document.getElementById('panel').classList.remove('open');updateViz();}
