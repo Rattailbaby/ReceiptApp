@@ -32,19 +32,12 @@ ideas don't pile up faster than they get built. The file is the channel
 (none — awaiting "go on DOING item")
 
 ## READY
-### Category hide/show
-- Goal: let Caleb hide individual categories while keeping the rest visible.
-- Why it matters: reduces visual noise without forcing full single-category isolation (different from the existing isolate filter).
-- File scope: docs/aria/web/ARIA_WEB.html
-- Success test: each category can be hidden and restored; graph, START HERE, drag, and panels still work.
-- Status: READY — next up.
-
 ### Relationship chip why
 - Goal: show the edge `why` inside the node panel's connection chips.
 - Why it matters: node panels should explain not just what connects, but why.
 - File scope: docs/aria/web/ARIA_WEB.html
 - Success test: a connected-node chip can reveal the edge `why` when one exists.
-- Status: READY.
+- Status: READY — next up.
 
 ### User marks
 - Goal: let Caleb mark nodes as understood / fuzzy / important / revisit.
@@ -54,6 +47,11 @@ ideas don't pile up faster than they get built. The file is the channel
 - Status: READY.
 
 ## DONE
+### Category hide/show — commit 908d70e
+Category buttons became hide/show toggles (hide a category, click again to
+show; "all" clears all hidden). Replaces the old single-category isolate.
+Pending Caleb's live test.
+
 ### Edge click card — commit 9075999
 Edge explanations changed from hover to intentional click-to-reveal.
 Confirmed working live.
