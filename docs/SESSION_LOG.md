@@ -1,5 +1,9 @@
 # SESSION LOG
 
+## 2026-05-18 — ARIA web: undo/redo for node movement + compact buttons
+
+- `docs/aria/web/ARIA_WEB.html` — added undo/redo for node drags: Ctrl+Z undo, Ctrl+Y / Ctrl+Shift+Z redo, plus small undo/redo buttons that dim when unavailable. History stack capped at 20 states; a state is pushed on each real drag-end and at load. Shortcuts are ignored while the search box is focused. Restyled save/reset/undo/redo to a shared compact `.ub` style (utility weight, no sublabels). Reset layout also clears the undo/redo history. Confirmed working live.
+
 ## 2026-05-18 — ARIA web: drag safety + persistent personal layout
 
 - `docs/aria/web/ARIA_WEB.html` — added collision repulsion during node drag (a dragged node softly pushes overlapping neighbours away; collision radius = visual radius + 8px; thesis never pushed), a settle pass on drag end, a "save layout" button (writes node positions to `localStorage` key `aria_web_layout_v1`, restored on load), and a "reset layout" button (clears `localStorage`, restores canonical positions from `ARIA_GRAPH.json`). Invalid `localStorage` data is ignored. `ARIA_GRAPH.json` untouched — personal layout is an overlay. Confirmed working live (drag shield, save, reload-persist, reset all verified).
