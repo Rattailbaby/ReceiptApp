@@ -32,21 +32,20 @@ ideas don't pile up faster than they get built. The file is the channel
 (none — awaiting "go on DOING item")
 
 ## READY
-### Relationship chip why
-- Goal: show the edge `why` inside the node panel's connection chips.
-- Why it matters: node panels should explain not just what connects, but why.
-- File scope: docs/aria/web/ARIA_WEB.html
-- Success test: a connected-node chip can reveal the edge `why` when one exists.
-- Status: READY — next up.
-
-### User marks
-- Goal: let Caleb mark nodes as understood / fuzzy / important / revisit.
-- Why it matters: the first personal cognition overlay (the "mark" channel).
-- File scope: docs/aria/web/ARIA_WEB.html, localStorage only.
-- Success test: marks persist locally across reload; ARIA_GRAPH.json unchanged.
-- Status: READY.
+(empty — all queued renderer items shipped. Next up is the graph rebuild; see DEFERRED.)
 
 ## DONE
+### Relationship chip why — commit 4b2f280
+Node-panel connection chips show the edge why on hover (title attribute)
+when one exists; a dotted underline marks which chips have a why. Pending
+Caleb's live test.
+
+### User marks — commit 98b5117
+The node panel has a YOUR MARK row — understood / fuzzy / important /
+revisit. Marks persist in localStorage (aria_web_marks) and show as a
+colored dot on the node's corner; ARIA_GRAPH.json untouched. Pending
+Caleb's live test.
+
 ### Category hide/show — commit 908d70e
 Category buttons became hide/show toggles (hide a category, click again to
 show; "all" clears all hidden). Replaces the old single-category isolate.
