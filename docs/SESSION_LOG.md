@@ -1,5 +1,9 @@
 # SESSION LOG
 
+## 2026-05-18 — ARIA web: edge hover tooltip (relationship why)
+
+- `docs/aria/web/ARIA_WEB.html` — hovering an edge that has a `why` field now shows a calm tooltip (node-tooltip style): "from -> to" title plus the relationship type and the why sentence. Edges without `why` show nothing — no clutter, no always-on labels. A transparent 14px hit-line layer makes the thin edges hoverable without affecting node hover/click/drag. The fetch transform now carries `type` + `why` through from `ARIA_GRAPH.json`. Confirmed working live.
+
 ## 2026-05-18 — ARIA web: undo/redo for node movement + compact buttons
 
 - `docs/aria/web/ARIA_WEB.html` — added undo/redo for node drags: Ctrl+Z undo, Ctrl+Y / Ctrl+Shift+Z redo, plus small undo/redo buttons that dim when unavailable. History stack capped at 20 states; a state is pushed on each real drag-end and at load. Shortcuts are ignored while the search box is focused. Restyled save/reset/undo/redo to a shared compact `.ub` style (utility weight, no sublabels). Reset layout also clears the undo/redo history. Confirmed working live.
