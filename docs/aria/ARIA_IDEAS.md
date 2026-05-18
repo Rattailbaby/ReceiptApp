@@ -6144,6 +6144,46 @@ Surfaced by Caleb 2026-05-16 while Code worked on the layout optimizer;
 named by GPT, endorsed by Claude.
 
 ═══════════════════════════════════════════════
+[2026-05-18] WHAT ARIA IS vs THE EXISTING TOOLS
+═══════════════════════════════════════════════
+
+Status: SAVE ONLY — positioning note + one new mobile idea.
+
+Prompted by a survey of existing PKM / mind-map tools. Each has ONE piece
+of what ARIA does:
+- Obsidian — graph view + local files
+- Tana — multi-dimensional viewing (supertags, view-switching)
+- Logseq — git-backed history of notes
+- Heptabase — card reuse across multiple whiteboards
+- Napkin AI — automated text-to-visual layout
+
+But all of them are information-organization tools. ARIA is not that.
+ARIA is a cognitive continuity system for a specific person working with
+multiple AIs over long sessions.
+
+What does NOT exist anywhere else (ARIA's real territory):
+- Cross-AI continuity — Claude, GPT, and Code all contributing to one system
+- Emergence tracking — why an idea formed, not just what it is
+- The trio governance system — Blind Round, Round Closer, Loaded Witness
+- Session handoff across interruptions and restarts
+- A map that knows YOU specifically — why YOU cared, what YOU were building
+- The web being built FROM the actual work, not imposed on top of it
+
+Analogy: those tools are generic notebooks. ARIA is a notebook written by
+someone who knows exactly how your brain works, built from watching you
+think for months, that updates itself as you go. Nobody has built that.
+
+--- One genuinely new idea worth pursuing ---
+Frictionless Quick-Inject Overlay: a persistent entry widget on the phone
+where you dump a raw thought and the system figures out where it goes.
+Different from anything ARIA has built — the missing mobile piece.
+Connects to the phone-continuity backburner (docs/aria/mobile/README.md);
+sharpen it there when mobile work resumes.
+
+Status: save only. Do not build. Comparison written by Claude; saved at
+Caleb's request 2026-05-18.
+
+═══════════════════════════════════════════════
 🔭 EXTERNAL RESEARCH
 ═══════════════════════════════════════════════
 
