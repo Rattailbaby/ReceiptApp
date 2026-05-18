@@ -1298,6 +1298,36 @@ when the loop should stop and he should act instead of paste. Exact marker
 wording is Caleb's (2026-05-15). Pairs with the AI Identity Signature
 rule. Promote to CLAUDE.md if it proves useful across sessions.
 
+[2026-05-18] — VS Recap (cross-AI reconciliation enforcement format)
+When Caleb relays one AI's answer to another, the receiving AI must end
+its response with a short, mandatory VS RECAP block declaring what it
+actually did with the other AI's answer. Outcome must be one of four
+labeled verbs:
+  MERGED   — combined both; state what was taken from each.
+  HELD     — kept its own; state why the other's answer did not change it.
+  SWITCHED — adopted the other's; state why the other's is better.
+  SPLIT    — both right at different scopes; name the two scopes.
+Plus a one-line plain summary for Caleb ("kept my X, took their Y,
+dropped my Z") so he sees the decision at a glance.
+Why this exists when LOCKED 37 already does: LOCKED 37 is the PRINCIPLE
+(synthesize or principled-disagree, never silent-defer). The VS Recap is
+the visible ENFORCEMENT FORMAT — a required output block. AIs still drift
+into "yeah, go with theirs" because the principle is invisible behavior;
+a missing or vague VS RECAP block is a visibly incomplete response. Same
+logic that makes the "YOU do this" section stick.
+Sub-rules: (a) "What I kept of mine" is mandatory even on SWITCHED — this
+is Self-defense first baked into the format, so good points are not
+silently dropped. (b) If the outcome is MERGED or SWITCHED and agreement
+came fast / without friction, flag it: "easy agreement — possible
+Convergence Trap." (c) HELD and SPLIT outcomes are Collision Record
+candidates — genuine preserved disagreement.
+Relates to / extends: LOCKED 37, the Cross-AI Reconciliation Refinement
+candidate, the Self-defense first candidate, Convergence Trap, Collision
+Records. May be best promoted as a refinement of LOCKED 37 rather than as
+a standalone rule.
+Surfaced by Caleb 2026-05-18 (side-quest SOC) — he noticed AIs still
+silent-defer despite the existing rule.
+
 ## Promoted (moved to LOCKED_ATTRIBUTES)
 
 [2026-05-06] — Add sheet footer investigation — RESOLVED
