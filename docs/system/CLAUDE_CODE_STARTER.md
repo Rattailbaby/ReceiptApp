@@ -33,6 +33,7 @@ ALSO RELEVANT WHEN NEEDED:
 - docs/system/CLAUDE_CLEVER_IDEAS.md — ⭐ shelf at top with ~60 flagged ideas
 - docs/aria/ARIA_IDEAS.md — 5800+ lines of ARIA architecture (use grep/Read offset, don't read linearly)
 - docs/aria/ARIA_README.md — ARIA identity (Ambient Reasoning and Insight Architecture)
+- docs/aria/CONCEPT_GLOSSARY.md — plain-language definitions of ARIA's coined terms (Concept Cards, grouped by family). Read when working on ARIA concepts, the ARIA web, cognitive navigation, or architecture language — or when a session introduces a new coined term or concept. Not needed for Uncrumple-only app/code sessions.
 - docs/system/SYSTEM_EVOLUTION.md — version history of the system itself
 - docs/SESSION_LOG.md — confirmed app patches
 
