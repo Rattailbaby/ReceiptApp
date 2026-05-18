@@ -1330,6 +1330,26 @@ Implemented as HANDOFF COMMAND. "close session" alias was dropped — only "hand
 
 [2026-05-08] — Cross-AI prompt reconciliation / role integrity — PROMOTED → LOCKED 37 CROSS-AI PROMPT RECONCILIATION RULE (2026-05-09)
 
+[2026-05-18] — Creation Carries Reason
+- When a structural element is created — a node, an edge, a rule, a
+  decision — capture WHY in the same act that creates it, not later.
+- Origin: the ARIA web's 47 edges were created as bare {from,to}; only
+  one had a written "why." Reconstructing the rest required an
+  archaeology pass that produced mostly inference-level confidence. The
+  why of a connection is cheap to capture at creation and lossy to
+  reconstruct afterward.
+- This is "preserve emergence before compression" applied to the layers
+  it was never applied to (edges, rules, decisions). Nodes already do it
+  via the emergence / came_from fields.
+- Sub-rules: (a) capture must be frictionless — one question, one
+  sentence — or it gets skipped, which is exactly how it got skipped
+  here; (b) mark reconstructed reasons AS reconstructed (captured-live /
+  direct-evidence / inferred / reconstructed-later) so a guess never
+  poses as original intent; (c) reconstruction is a smell — whenever
+  ARIA has to do archaeology, a capture rule was missing.
+- Surfaced 2026-05-18 from the edge archaeology pass. Name alternatives:
+  No Silent Edges, Capture-at-Creation.
+
 ## Moved Out
 
 [2026-05-07] — Documentation confidence system as signature UX — MOVED to docs/system/ROADMAP.md (2026-05-09)

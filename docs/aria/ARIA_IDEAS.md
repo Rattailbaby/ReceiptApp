@@ -6229,6 +6229,57 @@ Belongs in the Thought Sandbox / Playable Cognition family. Do not build
 until undo/redo is shipped and the idea is scoped.
 
 ═══════════════════════════════════════════════
+[2026-05-18] VISUAL CHANNELS / PERSONAL CUSTOMIZATION LAYER
+═══════════════════════════════════════════════
+
+Status: SAVE ONLY — future layer ("Node Style Overlay"). Personal visual
+tuning that sits on top of canonical graph data without changing it.
+
+THE FRAMING (the useful part): a node has ~5 visual channels, each
+CARRYING MEANING. The design question is not "let users change colors" —
+it is which channels are system-owned (structural truth, shared) vs
+user-owned (personal meaning):
+
+  color        — system          — category identity
+  shape/border — system          — category + build status (redundant
+                                    encoding, good for accessibility)
+  size         — split           — system base = connection count;
+                                    user may add personal weight
+                                    ("this matters to ME")
+  mark/badge   — YOU             — how you relate to it: understood /
+                                    fuzzy / important / revisit
+  opacity      — system-driven    — thread temperature (recency of touch)
+
+THE "MARK" CHANNEL is the highest-value piece and does not exist yet — a
+small badge on a node saying "I understand this" / "I keep avoiding
+this" / "this matters most right now." The Confidence Map made real. Per
+Claude: it does NOT need a full aria_state.json file — it can use
+localStorage, the same way the saved layout already does, so it is
+buildable sooner than "future" implies.
+
+THE TRAP: do not build a settings panel — infinite color pickers,
+opacity sliders, ~20 knobs. A map whose channels all reflect today's
+mood stops meaning anything. Disciplined version: 3 curated theme
+presets (warm-dark current, light/outdoor, high-contrast), NOT infinite
+knobs; plus a small set of meaningful per-node channels (personal size,
+mark).
+
+CHANNEL-COLLISION WARNING: border already encodes build status. Any new
+scheme ("border = confidence" etc.) double-books the channel and must be
+reconciled first — a channel cannot carry two meanings at once.
+
+NODE SHINE / STYLE direction (visual exploration, handed to Claude):
+shine should be smaller, near the edge, more transparent, intentional —
+calm and tactile (glass / paper / wax / stone / ink / candlelight),
+never big cartoon shine, neon glow, or glossy-button look.
+
+ARCHITECTURE NOTE: personal customization is user-state, not canonical.
+The user-state overlay already partly exists as localStorage (the saved
+layout). Extend that rather than waiting on a separate aria_state.json.
+
+Save-only. Framing by Code, endorsed by Claude and GPT, 2026-05-18.
+
+═══════════════════════════════════════════════
 🔭 EXTERNAL RESEARCH
 ═══════════════════════════════════════════════
 
