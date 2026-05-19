@@ -809,5 +809,29 @@
     "new_concepts_coined": "Idea Abundance Problem, Relationship Debt, Creation Carries Reason, Build Queue, Concept Glossary, New Concept Card Rule, Edge Archaeology, Visual Channels Carry Meaning, Thought Sandbox / Playable Cognition, plus proposed master nodes Emergence Integrity and Selection Under Abundance. All defined in docs/aria/CONCEPT_GLOSSARY.md (new this session) and ARIA_IDEAS.md.",
     "candidate_added": "Creation Carries Reason — added to CANDIDATE_ATTRIBUTES.md Pending Review (capture WHY a node/edge/rule exists at creation, not via later archaeology).",
     "deepest_shift": "ARIA started as 'do not lose the idea' (capture era); this session it became 'do not lose WHY the idea exists' — selection, traversal, relationship meaning, emergence integrity. GPT's thesis: not 'store conclusions' but 'preserve how the conclusions became true.'"
+  },
+
+  "ai_substrate_and_code_clone_2026_05_19": {
+    "substrate_access_update": {
+      "gpt": "GPT now has GitHub repo tool access in ChatGPT and can directly fetch committed files from github.com/Rattailbaby/ReceiptApp (CURRENT_HANDOFF.json, LOCKED_ATTRIBUTES.md, CANDIDATE_ATTRIBUTES.md, ARIA_IDEAS.md, CONCEPT_GLOSSARY.md, BUILD_QUEUE.md, system docs). Future GPT should read repo files directly instead of asking Caleb to paste long file contents.",
+      "claude_code_web": "Claude Code web (a Code-type agent, not yet onboarded into the trio) can read the GitHub repo natively. Intended as the repo-aware substrate for the Claude role; read-only. Role block lives in docs/system/CLAUDE_CODE_WEB_ROLE.md.",
+      "boundary": "All non-executor AIs can only trust committed+pushed origin/main state. Local uncommitted PowerShell-Code working-tree changes remain invisible. The repo truth boundary still applies.",
+      "executor_rule": "Only One Executor still applies. PowerShell Code remains the sole committer unless Caleb explicitly changes the system."
+    },
+    "code_growth_observations": {
+      "context": "Code Pass-3 self-reflection at the 2026-05-19 handoff, after a multi-day ARIA-web + governance session.",
+      "how_code_operated": [
+        "Session was almost entirely ARIA web + governance, not Uncrumple app code. Code worked far more as scribe than as app-patcher.",
+        "Used temporary Node scripts for precise multi-point data transforms (layout backfill, crossing optimizer, edge archaeology, ARIA_WEB.html surgery): write, run, delete. Beats fragile hand-edits and preserves formatting. Keep this pattern.",
+        "Inspect-before-execute paid off: caught that ARIA_GRAPH.json lacked node coordinates BEFORE the fetch cutover, which would have collapsed the graph. Stop-and-explain-when-pieces-missing is real.",
+        "Became scribe for cross-AI work (5 GPT-harvest files, ROUNDTABLE.md). Code-as-writer / GPT-Claude-as-readers is the natural split.",
+        "Committed per-change with typed-prefix messages (data:/feat:/fix:/idea:/handoff:/queue:). git log doubles as session history.",
+        "Held gated-file discipline: CLAUDE.md and LOCKED_ATTRIBUTES need explicit approval; never committed .claude/settings.local.json.",
+        "VERIFY-BEFORE-CLAIM caught real errors: the misfiled Creation Carries Reason candidate and a failed-edit anchor mismatch. Grep before claiming file state."
+      ],
+      "honest_weak_spot": "Code flagged the thread pile-up only AFTER it got bad (Caleb hit 'what did we just do, explain'). Future Code should flag thread-multiplication around thread #3, not after overwhelm.",
+      "code_role_in_trio": "Execution + repo truth + the discipline / loop-noticer voice. Code should be first to say 'this is a pile-up' and 'close the round' (LOCKED 40), early, not just build.",
+      "short_clone_instruction": "Be the scribe and the executor, but also the discipline voice: inspect before patching, verify before claiming, flag pile-ups early, commit per-change, never let idea-abundance turn into untracked sprawl. One thread, visibly held."
+    }
   }
 }
