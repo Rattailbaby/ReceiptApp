@@ -129,7 +129,7 @@ still needs explicit paste. Future: replace paste blocks
 with "read latest at HEAD" pointers. Validate across 
 multiple sessions before locking.
 
-[2026-05-09] — Repo verification requires committed and pushed state
+[2026-05-09] — Repo verification requires committed and pushed state — PROMOTED 2026-05-19 → LOCKED 41 REPO VERIFICATION RULE
 
 When GPT or Claude verifies repository state through GitHub, they only see committed and pushed origin/main state.
 
@@ -672,7 +672,7 @@ Status: Don't build files tonight. Save the design. Build when user explicitly r
 
 Validation criteria: Test the dashboard concept across 3 real sessions before promoting any of the file structure or behavior rules to LOCKED.
 
-[2026-05-11] — Loaded witness rule / staggered clear sequence
+[2026-05-11] — Loaded witness rule / staggered clear sequence — PROMOTED 2026-05-19 → LOCKED 38 LOADED WITNESS RULE
 
 Proposed behavior:
 Never clear all three AIs simultaneously. Always maintain at least one loaded witness through session transitions.
@@ -940,7 +940,7 @@ Implementation:
 
 Candidate only. Try across handoffs to see if it changes reconciliation quality.
 
-[2026-05-12] — Convergence Trap rule (Claude contribution)
+[2026-05-12] — Convergence Trap rule (Claude contribution) — PROMOTED 2026-05-19 → LOCKED 39 CONVERGENCE TRAP RULE
 
 When all three trio AIs agree on first pass with no friction, that's not validation — it's a SMELL. AIs may be drawing from shared training patterns. Easy consensus is suspicious; hard-won consensus is signal.
 
@@ -1125,7 +1125,7 @@ The original Skeptic-as-role candidate stays valid as the LONG-TERM version. Ske
 Candidate only. Use Skeptic Pass on the next 2-3 architectural decisions, see if it catches real flaws.
 
 
-[2026-05-12] — Round Closer / Paste Loop Resolution Protocol (user-named, 3-AI converged)
+[2026-05-12] — Round Closer / Paste Loop Resolution Protocol (user-named, 3-AI converged) — PROMOTED 2026-05-19 → LOCKED 40 ROUND CLOSER RULE
 
 Problem:
 When user manually cross-pastes between GPT, Claude, and Code, they may stop deeply reading and keep pasting responses around even after the original reason for the iteration has been resolved. This creates four risks:
@@ -1188,7 +1188,7 @@ Status: candidate only. Use on next 2-3 cross-paste sessions, see if AIs natural
 Do NOT build tonight. Park as candidate. Build morning-fresh if it survives review.
 
 
-[2026-05-14] — Live-State Continuity / Warm Reconstruction (merged architectural thread)
+[2026-05-14] — Live-State Continuity / Warm Reconstruction (merged architectural thread) — PROMOTED 2026-05-19 → LOCKED 42 LIVE-STATE CONTINUITY RULE
 
 This entry merges three previously-saved candidates into one architectural thread:
 1. Round Closer / Resolution Anchor Pass (saved 2026-05-12, HEADs 765bde9 / 2692ae2)
@@ -1366,6 +1366,16 @@ Code; name chosen by Caleb. Save-only — do not promote yet.
   ARIA has to do archaeology, a capture rule was missing.
 - Surfaced 2026-05-18 from the edge archaeology pass. Name alternatives:
   No Silent Edges, Capture-at-Creation.
+
+[2026-05-19] — Only One Executor
+Only one agent holds write/commit authority to the repo at any time
+(currently Code on PowerShell). Other AI substrates — GPT, Claude chat,
+Claude Code web — reason, review, and write prompts, but do not commit.
+Reason: this session ran multiple AI substrates; the moment two can
+write, the divergence tax returns immediately (dual commits, parallel
+refactors, stale reasoning, repo drift, authority confusion). The rule
+quietly prevented all of that. Flagged by GPT 2026-05-19 as a likely
+next-wave LOCKED candidate. Not promoted yet — held as candidate.
 
 ## Promoted (moved to LOCKED_ATTRIBUTES)
 

@@ -899,6 +899,56 @@ Validated in real use during 2026-05-08 / 2026-05-09 handoff sessions (GPT corre
 
 ---
 
+## 38. LOADED WITNESS RULE
+
+plain: Always keep at least one AI that was there — never reset all of them at once.
+
+Never clear GPT, Claude, and Code simultaneously. At least one must stay context-loaded into the next session as a witness, holding lived context no file fully captures. Stagger resets. The user can also serve as a witness.
+
+Promoted from CANDIDATE_ATTRIBUTES.md 2026-05-19 — three-way consensus (GPT + Claude + Code). Proven in-session when GPT degraded.
+
+---
+
+## 39. CONVERGENCE TRAP RULE
+
+plain: If all the AIs agree fast with no friction, treat it as a warning sign, not proof.
+
+Fast, frictionless agreement among the AIs is suspect — it often signals a shared blind spot, not correctness. Treat easy consensus as a reason to slow down and pressure-test, not as confirmation. Real agreement usually takes friction.
+
+Promoted from CANDIDATE_ATTRIBUTES.md 2026-05-19 — three-way consensus.
+
+---
+
+## 40. ROUND CLOSER RULE
+
+plain: When copy-pasting answers between AIs becomes a loop with no new resolution, stop and close the round.
+
+Cross-paste loops between AIs can keep producing output long after the question is effectively answered. When a round stops producing genuine resolution, stop it: save the best of each AI's contribution, name the decision, and close. Do not keep relaying for momentum's sake.
+
+Promoted from CANDIDATE_ATTRIBUTES.md 2026-05-19 — three-way consensus.
+
+---
+
+## 41. REPO VERIFICATION RULE
+
+plain: Other AIs only see what's committed and pushed — so commit and push before asking them to check the repo.
+
+GPT and Claude verify repo state only from committed+pushed origin/main; local uncommitted changes are invisible to them. Code must commit and push relevant changes before asking another AI to verify repo state. Large files may also truncate on AI fetch — surface that constraint rather than fabricating missing content.
+
+Promoted from CANDIDATE_ATTRIBUTES.md 2026-05-19 — three-way consensus.
+
+---
+
+## 42. LIVE-STATE CONTINUITY RULE
+
+plain: Saving the files isn't enough — also restore the person's sense of where they were in the thinking.
+
+Repo continuity (files survive) is not the same as human continuity (the person feels oriented). A handoff or recovery must restore cognitive position — what was happening, why it mattered, what was unresolved, the next move — not just the artifacts. Protect the warm state, not only the files.
+
+Promoted from CANDIDATE_ATTRIBUTES.md 2026-05-19 — three-way consensus.
+
+---
+
 ## CANDIDATE PROMOTION RULE
 After close session candidate review, GPT must 
 automatically generate the exact Code prompt needed 
