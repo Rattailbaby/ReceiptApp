@@ -8732,3 +8732,65 @@ consensus).
 ---
 
 End of GPT substrate-round contributions, 2026-05-19.
+
+═══════════════════════════════════════════════
+[2026-05-19] OVERNIGHT ARIA DIGEST via Claude Code /schedule
+═══════════════════════════════════════════════
+
+Status: SAVE ONLY — strong cross-AI convergence (both Claude and GPT
+independently named this as the single highest-leverage unused feature
+for ARIA after the substrate VS round and feature verification). Do
+NOT build until scheduled-task behavior is tested safely on a non-
+critical job first.
+
+Context: Web-search verification 2026-05-19 confirmed Claude Code
+/schedule and /loop are real, Windows-compatible, and work on the
+Max ($100/mo) plan Caleb runs. The runway exists; the application
+to ARIA does not.
+
+Core idea: Use Claude Code /schedule as a recurring maintenance pass
+over ARIA files — let scheduled Claude/Code inspect parked ideas,
+stale branches, queue drift, and promotion candidates while Caleb is
+away. Produce a morning digest.
+
+Possible jobs to fold into the digest:
+- Scan BUILD_QUEUE.md for stale READY / DOING items (anything sitting
+  >N days without movement).
+- Scan ACTIVE_DESK.md (when it exists) for too many open BRANCHES.
+- Scan CANDIDATE_ATTRIBUTES.md for candidates with repeated validation
+  events (signal for promotion review).
+- Scan ROUNDTABLE.md for unresolved synthesis rounds.
+- Scan ARIA_IDEAS.md for ideas that have resurfaced multiple times
+  across days (repetition = signal).
+- Optionally cross-check CROSS_AI_NOTES.md for stale awareness notes
+  about substrates that have changed since.
+
+Morning digest output buckets:
+- PROMOTE     — ready for promotion review
+- BUILD       — concrete, scoped, ready for next session
+- PARK        — held, mark deferred
+- REJECT      — outdated or superseded
+- ASK CALEB   — needs a human decision
+
+Why this matters: Caleb already has the substrate (Max plan, /schedule,
+parallel agents on Windows). The Idea Abundance Problem + Relationship
+Debt + queue drift are real and growing. An overnight digest turns
+"compost" into an operating rhythm without burning Caleb's daytime
+attention.
+
+Constraints when building:
+- Quota Is Not Permission applies — start with one scheduled job on a
+  narrow scan (e.g., BUILD_QUEUE staleness), prove it, then expand.
+- Read-only first. The digest writes to a single dated digest file,
+  never patches the source files it scans.
+- Only One Executor still holds — the digest surfaces; Caleb + Code
+  decide and commit.
+- Scheduled jobs must be killable from one place (don't scatter
+  /schedule definitions across multiple terminals).
+
+Status: Save only. Do not build. Do not schedule yet. Do not touch
+app code.
+
+Convergence note: GPT and Claude both surfaced this independently in
+their post-feature-verification responses 2026-05-19 — independent
+rediscovery is signal amplification, not duplication.

@@ -1438,6 +1438,15 @@ its own HEAD in handoffs and reports. If a stamp is missing on a
 substantive repo-grounded claim, treat it as unverified.
 Surfaced + endorsed by Claude and GPT 2026-05-19. Save-only.
 
+LIVE VALIDATION EVENT (2026-05-19, same day as surfacing): GPT
+instructed Caleb to "tell Code to add a WINDOWS NOTE to Cheatsheet.md"
+— that exact patch had already shipped 5 minutes earlier in commit
+6b8e705. GPT didn't know because GPT did not stamp the HEAD it read at,
+and the new commit was not relayed. Exactly the failure mode this
+candidate is designed to catch, caught on its first day under
+observation. Claude's call: "as close to 'promote this' as you get
+without the formal ceremony." Flag for promotion review at next handoff.
+
 ---
 
 ### Candidate: Capability is not Authority
@@ -1549,6 +1558,38 @@ research rounds, or outside-critic slots. If a future AI needs to fill
 the "outside lens" role, propose options other than Gemini.
 Surfaced by Caleb directly 2026-05-19. Save-only (effectively a hard
 hold, not a typical candidate-to-promote).
+
+---
+
+### Candidate: Quota Is Not Permission
+Status: Pending Review
+Surfaced: 2026-05-19 (GPT-proposed after substrate VS round + feature
+verification)
+
+Rule: When paid plan limits or tool capacity allow more parallel
+agents, longer background sessions, or recurring automation, do not
+treat that capacity as permission to use it casually.
+
+Parallelism is for inspection, comparison, and bounded research.
+Execution and commits stay serial unless explicitly approved.
+
+Plain: more runway does not mean more agents should drive.
+
+Why: Caleb is on Claude Max ($100/mo) on Windows. The Max plan unlocks
+~5x quota, parallel agents, /bg, /loop, /schedule, --teleport.
+Web-search verification 2026-05-19 confirmed: parallel/background
+sessions consume quota proportionally (10 parallel ≈ 10x burn rate).
+Without this rule, the quota runway becomes a temptation to spin up
+many concurrent writers, which collides with Only One Executor and
+risks repo chaos.
+How to apply: Use parallel agents and /bg sessions for read-only
+inspection, comparison, and research lanes that don't touch the
+working tree. Keep commit paths serial. Don't schedule /loop or
+/schedule jobs that write to main without an explicit decision.
+Distinct from Capability is not Authority: that one is about whether
+an AI may act at all; this one is about how aggressively a permitted
+AI should act when capacity allows.
+Surfaced by GPT 2026-05-19. Save-only.
 
 ---
 
