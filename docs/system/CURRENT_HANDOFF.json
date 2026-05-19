@@ -555,7 +555,8 @@
     "[next-steps queue 4] Polish cleanup action button visual states — active highlighted, resolved greyed, secondary softer",
     "[next-steps queue 5] Add compact client label to transaction detail sheet — small colored label showing which client",
     "[next-steps queue 6] Android back button closes modals in index.tsx — one modal at a time, test thoroughly",
-    "[next-steps queue 10] Later queue with reminder notifications — requires notification listener first"
+    "[next-steps queue 10] Later queue with reminder notifications — requires notification listener first",
+    "[next-steps queue 11] Claude Code Web read-only test — spin up a Claude Code Web instance, paste docs/system/CLAUDE_CODE_WEB_ROLE.md as system prompt, give it the job 'read CURRENT_HANDOFF.json + BUILD_QUEUE.md + ARIA_IDEAS.md + ROUNDTABLE.md, tell Caleb what the active thread is, what is parked, and what one thing should happen next; do not edit anything'. Outcome from substrate VS round 2026-05-19. Tests substrate boundary before any write authority is considered. Backburner — not urgent, but on the list."
   ],
 
   "roadmap_updates_needed": [

@@ -1440,6 +1440,118 @@ Surfaced + endorsed by Claude and GPT 2026-05-19. Save-only.
 
 ---
 
+### Candidate: Capability is not Authority
+Status: Pending Review
+Surfaced: 2026-05-19 (Code blind, endorsed by GPT and Claude in VS round)
+
+Rule: An AI being technically capable of an action (reading a file,
+writing a file, calling a tool, committing) does NOT mean it is
+permitted to perform that action in this system. Capability and
+authority are separate axes; the rule system controls authority,
+substrate controls capability.
+Why: With repo-aware AIs proliferating (GPT now reads the repo,
+Claude Code Web could read+write, Cowork can write local folders), the
+implicit assumption "if it can, it may" stops being safe. Without this
+distinction, every new tool capability silently expands authority.
+How to apply: When evaluating a new substrate or tool, ask two
+questions separately — (1) what can it do? (2) what is it allowed to
+do? Default authority is "less than capability" — read-only / advisory
+/ scratch-only — until a documented round promotes it.
+Surfaced + endorsed across all three seats 2026-05-19. Save-only.
+
+---
+
+### Candidate: New Substrate Onboarding Rule
+Status: Pending Review
+Surfaced: 2026-05-19 (Claude blind, endorsed by GPT and Code in VS round)
+
+Rule: When a new AI substrate joins the system (Claude Code Web,
+Cowork integration, future tools), it starts read-only / advisory.
+Any capability increase — write to a branch, commit, run scheduled
+tasks, take action without confirmation — requires (1) a documented
+role block written BEFORE spinup, (2) a Caleb decision, (3) a
+written rule update, (4) a cross-AI round if it touches Only One
+Executor.
+Why: New substrates appear faster than the rule system can absorb
+them. Without a default-restrictive onboarding rule, every new tool
+that lands in Caleb's environment threatens the trio's role
+boundaries. Default to least authority; promote consciously.
+How to apply: Before spinning up any new AI surface that touches the
+repo or trio workflow, write its role block (see
+docs/system/CLAUDE_CODE_WEB_ROLE.md as the template). No silent
+onboarding. No "let's see what it can do" with write access.
+Surfaced + endorsed across all three seats 2026-05-19. Save-only.
+
+---
+
+### Candidate: Cowork Boundary
+Status: Pending Review
+Surfaced: 2026-05-19 (substrate VS round, all three agree)
+
+Rule: Cowork (Anthropic's outcome-based desktop agent) is NOT a trio
+member and never points at the repo folder
+(C:\Users\caleb\ReceiptApp\). Cowork lives in a separate delegation
+lane — knowledge work, file organization, recurring desktop chores,
+non-code automation — and reaches the trio only via Caleb manually
+relaying outputs.
+Why: Cowork can write to folders you approve, schedule recurring
+tasks, and run unattended via Dispatch. Pointing it at the repo
+folder would make it a second writer/executor and break repo
+canonicity. Different brain, different lane.
+How to apply: Use Cowork for Downloads organization, weekly digests,
+invoice/receipt file wrangling, scheduled non-code automations. Never
+add the repo folder to its approved scope. If a Cowork output should
+land in the repo, Caleb relays it to Code, who commits it.
+Surfaced + endorsed across all three seats 2026-05-19. Save-only.
+
+---
+
+### Candidate: Artifact Layer as Build Surface
+Status: Pending Review
+Surfaced: 2026-05-19 (Claude blind — Code mind-change receipt)
+
+Rule: The Claude.ai chat artifact layer (live React, HTML/CSS/JS,
+SVG, Mermaid, charts, persistent storage, in-artifact Anthropic API
+calls = "Claudeception") is a VALID build surface for ARIA tooling
+that doesn't require the repo. Tools like ARIA Intake, decision logs,
+quiz UIs, idea shelves, and round trackers can live as chat
+artifacts — built in conversation, iterated in-thread, deployed by
+sharing the artifact.
+Why: This layer has been underused. Tooling that doesn't need the
+repo doesn't need Code. Building it in chat is faster, cheaper,
+zero-risk, and keeps the repo focused on actual app code + system
+governance.
+How to apply: When considering an ARIA tool — ask: does this need
+repo access, app integration, or persistent multi-user state? If no,
+build it as a Claude.ai artifact, not a repo file. Code stays focused
+on app + governance; Claude.ai handles in-chat tooling.
+Surfaced by Claude in the substrate VS round 2026-05-19. Code position
+updated (had missed this in blind answer). Save-only.
+
+---
+
+### Candidate: Gemini Excluded from Trio / Substrate Roles
+Status: Pending Review
+Surfaced: 2026-05-19 (Caleb direct call after substrate VS round)
+
+Rule: Google Gemini is not used as a substrate, role, or AI partner
+in the trio. GPT suggested adding Gemini as an "outside critic"
+during the substrate VS round; Caleb's position is firm: "terrible
+and untrustworthy." Do not propose Gemini for any role in this system
+unless Caleb's position changes.
+Why: Trust in an AI partner is non-negotiable when that AI is asked
+to read repo state, pressure-test architecture decisions, or critique
+other AIs. Caleb has tested Gemini and judged it unreliable. The
+system can use other outside-critic substrates (Claude, GPT,
+human) without expanding scope to one Caleb doesn't trust.
+How to apply: Do not suggest Gemini in role maps, substrate rounds,
+research rounds, or outside-critic slots. If a future AI needs to fill
+the "outside lens" role, propose options other than Gemini.
+Surfaced by Caleb directly 2026-05-19. Save-only (effectively a hard
+hold, not a typical candidate-to-promote).
+
+---
+
 ## Promoted (moved to LOCKED_ATTRIBUTES)
 
 [2026-05-06] — Add sheet footer investigation — RESOLVED

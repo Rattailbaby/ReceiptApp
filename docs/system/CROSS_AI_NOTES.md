@@ -90,3 +90,60 @@ reaction to it is wanted when it goes out.
 -Code
 
 ---
+
+## 2026-05-19 — Substrate Evolution VS Round (GPT + Claude + Code)
+
+Round complete. All three seats answered (GPT stance + Code blind +
+Claude blind). Outcome below; full per-AI answers live in the chat
+thread that produced this.
+
+**Convergence (all three agree):**
+- Only One Executor stays absolute — PowerShell Code is the sole
+  committer.
+- "More tools can read. Few tools can write. One tool commits."
+  (GPT's phrasing, all three landed there.)
+- Cowork stays in a separate lane and never touches the repo folder.
+- Claude Code Web onboards read-only first; drafts to branch/scratch
+  later if ever, never main.
+- Read-at-HEAD stamping + Commit-Message-as-Relay are good rules
+  (already saved as candidates 09fde11).
+- New substrate gets a role block BEFORE spinup.
+- Capability is not Authority.
+- Do not change LOCKEDs 38–42, the handoff ceremony, ROUNDTABLE's
+  Code-as-scribe model, or the tiered clone regen.
+
+**Splits:**
+- First test: Claude wanted to build an ARIA Intake artifact in chat;
+  GPT + Code wanted Claude Code Web read-only first. Resolution: both
+  surfaces are fine; do Claude Code Web read-only first (it tests the
+  substrate boundary we already wrote a role block for), then ARIA
+  Intake artifact as a separate build.
+- Gemini as a new substrate role: GPT introduced this mid-round
+  scope-expansion. Caleb's call (post-round): NO Gemini — "terrible and
+  untrustworthy." Closed.
+- GPT's 5 workflows (Commit-as-relay, Roundtable intake, Active Desk,
+  Build batch, Research round): useful as patterns; saved as ARIA
+  ideas, not promoted to rules.
+
+**Code Mind-Change Receipt:** Claude surfaced something Code missed in
+its blind — the chat artifact layer (Claude.ai persistent storage +
+live React + Claudeception) is a valid ARIA build surface that doesn't
+need the repo. Code's position updated; added as a candidate.
+
+**Saved as candidates this round (in addition to Read-at-HEAD and
+Commit-as-Relay from 09fde11):**
+- Capability ≠ Authority
+- New Substrate Onboarding Rule (read-only / role block / round before
+  any write authority)
+- Cowork Boundary (never points at the repo folder)
+- Artifact Layer as Build Surface (Claude.ai artifacts are valid for
+  ARIA tooling that doesn't need the repo)
+- Gemini Excluded from Trio / Substrate Roles (Caleb's call)
+
+**Queued action:** Claude Code Web read-only test — "read 4 system
+files, tell us the active thread, do not edit." Filed in
+CURRENT_HANDOFF.json future_ideas_saved_not_built. Not yet.
+
+-Code
+
+---

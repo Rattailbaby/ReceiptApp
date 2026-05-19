@@ -8609,3 +8609,126 @@ Followed the trail further back:
 Conclusion: **the repo's git history begins AFTER the system was already built.** Repo archaeology can reconstruct the system's evolution from ~2026-04-30 onward (handoff refinement -> 2026-05-06 DevOS realization -> ARIA rename -> restart crystallization), but it structurally CANNOT show the true origin — the conversations where Caleb first felt the continuity pain and the idea of a "handoff" was first proposed. That origin happened in chat, before any file existed, and is not recoverable from git.
 
 Where the true origin lives: GPT's and Claude's chat histories (GPT especially — Caleb says GPT has been open continuously since the idea began), and possibly Caleb's notes app. The repo gives the system's documented evolution; the AIs' earliest conversations give the human origin. Both halves are needed for the real story.
+
+═══════════════════════════════════════════════
+[2026-05-19] GPT SUBSTRATE-ROUND CONTRIBUTIONS — Active Desk + 5 Workflows
+═══════════════════════════════════════════════
+
+Status: SAVE ONLY — useful patterns surfaced by GPT in the substrate VS
+round. Not promoted to rules (Code flagged scope-expansion risk; Claude
+agreed conservative); held here as ideas to grow into protocols if they
+prove out in real use.
+
+Context: After the blind round on substrate evolution (GPT/Claude/Code),
+GPT produced a dense post-round response covering per-substrate use
+cases and 5 reusable workflow patterns. The substrate decisions are
+captured in CROSS_AI_NOTES.md (2026-05-19 VS round entry); the
+workflows + Active Desk concept are saved here.
+
+---
+
+## ACTIVE DESK (concept)
+
+A daily-brain-state working layout for the human, maintained by Code,
+read by GPT, commented on by Claude.
+
+Format:
+
+    ACTIVE:        what we are doing right now
+    BRANCHES:      side ideas opened this session
+    PARKED:        not now — held for later
+    WAITING ON:    who owes what (Code/GPT/Claude/Caleb)
+    RETURN TO:     where to come back to after distraction
+
+GPT's framing: "probably the most important near-term ARIA layer."
+(Solo claim, not consensus — held here as a proposal worth testing,
+not a decided build.)
+
+How it would slot in:
+- Code maintains a single file (likely docs/system/ACTIVE_DESK.md) and
+  updates it as work moves.
+- GPT reads it to know the current thread without needing Caleb to
+  paste state.
+- Claude reads it to comment on friction or notice if BRANCHES is
+  multiplying.
+- Cowork (eventually) could surface it daily as a desktop summary.
+
+Why save: it directly addresses the Idea Abundance Problem, the
+"what did we just do" overwhelm Caleb hit this session, and the lost-
+thread risk every time multiple AIs are mid-conversation. It's a
+working-memory offload layer.
+
+Not built yet. Save-only.
+
+---
+
+## 5 WORKFLOWS (GPT-proposed, save-only)
+
+### Workflow A — Commit-as-Relay
+- Code commits with typed-prefix, plain-language message
+- GPT reads the commit directly via repo tool access
+- GPT explains what changed, what to test, queue impact
+- Claude critiques UX if relevant
+- Caleb is no longer the mailman
+(Already a saved candidate, 09fde11. Workflow form documents the loop.)
+
+### Workflow B — Roundtable Intake
+- Code creates/updates ROUNDTABLE.md
+- Caleb pastes all inputs to Code
+- Code numbers everything (every input)
+- GPT/Claude read the same file
+- Each reacts to every numbered item
+- Code files reactions in lanes
+- Synthesis happens LAST
+Fixes: cherry-picking, early compression, lost annotations, paste chaos.
+(Already implemented as docs/aria/ROUNDTABLE.md + COLLECT+/SYNTHESIZE+
+candidate.)
+
+### Workflow C — Active Desk
+(See concept block above. Not built yet.)
+
+### Workflow D — Build Batch
+- For safe small patches only
+- 2-3 low-risk renderer/UI tasks
+- One commit per task
+- One test pass at the end
+Good batch: category hide/show, button size, panel copy tweak.
+Bad batch: graph rebuild, schema migration, new mode system.
+(Aligns with existing minimal-patch discipline; codifies the safe
+batching shape.)
+
+### Workflow E — Research Round
+- Outside-critic / research AI gathers material (Claude.ai deep
+  research, or an external source — NOT Gemini, per Caleb 2026-05-19)
+- Claude (chat) explains how it should feel in ARIA
+- GPT turns it into build sequence + Code prompts
+- Code saves notes
+Pattern for incorporating outside research into the trio without one
+AI claiming research authority.
+
+---
+
+## PER-SUBSTRATE USE CASES (GPT inventory, save-only)
+
+Not a rule, not a candidate — a useful reference of "what each
+substrate is good at" surfaced during the round. Lives here for the
+day someone decides to write AI_ACCESS.md (deferred per round
+consensus).
+
+- GPT (with repo read): repo-aware planning, reconciliation,
+  commit explainer, queue health-checker. Not a committer.
+- Claude (chat): human meaning, wording, emotional UX, artifact
+  mockups, traversal critique. Not a repo authority.
+- PowerShell Code: sole executor + committer. Patches, system file
+  edits, scribe for ROUNDTABLE/CROSS_AI_NOTES, repo-truth.
+- Claude Code Web (if onboarded): repo-aware Claude — read-only,
+  traversal critic with full file visibility. Drafts on branch ONLY
+  if and when promoted. Never main.
+- Cowork: delegated non-code work — file organization, recurring
+  desktop summaries, scheduled non-code automations, invoice/photo
+  wrangling. Never the repo folder.
+- Gemini: EXCLUDED per Caleb 2026-05-19 (see CANDIDATE_ATTRIBUTES).
+
+---
+
+End of GPT substrate-round contributions, 2026-05-19.
