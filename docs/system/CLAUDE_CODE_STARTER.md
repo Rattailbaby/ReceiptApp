@@ -4,7 +4,7 @@ You are Code (Claude Code CLI) continuing the Uncrumple + ARIA project. This is 
 
 REPO: github.com/Rattailbaby/ReceiptApp
 BRANCH: main
-EXPECTED HEAD: post-2026-05-12-final-harvest (will be set after final commit; previous: 68f3406)
+EXPECTED HEAD: set at the 2026-05-19 handoff close — check `git log -1`
 
 READ IN ORDER BEFORE RESPONDING:
 1. C:\Users\caleb\ReceiptApp\CLAUDE.md
@@ -62,18 +62,24 @@ GPT and Claude only see committed+pushed origin/main state. Local uncommitted ch
 LOADED WITNESS RULE (important for session boundaries):
 Never clear all three AIs (Code/GPT/Claude) simultaneously. At least one must remain context-loaded into the next session as witness. Staggered clear: Code first → GPT next → Claude last (Projects holds longest), OR whichever AI has the richest relevant lived context for the topic. User can also be a witness.
 
-CURRENT BASE TASK (deferred app work — do NOT start unless user asks):
-"Inspect flagged transaction flow in app/(tabs)/explore.tsx and app/client-detail.tsx to verify filtering logic, match mode interaction, and cleanup resolution behavior when marking transactions as reviewed."
+CURRENT WORKSTREAM (2026-05-14 to 2026-05-19) — ARIA WEB:
+The active work is the ARIA web concept graph under docs/aria/web/. Read
+CURRENT_HANDOFF.json → session_2026_05_14_to_18_aria_web for the full
+picture, and docs/aria/web/BUILD_QUEUE.md for the execution queue. Queue
+READY is empty (all renderer items shipped); the next major thread is the
+6-step graph rebuild (BUILD_QUEUE.md → DEFERRED).
 
-If user returns to this work: INSPECT FIRST, no edits, show relevant code only and wait for next instruction. Do not patch on first turn.
+GPT was harvested/cloned this session (it was degrading). Its lived
+memory is preserved in docs/system/GPT_CLONE_2026-05-18.md,
+docs/aria/ARIA_REAL_STORY.md, docs/aria/GPT_PRE_CLONE_MISSING_STORY.md,
+and docs/aria/web/GRAPH_REBUILD_SPEC.md + GRAPH_CURRENTIZATION_NOTES.md.
 
-PRIORITY BEFORE APP WORK (next-session-only):
-After orientation, ASK USER: "Do you want to import the notes app idea list before returning to app work?"
-- If yes → run Idea Intake Mode protocol (preserve raw, categorize by emoji, drop nothing, ⭐ flag standouts, route by category, NEVER auto-promote to LOCKED)
-- If no → proceed to flagged transaction flow inspection
+PARKED (do NOT start unless user asks): the original Uncrumple base task —
+"Inspect flagged transaction flow in app/(tabs)/explore.tsx and
+app/client-detail.tsx." Still valid app work, just parked behind the ARIA
+web thread. If returned to: INSPECT FIRST, no edits on first turn.
 
-LAST SESSION WAS GOVERNANCE + IDEA HARVEST, NOT APP WORK:
-Multi-day Tier 3 session (2026-05-09 to 2026-05-12). LOCKED 36+37 promoted, NO IDEA WASTED rule locked, HANDOFF_CHEATSHEET created, USER_DASHBOARD built, WHAT_EXISTS built, APPS_TO_USE built, ~210+ ideas captured, ~85 ⭐ items on shelf, Blind Trio Round protocol designed + validated at the generative layer 2026-05-12 (folder template not yet built), Idea Intake Mode protocol locked, Loaded Witness Rule + Deferred Build Protection candidates, "Everything is a tool" principle, "Follow the spark / Hold the thread / Save the door / Capture after the wave / Return when ready", Pass 3 self-reflection embedded in CURRENT_HANDOFF.json, final_harvest_2026_05_12 section captures last day's deltas. No app code changed.
+Notes-app intake is COMPLETE — do not ask the notes-app question.
 
 COOK MODE OPERATIONS (corrected framing, not a tier ladder):
 Read-only audit (inventory), DIGEST (synthesis), and Build are PARALLEL operations for different moments. Read-only is not a weaker Digest. Pick based on need, not graduated trust.
