@@ -1395,6 +1395,51 @@ First run implemented as docs/aria/ROUNDTABLE.md. If the pattern proves
 out, the standing form is a per-round folder (docs/trio_rounds/).
 Surfaced + converged across GPT, Claude, and Code 2026-05-19. Save-only.
 
+---
+
+### Candidate: Commit-Message-as-Relay
+Status: Pending Review
+Surfaced: 2026-05-19 (Code blind ideas, after GPT got repo read access)
+
+Rule: Because GPT (and any future repo-aware AI) can now read `git log`
+directly, the typed-prefix commit message IS the cross-AI changelog. Code
+writes commits to be legible to other AIs — what changed, why, in plain
+language — so non-executor AIs read the commit instead of asking Caleb
+to paste "what changed since last time."
+Why: GPT's new repo read capability shifts the relay path. The commit
+log is already canonical and dated; treating it as the channel removes
+a whole class of paste-relay friction Caleb has been carrying manually.
+Saves Caleb tokens and reduces stale-context errors.
+How to apply: Code commit-message discipline — typed prefix
+(feat:/fix:/data:/idea:/handoff:/queue:/spec:/log:/docs:/candidate:),
+plain-language body that explains the intent of the change, not just the
+files touched. Other AIs treat `git log` as the authoritative "what
+happened recently" feed when they have repo access.
+Surfaced + endorsed by Claude and GPT 2026-05-19. Save-only.
+
+---
+
+### Candidate: Read-at-HEAD Stamping
+Status: Pending Review
+Surfaced: 2026-05-19 (Code blind ideas, refined by Claude + GPT)
+
+Rule: Every repo-aware AI states the HEAD commit hash it read at when
+quoting or reasoning from repo files — e.g. "Read at HEAD b2ccae6." If
+Code commits after that timestamp, everyone instantly knows that AI's
+view of the repo may be stale.
+Why: With GPT (and potentially Claude Code Web) reading the repo
+directly, multiple AIs can hold different snapshots of the same files
+at the same time. Without a hash stamp there's no visible signal of
+who's stale. One line per AI verification kills a whole class of "AI is
+reasoning from an old picture" errors.
+How to apply: Repo-aware AIs prepend or append "Read at HEAD <short
+hash>" to any analysis that depends on repo file contents. Code stamps
+its own HEAD in handoffs and reports. If a stamp is missing on a
+substantive repo-grounded claim, treat it as unverified.
+Surfaced + endorsed by Claude and GPT 2026-05-19. Save-only.
+
+---
+
 ## Promoted (moved to LOCKED_ATTRIBUTES)
 
 [2026-05-06] — Add sheet footer investigation — RESOLVED
