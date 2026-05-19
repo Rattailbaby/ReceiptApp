@@ -34,6 +34,14 @@
 
 ---
 
+📝 Install the "Markdown Preview Enhanced" extension (by shd101wyy) — Extensions tab (Ctrl+Shift+X), search, install. Then `Ctrl+Shift+V` opens a full-screen rendered preview of any .md file, or `Ctrl+K V` opens it side-by-side so you can edit on the left and watch it render live on the right. Killer for a doc-heavy repo. Supports mermaid diagrams, tables, math.
+
+---
+
+📝 If VS Code warns "newer version on disk" or shows save conflicts, that means Code edited the files outside the editor (during commits). NEVER hit Save / Keep Editor Version — that would overwrite the commits. Always click Revert / Don't Save / Discard. The fastest reset when conflicts pile up is File → Close All Editors (`Ctrl+K W`), then reopen what you need. `git status` is the truth source, not the editor's save dialog.
+
+---
+
 ## 🔧 Git
 
 ---
