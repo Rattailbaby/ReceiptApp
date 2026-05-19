@@ -1,5 +1,32 @@
 # Claude Ecosystem Cheatsheet
 
+## ⚠️ Caleb's setup — read first (verified 2026-05-19)
+
+**Plan:** Claude Max ($100/mo) — gets ~5x Pro quota, all PRO/MAX-gated
+features unlocked, priority access to previews.
+
+**Platform:** Windows. The following features are **Mac-only as of
+March 2026** and do NOT work for you yet (Anthropic has not announced a
+Windows timeline):
+
+- **Computer Use** — appears under Claude Chat (MAX), Claude Code (PRO),
+  and Cowork (PRO). Mark all three as N/A on Windows.
+- **Dispatch from phone** — appears under Claude Code and Cowork. Also
+  macOS-restricted. Mark both as N/A on Windows.
+
+Everything else in this cheatsheet IS available on Windows + Max.
+
+**Verified real and Windows-compatible** (sample, not exhaustive):
+Cowork (GA April 9, 2026, all paid plans), Claude Code `/bg`, `/loop`,
+`/schedule`, `/teleport`, parallel agents (Agent View, May 11, 2026),
+Claude.ai Publish Artifact button (all plans, real permanent URL).
+
+**Quota warning:** parallel + background + scheduled sessions all consume
+your subscription quota. Running 10 parallel = ~10x burn rate. Use
+deliberately, not casually.
+
+---
+
 ## Claude Chat
 
 ### Visuals & interactive
