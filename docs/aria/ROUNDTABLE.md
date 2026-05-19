@@ -31,7 +31,9 @@ time). CONFLICT: graph vs stack UI. Waiting for next."*
 
 **SYNTHESIZE+** → the batch is complete. Now react in full: compare,
 merge, disagree, rank. React to EVERY numbered item — a skipped number
-is a visibly incomplete reaction.
+is a visibly incomplete reaction. Mark each item AGREE / DISAGREE /
+EXPAND / MERGE / DEFER / BUILD-NOW / SAVE-ONLY, with a concise reason
+(go longer only for load-bearing items).
 
 (Future refinement: `SOFT+` — a middle mode where tiny observations are
 allowed but no full synthesis. Not used yet.)
@@ -56,8 +58,13 @@ allowed but no full synthesis. Not used yet.)
   human orientation).
 
 ## THE INPUTS
-(Code fills this — the 6 annotated responses, every distinct idea
-numbered 1..N. Status: awaiting the 6. Say COLLECT+ to begin.)
+(Code fills this. Format per item — Caleb's annotation stays ATTACHED to
+the idea it belongs to, never floated up as a header, because the
+annotation is signal about which ideas hit hardest:
+    Item N — [source AI / which response]
+    [the idea]
+    Caleb: [annotation, if present]
+Status: awaiting the 6. Say COLLECT+ to begin.)
 
 ## CLAUDE REACTION
 (empty — fills on SYNTHESIZE+; reacts to every numbered item.)

@@ -1377,6 +1377,24 @@ refactors, stale reasoning, repo drift, authority confusion). The rule
 quietly prevented all of that. Flagged by GPT 2026-05-19 as a likely
 next-wave LOCKED candidate. Not promoted yet — held as candidate.
 
+[2026-05-19] — COLLECT+ / SYNTHESIZE+ Protocol (multi-input rounds)
+When Caleb says COLLECT+, the AI enters intake mode: ingest only, no full
+synthesis, no importance compression. After each pasted item it gives a
+SHORT receipt tagging what it noticed — REPEATED (signal: a theme seen
+before) / UNIQUE / CONFLICT / EXPAND — and nothing more. When Caleb says
+SYNTHESIZE+, the AI reacts in full to every item, marking each AGREE /
+DISAGREE / EXPAND / MERGE / DEFER / BUILD-NOW / SAVE-ONLY. Optional SOFT+
+= small observations allowed, no full synthesis.
+Why: dumping many AI responses at once causes "importance compression" —
+the AI collapses toward the loudest signal and drops nuance, weak-but-
+important points, and repeated themes. Deferred synthesis prevents that.
+Repetition across AIs is signal amplification, not redundancy — preserve
+it. Code is the scribe (writes the shared file); the human stays visibly
+in the loop (no silent autonomous AI-to-AI).
+First run implemented as docs/aria/ROUNDTABLE.md. If the pattern proves
+out, the standing form is a per-round folder (docs/trio_rounds/).
+Surfaced + converged across GPT, Claude, and Code 2026-05-19. Save-only.
+
 ## Promoted (moved to LOCKED_ATTRIBUTES)
 
 [2026-05-06] — Add sheet footer investigation — RESOLVED
