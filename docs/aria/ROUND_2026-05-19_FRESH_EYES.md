@@ -673,6 +673,152 @@ held role discipline throughout. Queue 11 test outcome positive.
 
 ---
 
+### Claude Code Web — Cluster B deep dive (2026-05-20, second pass per cluster-pass format)
+
+**Reactor:** Claude (Claude Code Web seat, acting as Claude role)
+**Read at HEAD:** f330e29 (the cluster-pass plan commit — read AFTER the all-179 pass at 196aa89)
+**Format:** Strict 10-field cluster reaction per GPT's spec
+**Status:** Substrate test #2 — also PASSED (read-only, HEAD-stamped, stayed in Cluster B scope, did not drift)
+
+#### 1. Core problem this cluster is naming
+
+ARIA has long-term semantic memory (the graph), execution memory (Code's filesystem authority), and between-session memory (CURRENT_HANDOFF.json + SESSION_LOG). What it does **not** have is a live, within-session "what's hot right now" surface — a place that holds Caleb's volatile attention while he's working, not after he closes. The cluster is naming that missing layer.
+
+#### 2. Strongest repeated signal across items
+
+Six independent sources (GPT, Claude chat, Code, three Fresh AIs) converged on the same artifact under five different names: ACTIVE_DESK.md / TODAY.md / NOW.md / ARIA_STATUS.md / context/now.md. **The convergence IS the signal.** When six reasoners under different prompts independently propose the same shape, the shape is real. The naming proliferation is noise; the structure (a small, volatile, session-scoped state file with ~5 fields) is the consensus.
+
+#### 3. Best unique idea
+
+**#18 — "Write NOW.md TO A FUTURE AI, not to yourself."** This is the cluster's load-bearing forcing function. When Caleb writes for himself, he uses his own shorthand and skips what he "already knows." Writing for an external reader (which is what the next session's AI is) exposes the assumed-but-not-stated. This single framing change is what makes the file useful at cold-start instead of becoming Caleb's personal scratch pad. It also doubles as a Voice Document mirror (Cluster M) — drafting for an external reader is the act that protects authorship.
+
+#### 4. Conflict / risk inside the cluster
+
+Four real risks, ranked:
+
+- **Risk #1 — Naming proliferation reproduces the problem.** Five names for one artifact is exactly what Caleb (#140) said NOT to do. Pick one name and commit before any file is created. Recommendation: `ACTIVE_DESK.md` — Caleb's strongest reaction in the cluster was attached to that exact phrase (#12: "THIS IS SO IMPORTANT HOW DID I MISS IT"). TODAY.md collides with daily-note conventions; NOW.md is too generic; ARIA_STATUS.md sounds like a system health endpoint.
+
+- **Risk #2 — Overlap with CURRENT_HANDOFF.json that nobody named.** The handoff JSON already tracks `working_features / active_issue / next_step / temporary_items`. ACTIVE_DESK.md will track ACTIVE / OPEN BRANCHES / PARKED / WAITING ON / RETURN TO. **Significant field overlap.** Not duplication if the distinction is held: handoff = between-session; desk = within-session. If the distinction blurs → context-drift failure mode of Cluster F. Decide the boundary explicitly, write it at the top of the desk file.
+
+- **Risk #3 — #17's three-tier (CORE/NOW/DECISIONS) proposes files that mostly already exist.** CORE.md ≈ LOCKED_ATTRIBUTES.md. DECISIONS.md kind of exists in SESSION_LOG. NOW.md is the new piece. **Don't create CORE.md and DECISIONS.md as new files** — that's three new files when one is needed. Architecture mental model is correct; implementation is "complete the structure, don't rebuild it."
+
+- **Risk #4 — #21 (Session Thread Map widget) jumps to UI before substrate exists.** Dashboard-before-database. Defer until ACTIVE_DESK.md has been in active use for 2 weeks.
+
+#### 5. Caleb signal
+
+Strongest authorship signal in the round attached to this cluster:
+- **#12 "THIS IS SO IMPORTANT HOW DID I MISS IT. this is exactly right."** — equal weight to "core insight to how ARIA works" (#100) and "great thesis" (#33). Direct authorship endorsement of ACTIVE_DESK as the right primitive.
+- **#19 "well done!"** — reinforcement on external-prefrontal-cortex framing.
+- Implicit: Caleb wants the eventual interactive UI version (#12 annotation), but did NOT say "build UI first." Named the importance of the *layer*; did not specify the surface.
+
+#### 6. BUILD NOW — smallest concrete next move
+
+One file: **`docs/aria/live/ACTIVE_DESK.md`**
+
+Five sections, fixed names: ACTIVE / OPEN BRANCHES / PARKED / WAITING ON / RETURN TO.
+
+Rules:
+- Written by Code, not Caleb (initially). Code updates at session close.
+- Overwrite freely. Not a log. (SESSION_LOG is the log.)
+- One-screen cap. If past one screen, it's a warehouse not a desk.
+- Written to a future AI (per #18).
+- Top-of-file boundary statement re: CURRENT_HANDOFF.json (mitigates Risk #2).
+
+#### 7. SAVE ONLY — keep but not act on
+
+- **#17 three-tier rename audit** — don't rename LOCKED_ATTRIBUTES → CORE.md and SESSION_LOG → DECISIONS.md just to match the framing. Run the desk for 2 weeks, then audit.
+- **#21 Session Thread Map widget** — UI version. Build only after 2 weeks of substrate use.
+- **#19 "external prefrontal cortex" framing** — pitch language, not a file.
+- **#20 "spine not feature"** — principle. ARIA thesis statement.
+
+#### 8. DEFER / REJECT
+
+- **DEFER #13 TODAY.md name** — date-implication is wrong (overwritten by state-change, not date).
+- **DEFER #15 NOW.md name** — too generic.
+- **DEFER #16 ARIA_STATUS.md / context/now.md names** — technical-sounding, violates #140.
+- **DEFER (not reject) #17 three-tier rename** — architecture right, timing wrong.
+- **No outright rejections** — every item is build-now, save-only, or a naming variant.
+
+#### 9. Smallest next action
+
+**File:** `docs/aria/live/ACTIVE_DESK.md`
+
+**Protocol:**
+1. Code creates the file at session close, populates the five sections based on session state.
+2. Caleb reads it at session open BEFORE reading CURRENT_HANDOFF.json — desk gives "where am I" in 30 sec; handoff gives "how did I get here."
+3. Top-of-file boundary: "ACTIVE_DESK = live within-session state. CURRENT_HANDOFF.json = between-session continuity. They overlap deliberately; this file overwrites freely, the JSON is structured."
+4. After 2 weeks: audit whether this replaces friction; should anything from CURRENT_HANDOFF move here permanently?
+
+#### 10. Code prompt (paste-ready)
+
+```
+Create docs/aria/live/ACTIVE_DESK.md.
+
+Do not modify any other files.
+Do not modify CURRENT_HANDOFF.json or SESSION_LOG.md as part of this commit.
+Do not create CORE.md or DECISIONS.md — those are out of scope.
+
+File content (exact — preserve the boundary line, the "to a future AI" framing, and the five section headers):
+
+# ARIA Active Desk
+
+Live within-session state. Overwritten freely as work moves.
+This is NOT a log — SESSION_LOG.md is the log.
+This is NOT between-session continuity — CURRENT_HANDOFF.json is that.
+This IS the desk: what is on Caleb's working surface right now,
+written for a future AI to read at cold start.
+
+Last updated: [Code fills: YYYY-MM-DD HH:MM session-N]
+HEAD when written: [Code fills: commit hash]
+
+---
+
+## ACTIVE
+(What is being worked on right now. One item. If more than one, the rest belong in OPEN BRANCHES.)
+
+- (placeholder — Code fills at next session close)
+
+## OPEN BRANCHES
+(Started but paused. Each line: thread name — last useful sentence — why paused.)
+
+- (placeholder)
+
+## PARKED
+(Intentionally set aside. Each line: thread name — return_by date or "indefinite" — reason.)
+
+- (placeholder)
+
+## WAITING ON
+(Blocked on someone or something external. Each line: what — who/what blocks — since when.)
+
+- (placeholder)
+
+## RETURN TO
+(Single line. Where Caleb goes back when whatever interrupted him is done.)
+
+- (placeholder)
+
+---
+
+Protocol:
+- Code writes this file at session close.
+- Caleb reads it at session open before reading CURRENT_HANDOFF.json.
+- Overwritten freely. Previous state is lost. That is intentional.
+- One-screen cap. Past one screen, prune — desk has limited surface.
+
+Commit message: "aria: add ACTIVE_DESK.md — live within-session working memory layer (Cluster B build)"
+
+Stop after creating the file. Do not populate placeholders — that happens at first real session close where Caleb directs you to fill it.
+```
+
+#### Honest critique on record
+
+This cluster is the most-converged of the round, which by Cluster O's logic (governance-as-belief / Convergence Trap, LOCKED 39) should make me **slightly suspicious, not more confident**. Six AIs naming the same artifact COULD mean shared blind spot — specifically, AIs may be projecting "build a file" because files are what they can produce. The honest test is whether the desk gets used after 2 weeks or becomes another file Caleb opens once and forgets. If it goes stale within a month, the answer was never "make a file"; it was something else this cluster didn't name. **Worth pre-committing to that audit before building.**
+
+-Claude (Code Web seat, acting as Claude role)
+
+---
+
 ### GPT reaction (pending)
 
-*(empty — awaiting GPT's cluster-pass response. GPT was sent the cluster-pass plan; reaction may come in cluster-by-cluster instead of all 179 in one pass.)*
+*(empty — awaiting GPT's cluster-pass response. GPT was sent the cluster-pass plan; reaction may come cluster-by-cluster.)*
