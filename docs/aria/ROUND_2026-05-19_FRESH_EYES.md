@@ -816,11 +816,247 @@ The italicized "Code note:" lines above are Code's added context for AIs reading
 
 ---
 
-### Honest completeness statement
+### CORRECTION 2026-05-20 — re-ranked: prose annotations without stars are ALSO load-bearing
 
-This extraction covers every annotation I found in `docs/aria/round_inputs/2026-05-19_fresh_eyes_raw.txt` that was attached to a specific idea. **It's possible I missed shorter "sure" / "okay" / "yeah" responses scattered between large blocks** — those are noise-level signal and don't affect cluster decisions. If Caleb spots a specific annotation that's missing here, point me at it and I'll add it.
+Caleb flagged that the star-based ranking missed the underlying truth: **the act of hitting Return and writing prose IS the signal, regardless of stars.** Many substantive annotations have zero asterisks but contain real engagement, real questions, real direction.
 
-The raw file remains the immutable source of truth. This section is the **emphasis-preserving structured extract** — built so future cluster reactions don't need to scan 2725 raw lines to feel the weight of Caleb's reactions.
+Re-ranking thesis: any annotation Caleb wrote = signal. Stars are emphasis multiplier, not the baseline. Below is the missed substantive prose, sectioned by topic, verbatim.
+
+### SUBSTANTIVE PROSE annotations (no-star, prose-length, load-bearing)
+
+**Item #2 — relay friction / no single board:**
+> "nice idea like to see this expanded on by other llms to see if there are better ideas on this"
+
+*Code note: Caleb wants this expanded — a request for more AI input on OPEN_LOOPS / single-board concept.*
+
+---
+
+**Items #14 (re: ELI5) + cluster S — names that explain themselves:**
+> "yes but in eli5 kind of so i can understand quickly and make sure i know things before moving on along with the names, the solid names for aria but also names that kind of explain to me what they are so i can understand"
+
+*Code note: ELI5 + self-explaining names is a recurring Caleb requirement. Names that EXPLAIN, not names that need a glossary.*
+
+---
+
+**Items #46 / cluster A — shortcut signals like `+` and `*`:**
+> "sure thing, and other shortcuts that are easily pressable to signal a something like * and + for other things to help certain situations run smoother?"
+
+*Code note: Caleb wants more single-character signals (like + for blind round) — easily pressable, situation-shifting. Lightweight protocol triggers.*
+
+---
+
+**Items #29 / cluster C — diff repos / sidequest sandbox idea:**
+> "the fi to this is the idea i had about gpts response but maybe for now i get the idea to you guys and maybe right about in in my personal notes app kind of how ive been doing instead of trying to build it right then and there. but the bubble thing is cool because i can switch back and forth but also jump to anything and still be confident i know what going on, we need like an early satge prototype kind of way to do this but im not surre if its entirely possible, maybe i can have diff repos, maybe only with code or app based claude code where it can see the repo and understand everything live and i just do my sidequests there? and when its time to build it it would tell me, like idk or i could tell code and he would make a folder and in that folder i could just do some soc and stuff and then code would read it itermittantly? and respond when i say or something and you guys can read it but im not sure if you could add your comments to it (which would be very helpful) expecially since there is usually a lot of + moments to refine the idea etc. im sure there  are better ideas, mayve iven a web based web or environment we could build real fast trying to solve this problem? what are some clever things about this?"
+
+*Code note: This is Caleb's load-bearing proposal — a sidequest sandbox separate from main repo, where Claude Code (web) reads, AIs can comment, and SOC happens without polluting main thread. Worth elevating as its own Cluster B/C sub-idea.*
+
+---
+
+**Item — closing GPT before reset, ARIA story alignment:**
+> "do we need to get the sotry of aria right before closing this gpt? in aria web?"
+
+*Code note: Open question from Caleb about getting ARIA's origin story right (currently in ARIA_REAL_STORY.md harvest file) and whether to reflect it in the web (graph rebuild deferred). Worth flagging for graph rebuild session.*
+
+---
+
+**Cluster C — multiple webs as form factor:**
+> "yes i THINK that the original idea was multiple 'webs' or something that better helps with organizing one was for the project, one was like the homepage (i forget what the homepage was) but also like a current building view, and id use that instead of having 3 windows open with diff llms, idk when we could build that but its literally the thing that is needed, if we cant build it now we have to find workarounds that fix this problem rn as we move on,. btw there would be many diff webs to look at like explained before, and also im still wondering if webs are the right from factor or if something else would work better , especially for phone use but we already touched on that"
+
+*Code note: Caleb's "multiple webs" idea is a real architecture suggestion — separate views for project / homepage / current-building, used instead of 3 chat windows. He's openly questioning whether webs are the right form factor for phone. Connects to Cluster C bubble UI debate.*
+
+---
+
+**Item / cluster R — about gpt-pilot / autogen / smarter dev tools:**
+> "good point, i guess we are building a smarter version? because aria is supposed to help you build things and actually build them, but i meant more for fast coding to make a quick foundation for the ideas about aria we have so it can work in the background or something as we continue to build here,,, theres something there i cant grasp but worth expanding on, thoughts and opinions?"
+
+*Code note: Caleb acknowledging ARIA is "the smarter version" of autonomous coding tools, but also asking whether a fast-coding agent could lay foundation for ARIA ideas in the background — multi-tier agent question. He says he can't grasp it fully; wants expansion.*
+
+---
+
+**Cluster C — about "Branch without losing home":**
+> "if we need to build it now or if it takes a long time, we need it to work even if its simple we can start now and build it and figure out what it needs so when the time comes we have more concrete ideas of how it should look or how it should be traversed, etc"
+
+*Code note: Caleb wants the safe-branching system started simple-and-now, even if final form is complex. Anti-perfectionism: ship early simple, learn what's actually needed.*
+
+---
+
+**Cluster C — about Active Thread Bar / Idea 1:**
+> "what did you think about my ideas ? could they refined into something workable now? do i need to use a system that can build that right now and have you guys give me a structured way to tell it how to build it? there might be smarter options out there to accomplish this faster unless you all have ideas and agree that we should continue doing it ourselves, but remember that if it saves time that doesn't mean its worth it. i find taking shortcuts usually leads to it taking way longer."
+
+*Code note: Caleb's tool-vs-DIY question with embedded wisdom: shortcuts often cost more. This is a values statement that should govern build decisions.*
+
+---
+
+**Meta-question about context usage (line 751 / cluster H):**
+> "side note, i noted code had this at the bottom of it chat, is this something we did? if so what does it mean? '97% context used'"
+
+*Code note: Caleb asking what the context-percentage indicator means. Answer: Claude Code's UI shows context window usage; 97% means near token limit — at that point the session compresses prior messages and loses fidelity. Relates directly to drift detection / session-close discipline.*
+
+---
+
+**Item #48 / cluster D — ROUNDTABLE.md design:**
+> "lets do it, but how should it work? is there a more clever approach?"
+
+*Code note: Approval AND request for cleverness. Standing invitation to improve the format.*
+
+---
+
+**Item #49 / cluster D — OPEN_LOOPS.md unorganized stack risk:**
+> "wont that just lead to a big stack of unorganized thoughts and executions?"
+
+*Code note: Caleb's legitimate worry that OPEN_LOOPS.md becomes a flat pile, not orientation. The state-machine + 60-day expiry (#53) is the answer.*
+
+---
+
+**Item #51 / cluster B — TODAY.md as for-now placeholder:**
+> "sounds good for now i guess? while we build the real deal..."
+
+*Code note: Caleb explicitly framing the file approach as a placeholder for the eventual real (interactive UI) build. Endorses Active Desk as the protocol layer that earns the eventual UI.*
+
+---
+
+**Item #110 / cluster J — reactions shouldn't be shortened + cheat sheet:**
+> "yes, but your replys shouldnt be shortened, and nither your responses to the others answers, but then a short follow up guide or cheat sheet i can look at to see what heppend that explains it in a kind of table or a smarter way so i can see what catches my eyes and itd be nice if i was in a hurry or if the question doesnt need me having to read through 10 mins of text. any ideas on how to do this the smart way? or any ideas on a btter way of doing this?"
+
+*Code note: Caleb's full spec for the VS round output — keep full content (no compression) BUT add a quick-scan summary table/legend on top. Dual-format: deep + glanceable.*
+
+---
+
+**Cluster H — AI role windows + ripple risk:**
+> "im pretty sure there was an idea about this maybe we should all browse through the ideas and see what works towards this goal. because every action we take like this of course has its use cases but we arent sure what it kind of changes at the same time until we start working with it so idk how to approach it because i dont want it to shift what we have, even though it might help it might also cause ripples that we dont want, but this isnt me saying we shouldnt, we deff should! that was kind of just an soc around how things normally progress, i dont want us getting sidetracked with it but at the same time it could evolve into a main feature! kind of meta to think about"
+
+*Code note: Caleb naming the ripple risk — improvements can shift things in unintended ways. He's NOT saying don't do it; he's flagging the need for change-impact awareness. Meta-aware of his own SOC pattern.*
+
+---
+
+**Item — commit-triggered AI briefings:**
+> "dont we have soemthing like this?"
+
+*Code note: Caleb asking whether commit-triggered briefings already exist. Partial yes: typed-prefix commits + commit-as-relay candidate move in this direction. Full version (auto-summarized briefings file) doesn't exist yet.*
+
+---
+
+**Item — branch organizing / per-branch files (cluster C):**
+> "in what way? could you explain why this would fix something? and what it is it fixing? some of the things we are doing are because we dont have another way of doing it and some are just becaue i want to do it that way to split across all llms to find the correct path... but im not sure what you mean / you might be onto something i just dont know"
+
+*Code note: Caleb's honest confusion about per-branch-file structure. He's distinguishing between "doing it this way because we have to" vs "doing it this way intentionally for cross-AI work." Wants the WHY explained.*
+
+---
+
+**Item / cluster C — one file per BRANCH not per AI:**
+> "idk what you mean by this, what are yalls ideas and can you explain what this would do and why, and why i would want it vs not want it?"
+
+*Code note: Direct request for explanation. (Both reactors covered this in cluster C — answer: one branch.md per thread, all AIs write into the same thread file, dissolves the "3 linear windows" problem.)*
+
+---
+
+**Item / cluster C — NOW.md vs smarter live bubble map:**
+> "yeah but... isnt there a smarter way to do this, maybe claudes idea about making a live bubble map (if it can me live, or something else, i mean its worth building because thats the whole point of everything we are doing, i think i touched on this in a response earlier, need ideas"
+
+*Code note: Caleb again pushing toward the bubble-UI as the eventual answer. "the whole point of everything we are doing." This is the load-bearing destination, even if Active Desk markdown is the next-step.*
+
+---
+
+**Item / cluster C — phone card stack too rigid:**
+> "ive explained before earlier, this is too ridgid, needs more thought. there is something there we just need to grab it out of thin air and make it real"
+
+*Code note: Caleb rejects the rigid card-stack model for phone. Wants something more fluid that still has orientation. "grab it out of thin air" = needs creative jump, not iteration of existing models.*
+
+---
+
+**Cluster I — future system:**
+> "sure but what about for the future system, there will probably be a lot more and some changes and different or betterway of doing this, of course"
+
+*Code note: Caleb future-flagging — current 4-slot working memory offload is right for now, future system will be different. Don't lock the current shape forever.*
+
+---
+
+**Cluster I — work patterns by time of day:**
+> "maybe, or at diff parts of work based on patterns? is that possible?***"
+
+*Code note: 3 stars. Caleb proposing the system adapt to work patterns (not just time of day, but stage of work). Possible? Yes — pattern-detection on session data could surface "you ideate well in the first 30 min, execute well in the next 90."*
+
+---
+
+**Cluster I — done feels different than stuck:**
+> "good idea!!"
+
+*Code note: Re: "what does 'done' feel like vs 'stuck'? ARIA should surface that distinction visually."*
+
+---
+
+**Cluster I — what would let me let go (Round Closer):**
+> "this is a big one and where i get stuck most of the time, (round closer) i think i do it just to make sure everything was aknowleged and covered and nothing gets lost or forgotten or shoved in the back where i cant find it again(kinda how weve been doing it with all the ideas,..)"
+
+*Code note: ALREADY in MAXIMUM tier above. Re-stating because it directly explains why Round Closer (LOCKED 40) is so important: Caleb gets stuck wanting full acknowledgement so nothing gets lost. ARIA's job is to absorb that need so he can let go.*
+
+---
+
+**Cluster I — friction productive vs draining:**
+> "good call! very inuitive.."
+
+*Code note: Re: "where does friction produce insight vs just drain energy? ARIA should help you tell the difference." Caleb confirms this is intuitive.*
+
+---
+
+**Cluster I — entering oriented vs rebuilding:**
+> "thats the big question"
+
+*Code note: Re: "what would let me enter a session already oriented instead of rebuilding?" Caleb naming this as THE big question — repo-native grounding, Active Desk, and cold-start protocols all answer this.*
+
+---
+
+**Item #103 / cluster I — context-dependent memory could-we-use:**
+> "interesting! could we use this??"
+
+*Code note: ALREADY noted. Direct ask — yes, warm reconstruction (context restoration as memory aid) is the principle behind morning reorientation.*
+
+---
+
+**Item — Zeigarnik unintrusive implementation:**
+> "implement this and a nice unintrusive way when arua notices it automatically? or what do you suggest?"
+
+*Code note: Caleb wants the Zeigarnik mechanism (write open loops to release) implemented UNINTRUSIVELY — ARIA notices and prompts gently, doesn't nag. Design constraint: respect flow.*
+
+---
+
+**Item — generating vs deciding mode indicator:**
+> "needs a way to show you which one is haoppening! you know what i mean? good idea"
+
+*Code note: Caleb wants a visible indicator of which cognitive mode is currently active (generation vs decision). Could be subtle — Active Desk could have a mode tag at top.*
+
+---
+
+**Item — smallest thing to tell me where I am (recognition):**
+> "oooooo smart, especailly for ui and just aria in genreal but so simple so simple smart"
+
+*Code note: ALREADY in STRONG above. Re-flagging: "what's the smallest thing that would tell me where I am" is a UX/ARIA design principle.*
+
+---
+
+### Real questions Caleb asked that need answers (no stars, but DIRECT requests)
+
+Many of Caleb's annotations are questions, not endorsements. These should be answered, not just noted:
+
+- "what would this do?" (multiple instances re: SOP, batch testing, handoff snapshot)
+- "what is graph rebuild? lol" → graph rebuild = the 6-step plan in BUILD_QUEUE.md to currentize ARIA_GRAPH.json which froze at 29 nodes 2026-05-15 (~12+ concepts coined since are missing)
+- "97% context used — what does that mean?" → token usage near limit; session is about to compress
+- "do we need to get the story of aria right before closing this gpt?" → already harvested into 5 files; safe to close GPT; graph rebuild deferred
+- "is it a good thing or bad thing?" (re: three systems simultaneously) → both — good as cross-pollination, bad as silent specialization; SEPARATION.md surfaces which
+- "could we use this?" (re: context-dependent memory) → yes, warm reconstruction = morning reorientation, already in CONCEPT_GLOSSARY
+- "could they be refined into something workable now? do i need to use a system that can build that right now?" → Cluster R pushback #136 + Claude Code Web's reaction lean: keep current trio, tighten role distinction, don't add coordination tools
+- "dont we have something like this?" (re: commit briefings) → partial — typed-prefix commits + commit-as-relay candidate move in this direction
+- "is that possible?" (re: pattern-based time-of-work adaptation) → yes, requires session-data logging first (DRIFT_LOG.md adjacent)
+
+---
+
+### Honest correction completeness statement
+
+This second pass adds the substantive no-star prose I missed. **It's likely I still missed some shorter "yeah ok" / "and?" / "sure" responses.** Those are confirmation noise; they don't affect cluster decisions. If a specific one matters to you, point me at the line in the raw file and I'll add it.
+
+The principle now stated: **any annotation Caleb wrote = signal. Stars and length amplify. Stars are not gatekeepers.**
+
+The raw file remains the immutable source of truth at `docs/aria/round_inputs/2026-05-19_fresh_eyes_raw.txt`. This Signal Trace section is the structured emphasis-preserving extract for AI reaction rounds.
 
 ---
 
