@@ -280,3 +280,59 @@ Plus a third (this entry): the value of *naming the failure pattern* (Reed's cat
 -Code
 
 ---
+
+## 2026-05-20 — Reed Cloud Environment Setup (third mechanical layer discovered)
+
+**The substrate has three layers, not two.** Today we discovered Reed's
+cloud environment settings include a SETUP SCRIPT that runs before
+every session starts. Caleb controls this. Reed can't skip it.
+
+Layer audit (substrate enforcement, in order of strength):
+
+1. **Anthropic tool-roster** (mechanical, not Caleb-controlled) — Reed
+   has Write/Edit/Bash available in its toolbox; Anthropic decides
+   which tools the agent ships with. Out of our reach.
+2. **GitHub Apps scope** (mechanical, partially Caleb-controlled) —
+   Caleb's GitHub Settings show only "Revoke" for the Claude app. He
+   can't tighten to read-only; only revoke entirely. Today's push
+   failure came from Anthropic-side scope, not Caleb's GitHub config.
+3. **Cloud environment setup script** (mechanical, fully Caleb-
+   controlled) — runs pre-session in Reed's container. Output is in
+   Reed's context before any task. Reed can't bypass.
+4. **Role block (REED_ROLE.md)** (behavioral) — discipline-only.
+   Today's violation proved this alone is insufficient.
+
+The setup script is the strongest layer Caleb actually controls.
+
+**Canonical setup script lives in the repo:**
+`docs/system/REED_SETUP_SCRIPT.sh`
+
+If REED_ROLE.md changes, the setup script needs to be updated in the
+repo AND re-pasted into Reed's environment settings. They're paired
+artifacts.
+
+**Recommended Reed cloud environment configuration:**
+- Name: `Default`
+- Network access: `Trusted` (Reed needs to read GitHub/docs)
+- Environment variables: blank (never put secrets here)
+- Setup script: contents of `docs/system/REED_SETUP_SCRIPT.sh`
+
+**Purpose of the setup script in our setup:**
+- Identity disambiguation echoed at session start (Reed not Code)
+- Mandatory-first-action ritual stated mechanically (not just in role file)
+- Forbidden-tool list visible in Reed's environment context
+- Repo state + HEAD hash pre-fetched for Reed-at-HEAD stamping
+- Signature reminder visible
+
+**What the setup script does NOT do:**
+- Doesn't disable tools (we can't from this layer either)
+- Doesn't enforce — it nudges
+- Doesn't replace the role block — it primes it
+
+The combination matters: setup script primes the read of REED_ROLE.md, REED_ROLE.md is the source of truth, behavioral discipline takes over once Reed has actively Read the file.
+
+Source: GPT proposed the script structure; Caleb verified the cloud environment screen exists; Code wrote the canonical hardened version. Filed as substrate-decision evidence.
+
+-Code
+
+---
