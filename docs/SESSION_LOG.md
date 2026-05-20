@@ -1,5 +1,33 @@
 # SESSION LOG
 
+## 2026-05-20 — Cluster C closed + acknowledged via checkbox cycle (full DONE mechanic verified)
+
+Closed-by-convergence: GPT and Reed (formerly Claude Code Web) independently picked the same answer in their packet-driven Cluster C reactions. Both proposed Branch Cards inside `docs/aria/live/ACTIVE_DESK.md` with the 🫧 schema (Why opened / State / Changed / Next / Return to / Do not lose).
+
+**What was built:**
+- Branch Card schema added to ACTIVE_DESK.md OPEN BRANCHES section (commit `0f704d5`).
+- Shorthand triggers added to PROTOCOL: `park` / `back` / `sidequest` / `soc` / `+` / `pt` / `desk`.
+- Identity-aware recap framing — every Branch Card's "Do not lose" and "Return to" fields written FROM past-Caleb TO future-Caleb per raw line 1223.
+- Design constraints: park is Caleb-initiated only; soc preserves ACTIVE; tree-vs-web architectural note (raw 1011: branches are trees, concepts are webs).
+- "DESK" naming flag — 2-week trial; rename if it doesn't land naturally.
+
+**Caleb signals that anchored the decision (verbatim):**
+- Raw 318 (1949-char Active Desk vision): "THIS IS SO IMPORTANT HOW DID I MISS IT. this is exactly right. i wish there was a way to interact with that or something like this in real time..."
+- Raw 951: "thats the whole point of everything we are doing"
+- Raw 1011: "you are right! of course different ways of thinking.. made into their real world structures!***"
+- Raw 1017: "this is too ridgid, needs more thought. there is something there we just need to grab it out of thin air and make it real"
+- Raw 1223: "a ppop up for this is what you should know now because your the one who made it lol"
+
+**Full reaction round preserved in:** `docs/aria/ROUND_2026-05-19_FRESH_EYES.md` (CLUSTER C REACTIONS section, with before-and-after-packet comparison showing both reactors corrected from "mini-map protocol" to "branch card now, bubble UI later" when given verbatim-annotation packet).
+
+**DONE checkbox cycle validated end-to-end 2026-05-20:**
+1. Cluster C closed → Code wrote plain-language summary to ACTIVE_DESK.md DONE (recent) section with `- [ ]` checkbox.
+2. Caleb opened ACTIVE_DESK.md in VS Code split-view (editor + MPE preview); with Markdown All in One extension installed, clicked the checkbox in preview, Ctrl+S to save.
+3. File on disk updated `- [ ]` → `- [x]` (commit reference).
+4. Code detected `[x]`, archived this entry to SESSION_LOG (this entry), removed from DONE in ACTIVE_DESK.md.
+
+**Workflow confirmed working:** split-view (editor + MPE preview) + Markdown All in One + `Ctrl+S` = checkbox click writes back to file. This is the canonical DONE acknowledgment path for Caleb going forward.
+
 ## 2026-05-18 — ARIA web: clicked edge highlights in relationship-type color
 
 - `docs/aria/web/ARIA_WEB.html` — clicking a typed edge now highlights the line itself in a color keyed to its relationship type (caused / revealed / supports / part-of / protects-against / example-of), and the relationship card shows the matching type word in the same color, so line + type + card are visibly linked. Highlight clears when the card closes. Confirmed working live.

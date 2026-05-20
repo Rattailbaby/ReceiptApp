@@ -24,7 +24,7 @@ This IS the desk: what is on Caleb's working surface right now.
 
 ---
 
-**LAST UPDATED:** 2026-05-20 — DONE section + QUEUE section + later/q/queue triggers added; Cluster C moved to DONE as checkbox test case
+**LAST UPDATED:** 2026-05-20 — Cluster C acknowledged via checkbox (split-view + MAIO + Ctrl+S workflow); archived to SESSION_LOG.md; DONE section cleared
 
 ---
 
@@ -67,18 +67,9 @@ Concrete future tasks, distinct from PARKED (held aside long-term) and OPEN BRAN
 
 ## DONE (recent)
 
-Recently completed threads. Check the box `[x]` in your Markdown Preview Enhanced view to acknowledge you've read the summary. Once acknowledged, the entry rotates out next session.
+Recently completed threads. Check the box `[x]` in your editor or split-view preview (with Markdown All in One installed) and save with `Ctrl+S` — Code detects the `[x]` on disk and archives the entry to `SESSION_LOG.md`. Acknowledged entries are removed from this section.
 
-If MPE checkbox write-back works for you, Code detects the `[x]` and archives.
-If MPE checkbox write-back doesn't work, tell Code "I read it, drop [name]" and Code archives.
-Full record always lives in `SESSION_LOG.md` regardless.
-
-- [ ] **Cluster C — Branching / bubbles (the "don't get lost when I go off on a side idea" problem)**
-  - **What happened:** We finished figuring out how branching should work in ARIA. GPT and Reed both came up with the same answer separately, which is a strong signal we got it right.
-  - **What you got:** A way for me to track your side-ideas as little cards (🫧 with name, why you opened it, current state, next move, where to return, what not to forget). Plus shortcut words you can say: `park`, `back`, `sidequest`, `soc`, `pt`, `desk` — each one does a specific thing without you having to explain.
-  - **Why it matters:** Now when you go off on a side thought, both of us know exactly where you came from and how to get back. No more "wait what were we doing."
-  - **Key thing to remember:** Branches are like a family tree (parent thread → child threads → grandchild threads). Concepts (the ARIA web) are like a spider web (everything connected to everything). They need DIFFERENT visual shapes. The big visual branching surface you want eventually = a TREE, not another web.
-  - **What you still need to do (eventually):** Use these shortcuts in real conversations and see if they feel natural. If "park" feels weird to say, tell me and we'll change it. The names are not locked.
+*(empty — Cluster C acknowledged 2026-05-20 and archived to SESSION_LOG)*
 
 ## PROTOCOL — triggers, recap framing, design constraints
 
