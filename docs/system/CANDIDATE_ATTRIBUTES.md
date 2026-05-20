@@ -1593,6 +1593,54 @@ Surfaced by GPT 2026-05-19. Save-only.
 
 ---
 
+### Candidate: Caleb Signal Stays Verbatim
+Status: Pending Review
+Surfaced: 2026-05-20 (during fresh-eyes round Cluster C re-run — live validation event)
+
+Rule: When Caleb gives strong annotations, raw reactions, uncertainty,
+confusion, excitement, or resistance to an idea, preserve his exact
+words through the AI reaction phase. Do not compress Caleb's wording
+into summaries before GPT / Claude / Claude Code Web react. Summaries
+may be added AFTER reactions land, but the verbatim signal must remain
+attached to the idea until synthesis.
+
+Plain: Caleb's raw reaction is product signal. Don't sand it down
+before the AIs read it.
+
+Why: This is the user-input scope of LOCKED 27 (Wording Preservation
+Rule — "Wording is behavior. Changing the words changes the
+behavior"). LOCKED 27 currently protects system files. This candidate
+extends the same principle to USER-AUTHORED PROSE used as input to AI
+reactions. The principle is identical; the scope is broader.
+
+How to apply: When extracting Caleb's annotations from raw input for
+round files or reaction packets, preserve verbatim — including stars
+(`***`), exclamations, ALL-CAPS, repeated emphasis, original
+punctuation, original sentence structure, original line breaks.
+Attach the verbatim text to the idea it refers to. Compressed
+one-line `Caleb:` summaries may exist alongside as scan-summaries but
+must NOT be the primary signal AIs react to. Reaction packets must
+include verbatim annotations as PRIMARY SIGNAL.
+
+LIVE VALIDATION EVENT (2026-05-20, same day as surfacing): Cluster C
+of the fresh-eyes round was run twice — first pass against compressed
+`Caleb:` lines, second pass against verbatim anchors after correction
+pass 3 (HEAD 0c0965b → 4de421f). GPT's self-report: Cluster C answer
+shifted from "mini-map protocol now, UI later" to "branch card now,
+bubble UI later" because the verbatim signal revealed Caleb's bubble
+UI was the destination, not a side concern. Compression made the
+first answer subtly wrong; verbatim made the second answer correct.
+
+Worth considering for direct promotion to LOCKED, possibly as an
+extension of LOCKED 27. Caleb endorsement: "yes — save this as a
+candidate rule." GPT and Claude Code Web both confirmed the diagnosis
+and the rule wording.
+
+Surfaced + endorsed by all three seats 2026-05-20. Save-only pending
+promotion ceremony.
+
+---
+
 ## Promoted (moved to LOCKED_ATTRIBUTES)
 
 [2026-05-06] — Add sheet footer investigation — RESOLVED
