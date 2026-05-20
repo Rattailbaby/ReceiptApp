@@ -2230,4 +2230,424 @@ Report HEAD after commit.
 
 **Caleb approval needed before execution.** Per cluster-pass plan field 10 protocol. Three options: (a) approve the merged prompt as-is, (b) modify (which section/wording?), (c) hold while we run Cluster C in parallel and decide both together.
 
+**Caleb approved 2026-05-20 ("build it"). ACTIVE_DESK.md built at HEAD `66cfaad`.**
+
+---
+
+## CLUSTER C REACTIONS (2026-05-20) — four reactions, before-and-after the verbatim packet
+
+**Pattern:** Cluster C was reacted to twice by each reactor.
+- **Pre-packet pass** at HEAD `0c0965b` (exhaustive verbatim section existed in the round file, but the file was ~5000 lines — WebFetch truncation risk).
+- **Packet-driven pass** at HEAD `960edcb` after `docs/aria/round_inputs/2026-05-19_cluster_C_packet.md` was created as a focused self-contained file.
+
+The before-and-after is itself a live validation event for the **Caleb Signal Stays Verbatim** candidate (saved this session). Both reactors corrected in the same direction when given the focused packet: "mini-map protocol" → "Branch Card" framing, with stronger emphasis on the visual surface as DESTINATION (not deferred).
+
+---
+
+### Cluster C — Claude Code Web (PRE-PACKET, Read at HEAD 0c0965b)
+
+#### 1. Core problem (re-engaged with verbatim signal)
+
+The verbatim extract sharpens this. The problem is not just "branching is orientation death" — it's two layered problems:
+
+(a) **Volume problem**: tangents pile up vertically in chat ("things we were doing gets pushed up higher and higher in the threads and its confusing to keep track of everything" — line 1147), and the LLMs each see only their fragment.
+
+(b) **Loss-fear problem**: Caleb gets stuck in Round Closer (LOCKED 40) — "i think i do it just to make sure everything was aknowleged and covered and nothing gets lost or forgotten or shoved in the back" (line 1464). The reason branches feel scary is not that branching is hard; it's that **letting a branch out of sight feels like losing it forever**. Branch-without-losing-home isn't just spatial — it's emotional. The system has to make "nothing is lost" the default felt-experience, not a thing Caleb has to verify.
+
+#### 2. Strongest repeated signal (with Caleb's actual reactions)
+
+Same primitive convergence as before — branch-as-carryable-unit with ~5 fields. But the re-read reveals **a structural insight I missed**: line 1011 — *"you are right! of course different ways of thinking.. made into their real world structures!\*\*\*"* — Caleb endorsing that **branches are TREES (causal/temporal), concepts are WEBS (semantic)**. They are different visual structures because they hold different cognitive jobs. The ARIA web already exists for concepts; **the cluster's destination is a tree visualization for branches, not another web.**
+
+Repeated across sources and Caleb-validated:
+- Park-this as primitive — line 1211 "absolutely nessesary\*\*\*"
+- Mini-map / 5-field branch record — line 678 "simple brilliance — foundation"
+- Branch recap popup as past-self-to-future-self note — line 1223 "what you should know now because you're the one who made it lol"
+
+#### 3. Best unique idea
+
+**#38 Branch Recap Popup, read with the new verbatim** (lines 1222–1223). Full: *"this is also a good idea like the edges with why but it could have more things or different things based on what the bubble is? info like why were it came from and all that so you dont come back like uhhh what was this even for / and a ppop up for this is what you should know now because your the one who made it lol."*
+
+**The popup is written FROM past-self TO future-self.** Same mechanic as #18 ("write NOW.md TO a future AI"). Same mechanic as Cluster M's Voice Document. Three clusters, one principle: *anything Caleb writes for himself becomes useful only when he writes it for an external reader, including future-Caleb.*
+
+#### 4. Conflict or risk
+
+Five risks ranked. Key updates: (1) the fork is narrower — Caleb wants creative-jump destination AND simple-now substrate (raw 1017 + 610); (2) "DESK" name flagged by Caleb at raw 1318 — 2-week trial; (3) tangents are sometimes the actual flow (raw 851) — park-this must be Caleb-initiated, never AI auto-suggested on tangent detection alone; (4) tab-sprawl reproduction without expire mechanic (raw 725); (5) plain-text deterring (raw 932) — render path matters.
+
+#### 5. Caleb signal — anchor quotes
+
+> **Line 1011** — *"different ways of thinking made into their real world structures"* — anchors tree-vs-web.
+> **Line 1223** — *"a ppop up for this is what you should know now because your the one who made it lol"* — anchors identity-aware writing.
+
+Supporting: line 1289 *"pleasepleaseplease\*\*\*\*\*\*\*\* yesyesyes\*\*\*\*"* (mode-switches), line 951 (*"the whole point of everything we are doing"*), line 1017 (*"grab it out of thin air"*).
+
+#### 6. BUILD NOW
+
+Two compounding pieces in one edit to ACTIVE_DESK.md:
+- **Shorthand trigger vocabulary**: `park` / `back` / `soc` / `sidequest` / `+` / `pt` / `desk`
+- **Identity-aware recap framing** on every OPEN BRANCHES entry's last-sentence field
+
+Sequence: NOW park+back+shorthand triggers; 2 weeks → re-triage; 30 days → tree-renderer side-panel in ARIA_WEB.html (NOT a web — see line 1011).
+
+#### 7. SAVE ONLY
+
+#34 Branch bubbles as standalone visual (when built: TREE not web); #26 Mini-Map files; #30 Friction Detection (needs baseline); #36 Branch timer; #27 Context Lens (rename first); #21 Session Thread Map widget; #32 multiple representations principle; #46 shorthands as fork triggers (PROMOTED to active design rule in field 6).
+
+#### 8. DEFER / REJECT
+
+- **REJECT #40** plain-text-only Branch Ledger (raw 932).
+- **DEFER #24** `[BUBBLE:]` bracket syntax (too brittle).
+- **DEFER #31** Thinking vs Build mode separation (raw 792 — modes interleave).
+- **DEFER #28** Live Cognitive Stack (raw 725 — defer until expire mechanic exists).
+- **OPEN QUESTION** — Phone form factor genuinely unsolved (raw 1017, 909).
+
+#### 9. Smallest next action
+
+Append trigger triggers + identity-aware recap framing to ACTIVE_DESK.md. One file. One commit.
+
+#### 10. Code prompt
+
+(Pre-packet version superseded by packet-driven version below — see Claude Code Web packet-driven section.)
+
+#### Where this re-run changed my view vs the earlier Cluster C reaction
+
+1. Mode-switch triggers moved from SAVE-ONLY to BUILD-NOW (raw 1289 "pleasepleaseplease").
+2. Branch Recap Popup reframed as identity-aware writing.
+3. Tree-vs-Web architectural sharpening (raw 1011).
+4. Phone form factor explicitly OPEN, not deferred (raw 909, 1017).
+5. "DESK" name flagged for 2-week re-triage (raw 1318).
+6. Park-this auto-suggestion constraint added (raw 851 — tangents can be the flow).
+7. Protocol exists TO ENABLE the eventual UI, not substitute (raw 951).
+
+-Claude (Code Web seat, acting as Claude role)
+
+---
+
+### Cluster C — GPT (PRE-PACKET, Read at HEAD 0c0965b)
+
+#### 1. Core problem
+
+Cluster C is not "how do we track branches?" It is: *How do you move through live thought without flattening it into a list or losing your way?*
+
+True problem: current chat makes branching expensive; current files make branching dry; current graphs are too permanent; you need a live surface between them.
+
+#### 2. Strongest repeated signal
+
+*Branching needs a shape you can feel, not just a note you can read.* Multiple webs / views keep coming back; you keep rejecting rigid forms; you worry about tab sprawl. **Markdown protocol is the substrate, but the target is a live orienting surface.**
+
+#### 3. Best unique idea
+
+Thread Mini-Maps upgraded framing — not "a checklist per branch" but **"a branch card that remembers why it exists."** Fields: Name, Why opened, What changed, Next move, Return to, Do not lose. Bridge between markdown and bubbles.
+
+#### 4. Conflict or risk
+
+Confuse three things → wrong first version: **protocol** (info a branch must carry), **surface** (how Caleb sees it), **automation** (when system creates/updates). Right move: manual branch cards now → visual bubble/card prototype next → automation later.
+
+#### 5. Caleb signal
+
+> "the whole point of everything we are doing"
+> "there is something there we just need to grab it out of thin air and make it real"
+
+You are trying to find the first usable form of ARIA's live cognition layer.
+
+#### 6. BUILD NOW
+
+Build **Branch Cards inside Active Desk**. Markdown preview-friendly. Card-shaped.
+
+```md
+### 🫧 Cluster C — Branching / bubbles
+> Why opened: Caleb needs a way to explore side ideas without losing the main thread.
+- **State:** gathering Cluster C reactions
+- **Changed:** re-run showed this is not just protocol, it needs a live visual surface later
+- **Next:** synthesize Cluster C
+- **Return to:** Fresh-eyes round → Cluster D/E/F
+- **Do not lose:** build branch card protocol now, bubble UI later
+```
+
+#### 7. SAVE ONLY
+
+bubble UI · multiple webs / views · return map · pressure / heat view · AI presence indicators · context lenses · live cognitive stack · phone card stack · branch timer · one-click park button · automatic branch detection. Future UI destinations.
+
+#### 8. DEFER / REJECT
+
+**Defer** full bubble UI. **Reject** dry Branch Ledger.
+
+#### 9. Smallest next action
+
+Patch ACTIVE_DESK.md. Add Branch Card format. Seed one real card for Cluster C. No new files.
+
+#### 10. Code prompt
+
+(Pre-packet version superseded by packet-driven version below.)
+
+#### What changed from my earlier Cluster C reaction
+
+"mini-map protocol now, UI later" → **"branch card now, bubble UI later"**. "Mini-map" still feels like an AI management artifact. "Branch card" is closer to what you actually want.
+
+-GPT
+
+---
+
+### Cluster C — GPT (PACKET-DRIVEN, Read at HEAD 960edcb)
+
+#### 1. Core problem this cluster is naming
+
+Cluster C is naming the problem of **safe branching**. Not "how do we organize notes." Real problem: *How can Caleb follow a live idea without losing the main thread, and then return without rebuilding context from scratch?*
+
+#### 2. Strongest repeated signal across items
+
+> Branching needs both structure and feel.
+
+Structure alone becomes dry text you avoid. Feel alone becomes chaotic bubbles and tab sprawl. Working shape: **branch card now, visual bubble later.**
+
+#### 3. Best unique idea
+
+**Branch cards as the bridge between Active Desk and future bubble UI.** A branch card is the smallest possible "bubble" before the bubble becomes visual. Answers: Why did this open? What changed here? What is next? Where do I return? What should I not lose?
+
+#### 4. Conflict or risk inside the cluster
+
+The big conflict: Caleb wants live bubble UI (the real destination). Fresh-eyes warns: don't solve this with tooling before the protocol is proven. Both are right. Real answer is staged: branch card protocol now → use it → learn what fields help → then make the live visual surface.
+
+#### 5. Caleb signal
+
+> "this is simple brilliance. an idea so simple that it could be overlooked but its the foundation that is nessesary that should be fleshed out\*\*\*"
+> "yeah but... isnt there a smarter way to do this, maybe claudes idea about making a live bubble map ... its worth building because thats the whole point of everything we are doing"
+
+Foundation is not the bubble visual itself. It's the small re-entry structure inside each branch. AND markdown is not the end state.
+
+#### 6. BUILD NOW
+
+Build **Branch Cards inside `ACTIVE_DESK.md`**. Not a new file. Not a web app. Not one file per branch.
+
+```md
+### 🫧 [Branch name]
+> Why opened: [one sentence]
+
+- **State:** [where it is now]
+- **Changed:** [what this branch changed or revealed]
+- **Next:** [next move]
+- **Return to:** [parent thread]
+- **Do not lose:** [one important live reminder]
+```
+
+#### 7. SAVE ONLY
+
+live bubble map · multiple views/webs · return map · pressure/heat view · AI presence indicators · mode buttons · context lenses · phone-specific branch navigation · automatic branch detection · branch timer.
+
+#### 8. DEFER / REJECT
+
+**Reject** dry Branch Ledger (Caleb already said text-heavy ledgers deter him).
+**Defer** full bubble UI (designed from real branch-card use, not imagined fields).
+
+#### 9. Smallest next action
+
+Patch `docs/aria/live/ACTIVE_DESK.md`. Add Branch Card format + one real seeded Branch Card for Cluster C + 2 short rules ("If branch cards get long, they are failing" / "If too many, close or park before opening more").
+
+#### 10. Code prompt (paste-ready)
+
+```
+Fix only docs/aria/live/ACTIVE_DESK.md.
+
+Goal:
+Add the first Branch Card format to Active Desk.
+
+This is the Cluster C bridge:
+- ACTIVE_DESK.md is the working-memory layer
+- Branch Cards are the first safe-branching layer
+- future bubble UI may grow from this later
+
+Do not create new files.
+Do not build a web app.
+Do not create one file per branch.
+Do not touch ARIA_WEB.html.
+Do not touch ARIA_GRAPH.json.
+Do not touch app code.
+
+Under OPEN BRANCHES, add this preview-friendly Branch Card format:
+
+### 🫧 [Branch name]
+> Why opened: [one sentence]
+
+- **State:** [where it is now]
+- **Changed:** [what this branch changed or revealed]
+- **Next:** [next concrete move]
+- **Return to:** [parent thread or main thread]
+- **Do not lose:** [one important live reminder]
+
+Add these rules near the Branch Card pattern:
+- If a Branch Card gets long, it is failing.
+- If there are too many Branch Cards, close or park branches before opening more.
+- Branch Cards should use Caleb-recognizable names, not AI-coined jargon unless Caleb uses that name naturally.
+
+Seed this real branch card:
+
+### 🫧 Cluster C — Branching / bubbles / safe exploration
+> Why opened: Caleb needs a way to follow side ideas without losing the main thread.
+
+- **State:** Cluster C packet reaction round in progress.
+- **Changed:** Verbatim Caleb annotations showed this is not just a markdown protocol problem. The destination is a live visual branching surface, but the branch information shape has to be proven first.
+- **Next:** File GPT / Claude Code Web reactions, then run SYNTHESIZE+ Cluster C.
+- **Return to:** Fresh-eyes cluster-pass plan.
+- **Do not lose:** Branch Card now, bubble UI later. The card is the seed of the future bubble.
+
+Keep the file short and preview-friendly.
+Commit and push.
+Report HEAD.
+```
+
+#### What changed from my earlier answer
+
+The packet made the priority clearer. Earlier I was overcorrecting toward protocol-first. Now: **The protocol is only valuable because it is the seed of the live surface.** Principle: *Build the smallest version that can become the real thing.*
+
+-GPT
+
+---
+
+### Cluster C — Claude Code Web (PACKET-DRIVEN, Read at HEAD 960edcb)
+
+#### 1. Core problem this cluster is naming
+
+Raw 318 names it directly: the LLMs are linear top-to-bottom, interruptions push prior threads up, all three AIs see only their own fragment, and Caleb's working memory carries the cross-thread state because nothing else does. The thesis statement "branch without losing home" (#22, #33) is the surface; the deeper need is what raw 1223 reveals — *"a ppop up for this is what you should know now because your the one who made it lol."*
+
+The cluster is naming **scaffolded self-correspondence across interrupted attention.** Branches don't fail because they're hard to open; they fail because returning to one is currently a cold-read of someone else's work, when actually it should be a warm note from past-Caleb to future-Caleb.
+
+#### 2. Strongest repeated signal across items
+
+Same primitive convergence: a branch is a **carryable unit with ~5 fields**, opened by a trigger, closed by a return, recapped by a note. The three Caleb-anchored items name the life cycle of that unit:
+- **OPEN** — Park-this (raw 1211, *"absolutely nessesary\*\*\*"*)
+- **CONTAIN** — Mini-Map (raw 678, *"simple brilliance — foundation"*)
+- **CLOSE** — Recap popup (raw 1223, identity-aware writing)
+
+These aren't three separate features; they're three faces of one primitive.
+
+#### 3. Best unique idea
+
+**Raw 1223 — Branch Recap as past-self-to-future-self note.** Identity-aware writing — same mechanism as #18, Cluster M Voice Document, and Cluster B "written for the next AI."
+
+**Three clusters, one principle: anything Caleb writes for himself becomes useful only when he writes it for an external reader, including future-Caleb.** Worth promoting up the stack.
+
+#### 4. Conflict or risk inside the cluster
+
+Six risks ranked: (1) the fork — Caleb wants bubble UI destination AND simple-now substrate AND neither to be final; (2) branches are a TREE not a web (raw 1011, 1004); (3) tab-sprawl reproduction (raw 725) — need expire mechanic; (4) tangents are sometimes the actual flow (raw 851) — park MUST be Caleb-initiated; (5) plain-text deterring (raw 932) — renderer matters; (6) "DESK" name flag (raw 1318) — 2-week trial.
+
+#### 5. Caleb signal — anchor quotes
+
+> **Raw 318 (THE cluster anchor):** Multi-AI presence per bubble; cross-thread awareness; real-time. The destination as Caleb describes it himself.
+> **Raw 1011 (architectural sharpening):** *"different ways of thinking made into their real world structures"* — branches need a TREE, concepts need a WEB.
+
+#### 6. BUILD NOW
+
+Two compounding pieces in one edit to ACTIVE_DESK.md:
+- **(a) Trigger vocabulary block** — `park` / `back` / `sidequest` / `soc` (no ACTIVE change — honors raw 851) / `+` / `pt` / `desk`
+- **(b) Identity-aware recap framing** — every OPEN BRANCHES entry's "last sentence" field written FROM past-Caleb TO future-Caleb per raw 1223
+
+Zero new files. One edit. Operationalizes raw 1211, 1289, 1223, and 610.
+
+#### 7. SAVE ONLY
+
+Same as packet-driven GPT, with explicit architectural note: when bubble UI is eventually built, it's a TREE (per raw 1011), not a web. #46 shorthands as fork triggers PROMOTED to active design rule in field 6.
+
+#### 8. DEFER / REJECT
+
+- REJECT #40 plain-text-only Branch Ledger (raw 932).
+- DEFER #24 `[BUBBLE: x]` bracket syntax.
+- DEFER #31 Thinking vs Build mode separation.
+- DEFER #28 Live Cognitive Stack (until expire mechanic).
+- OPEN QUESTION (not defer) — Phone form factor genuinely unsolved. Caleb explicitly inviting AIs to pattern-detect on his mind (raw 909) — research question for the trio.
+
+#### 9. Smallest next action
+
+Append trigger-vocabulary block AND identity-aware recap framing to existing PARK-THIS / BACK-TO PROTOCOL section in ACTIVE_DESK.md. Single file. One commit. No new files. No rename of ACTIVE_DESK.md (2-week trial).
+
+Optional secondary (don't auto-build): `docs/aria/live/SOC_INBOX.md` per Caleb's raw 509 sidequest-sandbox proposal. Only if Caleb explicitly wants.
+
+#### 10. Code prompt (paste-ready)
+
+```
+Update docs/aria/live/ACTIVE_DESK.md.
+
+Do not modify any other files.
+Do not create per-thread mini-map files (cluster C deferred — re-triage after 2 weeks).
+Do not rename ACTIVE_DESK.md (cluster C 2-week trial on "DESK" naming; raw 1318 flagged but holding).
+Do not create SOC_INBOX.md unless Caleb explicitly asks.
+
+Task: Extend the PARK-THIS / BACK-TO PROTOCOL block with (a) shorthand-trigger vocabulary Caleb already says, and (b) identity-aware recap framing per raw 1223. If a prior cluster C edit added park/back instructions, this is additive; if not, merge per MERGED PROMPT RULE.
+
+Append the following AFTER the existing park/back instructions and BEFORE the "SESSION_LOG.md remains the permanent record" line:
+
+---
+
+SHORTHAND TRIGGERS — vocabulary Caleb already says
+
+Single words or short phrases Caleb may use mid-conversation. Code recognizes and acts:
+
+- "park" or "park: [thing]"
+  Caleb pauses current ACTIVE to switch to [thing].
+  Action: capture current ACTIVE; write OPEN BRANCHES entry in exact format:
+    - [thread-name] — [last-sentence-from-past-Caleb-to-future-Caleb] — return: [trigger]
+  Set ACTIVE to [thing]. Commit.
+
+- "back" or "back to [name]"
+  Caleb returns to a paused branch.
+  Action: read OPEN BRANCHES entry; restore as ACTIVE; remove the entry from OPEN BRANCHES. Commit.
+
+- "sidequest"
+  Equivalent to "park", tagged [sidequest] in the OPEN BRANCHES entry.
+
+- "soc"
+  Caleb has a stream-of-consciousness idea. Add a [soc]-tagged one-line entry to OPEN BRANCHES with format:
+    - [name] — [the idea, one sentence] — return: [current ACTIVE]
+  Do NOT change ACTIVE. SOC captures without focus-shift (honors raw 851: tangents are sometimes the actual flow).
+
+- "+"
+  Triggers a Blind Trio Round on the current ACTIVE (already convention; documented here for completeness).
+
+- "pt" or "pressure test"
+  Enter Pressure Test mode for the current ACTIVE. Code's next response: no enthusiasm, no expansion, attack assumptions, simplify, ask what breaks. Mode ends when ACTIVE closes or Caleb redirects.
+
+- "desk"
+  Code prints current ACTIVE_DESK.md contents (read-only display, no modification).
+
+RECAP FRAMING — IDENTITY-AWARE WRITING (raw 1223)
+
+Every OPEN BRANCHES entry's "last sentence" field is written FROM past-Caleb TO future-Caleb. It is NOT a generic state description. When Code populates it, ask: what would past-Caleb want future-Caleb to know to pick up the thread cleanly? Write THAT.
+
+Principle from raw line 1223: "a ppop up for this is what you should know now because your the one who made it lol."
+
+DESIGN CONSTRAINTS
+
+- Park-this and sidequest are ALWAYS Caleb-initiated. Code never auto-parks based on tangent detection (raw 851 — tangents are sometimes the actual flow).
+- Code MAY surface "want to park this?" ONLY on explicit friction signals (looped repetition, lost-thread questions). Never on tangent detection alone.
+- Triggers are case-insensitive and accept trailing punctuation.
+- The eventual visual surface for these branches is a TREE (causal/temporal), not another web. Per raw 1011: different ways of thinking become different real-world structures. The ARIA web is for concepts; the branch surface is for threads.
+
+NAMING NOTE — "DESK"
+
+Raw 1318 flags "DESK" as not yet a word Caleb naturally says. The file is named ACTIVE_DESK.md as the closing decision from cluster B. Re-triage the file name after 2 weeks of lived use. Do NOT rename now.
+
+---
+
+Commit message: "aria: extend ACTIVE_DESK.md with shorthand triggers and identity-aware recap framing (cluster C packet-driven build, raw 1211/1223/1289/610/1011 honored)"
+
+Stop after that single edit.
+```
+
+-Claude (Code Web seat, acting as Claude role)
+
+---
+
+### Cluster C status
+
+All four reactions filed verbatim. **Convergence is strong** — both packet-driven reactions independently landed on:
+- "Branch Cards inside ACTIVE_DESK.md" as the build (same name, same shape)
+- 🫧 emoji + Why-opened/State/Changed/Next/Return-to/Do-not-lose schema
+- Same seed: Cluster C branch card itself
+- Same defer (full bubble UI later)
+- Same reject (dry Branch Ledger alone)
+
+**Key deltas:** Claude Code Web's prompt is richer (trigger vocabulary block + identity-aware recap framing + tree-vs-web architectural note + "DESK" naming flag + design constraints). GPT's prompt is simpler (just the Branch Card format + a seeded card + 2 rules). Both are valid — GPT is the smaller version, Claude Code Web is the richer version. Synthesis would merge them.
+
+**The before-and-after pattern itself is a live validation event for the Caleb Signal Stays Verbatim candidate.** Both reactors corrected toward the same Branch Card framing when given the focused packet. Worth flagging at promotion review.
+
+**Awaiting SYNTHESIZE+ from Caleb before producing the merged Code prompt.**
+
 ---
