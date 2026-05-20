@@ -1487,7 +1487,7 @@ that lands in Caleb's environment threatens the trio's role
 boundaries. Default to least authority; promote consciously.
 How to apply: Before spinning up any new AI surface that touches the
 repo or trio workflow, write its role block (see
-docs/system/CLAUDE_CODE_WEB_ROLE.md as the template). No silent
+docs/system/REED_ROLE.md as the template). No silent
 onboarding. No "let's see what it can do" with write access.
 Surfaced + endorsed across all three seats 2026-05-19. Save-only.
 
