@@ -129,3 +129,4 @@ Raw 1318 flags "DESK" as not yet a word Caleb naturally says. The file is named 
 - **Caleb Signal Stays Verbatim candidate** — extension of LOCKED 27 to user input. Two live validation events in 24 hours (compression-shifted-the-answer + before-after-packet pattern). Strong promotion candidate.
 - **Read-at-HEAD candidate** — two live validation events today. Strong promotion candidate.
 - **Substrate test PASSED** — Claude Code Web is a usable read-only Claude-role substrate.
+- **ACTIVE_DESK tutorial owed to Caleb** — once the current build wave closes (Cluster E build at least, maybe through R), walk Caleb through how Active Desk works in practice: what each section is for, when to use each trigger, how to read a Branch Card, when soc vs park vs sidequest, what a session-close should look like. He explicitly asked for this 2026-05-20 and deferred it to not break the build flow.
