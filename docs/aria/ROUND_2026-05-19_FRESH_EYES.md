@@ -1,6 +1,6 @@
 # ROUND 2026-05-19 — FRESH-EYES SUBSTRATE ROUND
 
-Round status: **READY FOR REACTION**
+Round status: **READY FOR CLUSTER-PASS REACTION** (was: READY FOR REACTION; updated 2026-05-19 after GPT flagged that flat 1–179 reaction creates fake completeness; cluster passes give real decisions)
 
 Source types collected:
 - **Session-loaded Code** (Code's Pass-3 reflection during this session)
@@ -314,4 +314,101 @@ Format per item: `N. [TAGS] Source — idea  · Caleb: [annotation if present]`
 ---
 
 End of COLLECT+ phase.
-Awaiting Caleb's **SYNTHESIZE+** signal before reaction round opens.
+
+---
+
+## CLUSTER PASS PLAN (added 2026-05-19, GPT-proposed)
+
+A flat 1–179 reaction produces 179 tiny opinions. A cluster pass produces
+real decisions. Each cluster gets its own focused reaction — one cluster
+at a time — and a structured 10-field synthesis. Then the next cluster.
+
+### Triage table — all 21 clusters
+
+| # | Cluster | Items | Status | Order | Notes |
+|---|---|---|---|---|---|
+| A | Relay friction / paste tax | 1–11 | CONFLICT + BUILD NOW | 9 | #11 vs #7–9 automate-vs-don't tension; deepest throughline |
+| B | Working memory / Active Desk | 12–21 | BUILD NOW | **1** | THE thesis cluster — Active Desk is ARIA's spine; build the desk before sorting the warehouse |
+| C | Branching / bubbles / safe exploration | 22–50 | DECISION NEEDED | **2** | Caleb strongly wants bubble UI; fresh AI #49 pushes back hard ("protocol > tooling") — real fork |
+| D | Idea state / triage / pile management | 51–59 | BUILD NOW | 10 | State machine is well-defined; #57 "synthesis selects against best ideas" is the gem |
+| E | Rejected approaches / GRAVEYARD | 60–65 | BUILD NOW | **3** | #61 "why alternative was rejected" is single highest-leverage fix per multiple sources; #60 GRAVEYARD is a Pass-3 gem |
+| F | Context drift / staleness / file citation | 66–74 | BUILD NOW | **4** | Read-at-HEAD candidate is already saved; this cluster proposes 7 more concrete mechanisms |
+| G | Drift detection / argue-against | 75–79 | BUILD NOW | 11 | Light-lift session ritual; "argue against it" prompt is a one-line install |
+| H | Substrate role refinements | 80–89 | DECISION NEEDED | 12 | Currently being live-tested via Claude Code Web on THIS round; results pending |
+| I | Cognitive science backing | 90–106 | SAVE ONLY | 13 | Validation of design, not buildable — but useful as the ARIA pitch ("built on how the brain actually works") |
+| J | VS rule / synthesis format | 107–110 | BUILD NOW | 14 | Caleb explicitly asked for prettier/faster VS format with merge symbol |
+| K | Session opening / closing rituals | 111–117 | BUILD NOW | 15 | Multiple fresh-eyes converge on session close protocol |
+| L | Mode switches / temperature / pressure test | 118–120 | DEFER | 18 | Caleb confused on application ("when would I use hot/warm/cold?"); needs design work first |
+| M | Identity drift / voice document | 121–124 | DECISION NEEDED | **7** | The Pass-3 gems (★) — most important non-obvious ideas in the whole round |
+| N | Friction-upstream-of-architecture (mantra) | 125–127 | SAVE ONLY | 16 | Already culture; save as ARIA principle / teaching mantra |
+| O | Governance belief-system risk | 128–129 | DECISION NEEDED | **6** | GOVERNANCE_REVIEW.md proposal — promotion ceremony needs matching retirement ceremony (★ gem) |
+| P | Semantic verification gap | 130–131 | DECISION NEEDED | **5** | DRIFT_SEMANTIC.md proposal — single-executor solves commit conflicts, not intent drift (★ gem) |
+| Q | Three systems coupling (Uncrumple/ARIA/workflow) | 132–134 | DECISION NEEDED | 17 | SEPARATION.md proposal (★ gem); also Caleb's "good or bad?" question |
+| R | Pushbacks to current architecture | 135–139 | CONFLICT | **8** | 5 real challenges to current design; must engage honestly, not deflect |
+| S | Names / language / user-friendliness | 140–141 | SAVE ONLY | 19 | Process note — vocabulary should be Caleb's, not AI-generated |
+| T | Tools / external integrations | 142–166 | SAVE ONLY | 20 | Reference inventory; pick from this if/when a specific tool fits a need |
+| U | Meta / process observations | 167–179 | mixed | 21 | Last — heterogeneous, some BUILD NOW, some SAVE ONLY, triaged per-item |
+
+### Recommended cluster order (do these first, in this order)
+
+1. **B — Working memory / Active Desk** (build the desk before sorting the warehouse)
+2. **C — Branching / bubbles / safe exploration** (real Caleb-vs-fresh-AI fork; decide direction)
+3. **E — Rejected approaches / GRAVEYARD** (single highest-leverage fix lives here)
+4. **F — Context drift / staleness** (extends Read-at-HEAD candidate concretely)
+5. **P — Semantic verification gap** (gem; solves intent-vs-execution drift)
+6. **O — Governance belief-system risk** (gem; rule-retirement ceremony)
+7. **M — Identity drift / voice document** (Pass-3 gems; most non-obvious, highest long-term leverage)
+8. **R — Pushbacks to current architecture** (5 real challenges; engage, don't deflect)
+
+Everything else (A, D, G–L, N, Q, S–U) waits. Re-triage after the 8 above are decided.
+
+### Cluster reaction format (per cluster — what GPT/Claude/Code each produce)
+
+```
+CLUSTER REACTION — [letter] [name]
+Items: [range]
+Read at HEAD: [hash]
+Reactor: [GPT / Claude / Claude Code Web / Code]
+
+1. Core problem this cluster is naming
+2. Strongest repeated signal across items
+3. Best unique idea
+4. Conflict or risk inside the cluster
+5. Caleb signal — what he marked strongly (★ / multiple stars / strong annotation)
+6. BUILD NOW — smallest concrete next move
+7. SAVE ONLY — keep for later
+8. DEFER / REJECT — with one-sentence reason
+9. Smallest next action (file/command/protocol — not abstract)
+10. Code prompt if needed (exact paste-ready text for PowerShell Code)
+```
+
+### Process
+
+1. Caleb sends GPT and Claude Code Web the prompt to react to Cluster B only.
+2. Both produce their cluster reaction in the 10-field format.
+3. Caleb relays them to PowerShell Code (me).
+4. Code files them into this round file under `## CLUSTER B REACTIONS`, runs a VS round if they conflict, surfaces the cluster decision.
+5. If a Code prompt was produced (field 10), Caleb approves before execution.
+6. Move to next cluster.
+7. After 8 clusters: meta-synthesis across decisions, then close the round.
+
+### Status tracker (Code updates as we go)
+
+- [ ] B — Working memory / Active Desk
+- [ ] C — Branching / bubbles / safe exploration
+- [ ] E — Rejected approaches / GRAVEYARD
+- [ ] F — Context drift / staleness
+- [ ] P — Semantic verification gap
+- [ ] O — Governance belief-system risk
+- [ ] M — Identity drift / voice document
+- [ ] R — Pushbacks to current architecture
+- [ ] (re-triage A, D, G–L, N, Q, S–U after the 8 above)
+- [ ] Meta-synthesis + round close
+
+End of cluster pass plan.
+
+---
+
+## CLUSTER REACTIONS (filled as they come in)
+
+*(empty — first cluster reaction will land under `### Cluster B reactions` once GPT and Claude Code Web reply)*
