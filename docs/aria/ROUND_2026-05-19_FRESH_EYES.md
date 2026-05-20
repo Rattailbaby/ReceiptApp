@@ -2648,6 +2648,153 @@ All four reactions filed verbatim. **Convergence is strong** — both packet-dri
 
 **The before-and-after pattern itself is a live validation event for the Caleb Signal Stays Verbatim candidate.** Both reactors corrected toward the same Branch Card framing when given the focused packet. Worth flagging at promotion review.
 
-**Awaiting SYNTHESIZE+ from Caleb before producing the merged Code prompt.**
+**Caleb said SYNTHESIZE+ 2026-05-20. Synthesis below.**
+
+---
+
+## VS — Cluster C (GPT vs Claude Code Web, packet-driven, Code synthesis)
+
+**Both reactors converged independently on the same Branch Card answer.** This is a closed-by-convergence cluster, like Cluster B. The synthesis is mostly a merge — GPT's clean Branch Card schema + Claude Code Web's deeper protocol layer.
+
+### ◈ Agreements (no synthesis tension)
+
+| Point | GPT | Claude Code Web | Verdict |
+|---|---|---|---|
+| Build location | `docs/aria/live/ACTIVE_DESK.md` extension | Same | **MERGED** |
+| Construct name | Branch Cards | Branch Cards (via trigger + schema) | **MERGED** |
+| Visual identifier | 🫧 | 🫧 (implied via packet's GPT version) | **MERGED** |
+| Core schema fields | Why opened / State / Changed / Next / Return to / Do not lose | Same fields + identity-aware framing | **MERGED** |
+| Seed card | Cluster C itself | (referenced same) | **MERGED** |
+| Failure mode rules | "If cards get long, they're failing" / "If too many, park or close" | Same + Caleb-recognizable names | **MERGED** |
+| Defer | Full bubble UI | Full bubble UI | **MERGED** |
+| Reject | Dry Branch Ledger | Dry Branch Ledger (raw 932) | **MERGED** |
+| No new files | ✓ | ✓ | **MERGED** |
+| No web app yet | ✓ | ✓ | **MERGED** |
+| No automation yet | ✓ | Same + design constraint codified | **MERGED** |
+| Core problem framing | Safe branching / live cognition layer first form | Scaffolded self-correspondence across interrupted attention | **MERGED** (same destination, different angles) |
+
+### ↔ Real deltas — additions Claude Code Web brought that GPT didn't
+
+These are pure additions, no conflict. Merge means take all of them.
+
+1. **Shorthand trigger vocabulary** (`park`/`back`/`sidequest`/`soc`/`+`/`pt`/`desk`) — operationalizes Caleb's raw 1289 *"pleasepleaseplease\*\*\*\*\*\*\*\* yesyesyes\*\*\*\*"* and raw 986's #46 ("shorthands ARE fork triggers"). Zero-cost protocol; uses words Caleb already says. **TAKE IT.**
+
+2. **Identity-aware recap framing** (raw 1223 — past-Caleb writing to future-Caleb) — the principle that makes the "Do not lose" and "Return to" fields actually useful instead of generic state descriptions. **TAKE IT.**
+
+3. **Tree-vs-Web architectural note** (raw 1011) — branches are TREES, concepts are WEBS. Documents this NOW so the wrong shape isn't picked by default when the eventual visual surface gets designed. **TAKE IT.**
+
+4. **"DESK" naming 2-week trial flag** (raw 1318) — honest acknowledgment of Caleb's signal that "DESK" isn't natural to him yet. Hold the name, re-triage after 2 weeks. **TAKE IT.**
+
+5. **SOC trigger that does NOT change ACTIVE** — operationalizes raw 851 (tangents are sometimes the actual flow). SOC captures without focus-shift. **TAKE IT.**
+
+6. **Design constraint: Park is Caleb-initiated only** — Code never auto-parks on tangent detection alone. Friction signals only (looped repetition, lost-thread questions). Protects flow-state ideation. **TAKE IT.**
+
+### ↔ Real deltas — clean style GPT brought that Claude Code Web didn't
+
+7. **The 🫧 Branch Card schema visualization** — GPT's cleanly-formatted example block is the right artifact to drop into the file. Claude Code Web assumed the schema would be obvious from the prose. **TAKE GPT's literal markdown block.**
+
+8. **Two-rule glanceable failure mode** — "If cards get long, they're failing" + "If too many, close/park first" — these are pithy enough to live as visible rules. **TAKE THEM as part of the Branch Card section.**
+
+### → MERGED Code prompt (combining both, ready to paste-execute)
+
+```
+Update docs/aria/live/ACTIVE_DESK.md.
+
+Do not modify any other files.
+Do not create per-thread mini-map files (cluster C deferred — re-triage after 2 weeks of lived use).
+Do not rename ACTIVE_DESK.md (cluster C 2-week trial on "DESK" naming; raw 1318 flagged but holding).
+Do not create SOC_INBOX.md (Caleb hasn't asked).
+Do not build any UI / web app / visual surface yet — that's the future destination; this is the substrate.
+
+Task: Two compounding additions in ONE edit:
+(a) Branch Card schema inside OPEN BRANCHES (GPT's contribution).
+(b) Shorthand-trigger vocabulary + identity-aware recap framing + design constraints (Claude Code Web's contribution).
+
+Both reactors converged; this is one file, one edit, one commit.
+
+CHANGES:
+
+1. Under the existing "## OPEN BRANCHES" section, convert the current loose bullet list to structured Branch Cards using this format:
+
+### 🫧 [Branch name]
+> Why opened: [one sentence]
+
+- **State:** [where it is now]
+- **Changed:** [what this branch changed or revealed]
+- **Next:** [next concrete move]
+- **Return to:** [parent thread or main thread]
+- **Do not lose:** [one important live reminder, written past-Caleb-to-future-Caleb]
+
+Replace existing OPEN BRANCHES bullets (Cluster C/E/F/P/O/M/R, ARIA graph rebuild, etc.) with this format where the branches are substantive. Keep cluster-name bullets brief if their state is "queued, not started."
+
+Seed this real Branch Card as the first one (Cluster C just closed):
+
+### 🫧 Cluster C — Branching / bubbles / safe exploration
+> Why opened: Caleb needs a way to follow side ideas without losing the main thread.
+
+- **State:** Cluster C closed-by-convergence 2026-05-20. Branch Card schema is the build.
+- **Changed:** Verbatim Caleb annotations (especially raw 318, 951, 1011, 1017, 1223) revealed the destination is a live visual branching surface — but it must be a TREE (causal/temporal), not another web. Branch information shape proven as markdown first, UI earned later.
+- **Next:** Use this format for OPEN BRANCHES as remaining cluster reactions land (D/E/F/M/O/P/R).
+- **Return to:** Fresh-eyes cluster-pass plan; default next is Cluster E (GRAVEYARD.md, multiple sources flagged as single highest-leverage fix).
+- **Do not lose:** Branch Card now, bubble UI later. The card is the seed of the future bubble. Tree-vs-web distinction must be preserved when the visual surface is eventually built.
+
+2. ADD a new section between PARKED and WAITING ON (or wherever fits cleanly), titled exactly "## PROTOCOL — triggers, recap framing, design constraints":
+
+### Branch Card rules
+- If a Branch Card gets long, it is failing.
+- If there are too many Branch Cards, close or park branches before opening more.
+- Branch Cards should use Caleb-recognizable names, not AI-coined jargon unless Caleb uses that name naturally.
+
+### Shorthand triggers — vocabulary Caleb already says
+
+Single words or short phrases Caleb may use mid-conversation. Code recognizes and acts:
+
+- **"park"** or **"park: [thing]"** — Caleb pauses current ACTIVE to switch to [thing]. Capture current ACTIVE as a Branch Card under OPEN BRANCHES (use 🫧 format above). Set ACTIVE to [thing]. Commit.
+
+- **"back"** or **"back to [name]"** — Caleb returns to a paused branch. Read its Branch Card from OPEN BRANCHES; restore as ACTIVE; remove that card from OPEN BRANCHES. Commit.
+
+- **"sidequest"** — equivalent to "park", but the resulting Branch Card name is tagged `[sidequest]`.
+
+- **"soc"** — Caleb has a stream-of-consciousness idea. Add a compact `[soc]`-tagged ONE-LINE entry under OPEN BRANCHES (NOT a full Branch Card — just: `- [soc] [name] — [the idea, one sentence] — return: [current ACTIVE]`). Do NOT change ACTIVE. SOC captures without focus-shift (honors raw 851: tangents are sometimes the actual flow).
+
+- **"+"** — triggers a Blind Trio Round on the current ACTIVE (already convention; documented for completeness).
+
+- **"pt"** or **"pressure test"** — enter Pressure Test mode for the current ACTIVE. Code's next response: no enthusiasm, no expansion, attack assumptions, simplify, ask what breaks. Mode ends when ACTIVE closes or Caleb redirects.
+
+- **"desk"** — Code prints current ACTIVE_DESK.md contents (read-only display, no modification).
+
+### Recap framing — identity-aware writing (raw 1223)
+
+Every Branch Card's "Do not lose" and "Return to" fields are written FROM past-Caleb TO future-Caleb. NOT generic state descriptions. When Code populates them, ask: *what would past-Caleb want future-Caleb to know to pick up this thread cleanly?* Write THAT.
+
+Principle from raw line 1223: "a ppop up for this is what you should know now because your the one who made it lol."
+
+### Design constraints
+
+- **Caleb-initiated only:** Park-this and sidequest are ALWAYS Caleb-initiated. Code never auto-parks based on tangent detection (raw 851 — tangents are sometimes the actual flow that produces the best ideas).
+- **Friction-only auto-prompt:** Code MAY surface "want to park this?" ONLY on explicit friction signals (looped repetition, lost-thread questions). Never on tangent detection alone.
+- **Case-insensitive triggers:** Triggers accept case-insensitive matching and trailing punctuation.
+- **Visual destination is a TREE:** The eventual visual surface for these branches is a TREE (causal/temporal), not another web. Per raw 1011: "different ways of thinking made into their real world structures." The ARIA web is for concepts; the branch surface is for threads.
+
+### Naming flag — "DESK"
+
+Raw 1318 flags "DESK" as not yet a word Caleb naturally says. The file is named ACTIVE_DESK.md as the closing decision from cluster B. Re-triage the file name after 2 weeks of lived use. Do NOT rename now.
+
+3. Update the LAST UPDATED line near the top of ACTIVE_DESK.md to:
+
+LAST UPDATED: 2026-05-20 — Branch Card schema + shorthand triggers + identity-aware recap framing + design constraints (cluster C closed-by-convergence)
+
+Commit message: "aria: extend ACTIVE_DESK.md — Branch Card schema + trigger vocabulary + identity-aware recap framing + design constraints (cluster C merged decision, GPT + Claude Code Web converged + Code synthesis)"
+
+Stop after that single edit. Report HEAD.
+```
+
+### DECISION
+
+**Cluster C is closed-by-convergence + richness-merge.** Both reactors picked the same construct (Branch Cards) and the same shape. Claude Code Web's prompt added six pure-additive layers (triggers, recap framing, tree-vs-web, naming flag, SOC-preserves-ACTIVE, friction-only auto-prompt). GPT's prompt added the clean schema artifact and the two glanceable rules. The merged prompt above takes all of them in one edit to one file.
+
+**Output:** Single edit to `docs/aria/live/ACTIVE_DESK.md`. No new files. ACTIVE_DESK.md ships its second compounding layer in one commit.
+
+**Caleb approval needed before execution.** Per cluster-pass plan field 10 protocol. Three options: (a) approve the merged prompt as-is, (b) modify (which section/wording?), (c) hold while we run Cluster E (next priority) in parallel and decide both together.
 
 ---
