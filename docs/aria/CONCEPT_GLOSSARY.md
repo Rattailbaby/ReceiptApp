@@ -272,3 +272,30 @@ rather than inventing a date.
 - **Born from:** Caleb's friend Mandy's phrasing ("it's like a snake eating itself"), via Caleb, 2026-05-14.
 - **Related:** Making Cognition Traversable Without Flattening It.
 - **Status:** Idea (ARIA web node).
+
+### Response numbering convention (r1 / p1 / -Code [rN])
+- **Plain meaning:** Each Code response in a session gets a sequential number (`r1`, `r2`, `r3`...) so Caleb can refer to a specific past response by name. Prompts inside a response get sub-tags (`[p1]`, `[p2]`...) so a specific prompt within a response is addressable. Signature line becomes `-Code [r<N>]`.
+- **Why:** Long sessions produce many responses with multiple prompts each. When Caleb sends multiple messages or pastes consecutive things, there's no easy way to point at a specific past prompt or response. Numbering fixes that.
+- **How Caleb uses it:** "use the prompt in r3" / "your [p2] from r47" / "in r12 you said..."
+- **How Code uses it:** End each response with the signature `-Code [r<N>]`. Tag prompts inside with `[p1]`, `[p2]`, etc. Reset response numbers at every `/clear`.
+- **Other AIs:** Lightly encouraged to do the same (`-GPT [r1]`, `-Reed [r1]`) but not enforced. When relayed through Code, Code can stamp them if needed.
+- **Born from:** Caleb noticing 2026-05-20 that consecutive messages got hard to track when responses had multiple sections.
+- **Status:** Convention starting r1 of this session post-2026-05-20.
+
+### later / q / queue (trigger)
+- **Plain meaning:** A shorthand trigger Caleb uses when he wants to defer a CONCRETE future task to surface later when current work closes. Distinct from `soc` (fuzzy idea, no concrete task) and `park` (focus shift). Adds an entry to ACTIVE_DESK.md's QUEUE section.
+- **Born from:** The tutorial-deferral situation 2026-05-20 — Caleb wanted a tutorial on Active Desk later but didn't want to interrupt the build. `soc` was the wrong tool (locked to fuzzy ideas); `park` was wrong (no focus shift); a new trigger was needed.
+- **Distinct from `soc`:** `soc` is locked to stream-of-consciousness fuzzy ideas captured mid-flow. Never repurpose `soc` for concrete deferred tasks.
+- **Status:** Active. Documented in `docs/aria/live/ACTIVE_DESK.md` PROTOCOL section.
+
+### DONE (recent) section in Active Desk
+- **Plain meaning:** A section of ACTIVE_DESK.md holding recently completed threads as `- [ ]` checkbox entries with short summaries. Caleb reads in MPE preview and checks the box to acknowledge.
+- **Why:** Before this, completed threads were orphaned in OPEN BRANCHES with no clean "done" state. The DONE section gives completion a visible place + checkbox-driven acknowledgment.
+- **Mechanic:** No explicit `done` trigger — Code auto-detects completion from context. Writes summary + checkbox to DONE. Caleb reads + checks (in MPE) or tells Code "I read it." Acknowledged entries rotate out next session. Full record stays in `SESSION_LOG.md`.
+- **Born from:** Caleb 2026-05-20: *"isn't done obvious right now? maybe after its done it just give s a short descriptor of what happened and key things as a short summary showing what i should know and everything importatnt and i can use the mrkdown preview thing or something to check mark it after i read it and that would signal done?"*
+- **Status:** First test case is Cluster C, added to DONE 2026-05-20.
+
+### backburner (trigger)
+- **Plain meaning:** Caleb-initiated trigger to move a current ACTIVE or OPEN BRANCH to PARKED with a long-term-hold note. Distinct from `park` (short-term pause, returnable via `back`). Backburnered items don't auto-return; require explicit pickup.
+- **Born from:** Distinction Caleb intuited 2026-05-20 between "pause this, I'm coming back soon" (park) and "set this aside long-term, may not come back" (backburner).
+- **Status:** Active. Documented in `docs/aria/live/ACTIVE_DESK.md` PROTOCOL section.
