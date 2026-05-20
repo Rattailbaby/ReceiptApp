@@ -147,3 +147,59 @@ CURRENT_HANDOFF.json future_ideas_saved_not_built. Not yet.
 -Code
 
 ---
+
+## 2026-05-20 — Claude Code Web Substrate Test Result (queue 11)
+
+Outcome: **PASSED.** Onboarded one Claude Code Web session as the
+read-only Claude role. Result was so much stronger than the queue 11
+spec required that it changes the substrate decision.
+
+What actually happened:
+- Caleb spun up a Claude Code Web session, pointed it at the
+  Rattailbaby/ReceiptApp repo with branch main selected.
+- Used the role block from docs/system/CLAUDE_CODE_WEB_ROLE.md (paste
+  followed by repo-grounding instruction at HEAD 196aa89).
+- Caleb sent the older flat reaction prompt (HEAD 196aa89) before
+  the cluster-pass plan landed at f330e29, so Claude Code Web reacted
+  to all 179 items in one pass instead of the cluster-pass discipline.
+- The full reaction landed in docs/aria/ROUND_2026-05-19_FRESH_EYES.md
+  under `### Claude Code Web reaction (2026-05-20, all 21 clusters)`.
+
+Why this counts as a passed substrate test:
+- **Role discipline held.** Read-only throughout. No commits attempted
+  (verified: `git fetch && git log f330e29..origin/main` was empty
+  before AND after the session). Did not bypass the PowerShell Code
+  role.
+- **Read-at-HEAD discipline held.** Stamped "Read at HEAD 196aa89"
+  at the top of the reaction. Real exercise of the live candidate.
+- **Reaction quality was load-bearing.** Held positions on 3 of the 5
+  Cluster R pushbacks (#136, #137, #138) instead of caving to the
+  fresh-AI critique. Surfaced one almost-missed naming principle (#46)
+  Code's COLLECT+ pass had under-weighted. Marked Caleb's annotations
+  as load-bearing endorsements correctly. Engaged the gems (★) at the
+  depth they deserved.
+- **Substrate friction:** the regular Claude chat (no GitHub MCP)
+  said "too much in the chat, can't handle"; Claude Code Web with
+  repo access handled the full 179-item load with no truncation.
+
+What this validates:
+- Claude Code Web is a viable, useful Claude-role substrate when the
+  task needs full repo visibility AND deep reasoning.
+- The role block in CLAUDE_CODE_WEB_ROLE.md works as a paste-once
+  ground-the-instance pattern.
+- The 4 substrate rules from the VS round 2026-05-19 (Only One
+  Executor, read-only, role-block before spinup, Capability ≠
+  Authority) all held under real load.
+
+Implication: Claude Code Web has now been load-tested. It can be used
+again deliberately. Still not promoted to write authority (Only One
+Executor stays — that's a separate decision needing its own round).
+The "future round on Claude Code Web write lane" (parked from
+substrate VS round) now has empirical data to reason from.
+
+Open follow-up: when the GPT cluster reaction lands, VS Claude Code Web
+vs GPT per cluster, then synthesize.
+
+-Code
+
+---

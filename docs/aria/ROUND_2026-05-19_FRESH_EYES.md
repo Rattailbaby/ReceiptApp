@@ -394,16 +394,18 @@ Reactor: [GPT / Claude / Claude Code Web / Code]
 
 ### Status tracker (Code updates as we go)
 
-- [ ] B — Working memory / Active Desk
-- [ ] C — Branching / bubbles / safe exploration
-- [ ] E — Rejected approaches / GRAVEYARD
-- [ ] F — Context drift / staleness
-- [ ] P — Semantic verification gap
-- [ ] O — Governance belief-system risk
-- [ ] M — Identity drift / voice document
-- [ ] R — Pushbacks to current architecture
-- [ ] (re-triage A, D, G–L, N, Q, S–U after the 8 above)
-- [ ] Meta-synthesis + round close
+- [x] B — Working memory / Active Desk — *Claude Code Web reacted 2026-05-20*
+- [x] C — Branching / bubbles / safe exploration — *Claude Code Web reacted*
+- [x] E — Rejected approaches / GRAVEYARD — *Claude Code Web reacted*
+- [x] F — Context drift / staleness — *Claude Code Web reacted*
+- [x] P — Semantic verification gap — *Claude Code Web reacted*
+- [x] O — Governance belief-system risk — *Claude Code Web reacted*
+- [x] M — Identity drift / voice document — *Claude Code Web reacted*
+- [x] R — Pushbacks to current architecture — *Claude Code Web reacted (held positions on 3, mind-change on 1)*
+- [x] A, D, G, H, I, J, K, L, N, Q, S, T, U — *Claude Code Web reacted (full 179-item pass, all clusters covered)*
+- [ ] GPT reaction (pending — may come cluster-by-cluster)
+- [ ] Cluster-by-cluster VS rounds between Claude Code Web and GPT (after GPT lands)
+- [ ] Meta-synthesis + round close (after SYNTHESIZE+ from Caleb)
 
 End of cluster pass plan.
 
@@ -411,4 +413,266 @@ End of cluster pass plan.
 
 ## CLUSTER REACTIONS (filled as they come in)
 
-*(empty — first cluster reaction will land under `### Cluster B reactions` once GPT and Claude Code Web reply)*
+### Claude Code Web reaction (2026-05-20, all 21 clusters)
+
+**Reactor:** Claude (Claude Code Web seat, acting as Claude role)
+**Read at HEAD:** 196aa89 (NOTE: read before the cluster-pass plan was
+committed at f330e29 — so reacted to all 179 items in one pass instead
+of cluster-by-cluster. Result was thorough enough that the cluster-
+pass discipline can be reserved for GPT or future rounds.)
+**Status:** Substrate test PASSED — stayed read-only, stamped HEAD,
+held role discipline throughout. Queue 11 test outcome positive.
+
+#### Cluster A — Relay friction (1–11)
+
+1. **AGREE** — Relay tax is the most expensive friction in the trio; repo-as-channel is the right structural fix.
+2. **AGREE** — Re-explaining context every chat is pure waste; repo-native grounding is the load-bearing change.
+3. **AGREE** — Strongest signal of the round. Side note: gpt-pilot / chat-dev / autogen optimize the wrong axis (autonomous agent swarms), not what Caleb needs (reading-aware AIs sharing a substrate).
+4. **AGREE-with-caveat** — "Read HEAD and react" is structurally right, but Caleb's "yeah but… idk" is honest — the framing message still needs to exist, just shorter.
+5. **AGREE** — ROUNDTABLE.md is proven; keep.
+6. **EXPAND** — ELI5: instead of Caleb writing the same paragraph three times, Code commits a file once and Caleb says "GPT, check the latest commit." Same content, ~90% less typing.
+7. **AGREE** — "Stop being the compressor" is the strongest reframing of the round; it names the actual injury.
+8. **BUILD-NOW** — `HANDOFFS/` directory is concrete and low-risk; partially built already via CURRENT_HANDOFF + CROSS_AI_NOTES — formalize the pattern.
+9. **BUILD-NOW** — 5-field template is tight; the "what it should NOT touch" field is the gem most templates omit.
+10. **AGREE-strongly** — Caleb's "this is what I've been trying to articulate" is load-bearing. Automate the **reading**, not the **interpretation**; preserve the human synthesis gate.
+11. **CONFLICT — resolved by #10** — #10 is the resolution. Synthesis line: read-automation YES, interpretation-automation NO.
+
+#### Cluster B — Working memory (12–21)
+
+12. **BUILD-NOW** — Caleb's "how did I miss this" is the strongest authorship signal in the round. Build the .md first; UI later.
+13. **MERGE with #12** — Same artifact, different name. Pick one (lean ACTIVE_DESK.md — TODAY.md collides with daily-note convention and implies overwrite-by-date when it's overwrite-by-state).
+14. **AGREE** — Live layer is what the system is missing. ARIA web = long-term semantic memory; the desk is the volatile attention surface.
+15. **MERGE with #12** — NOW.md = same thing. Stop naming, build it.
+16. **MERGE with #12** — Four sources converged on the same shape; that's the round confirming.
+17. **EXPAND** — Three-tier (CORE / NOW / DECISIONS) is the cleanest architecture; maps cleanly onto LOCKED / CURRENT_HANDOFF / SESSION_LOG. Worth a rename pass if existing names feel off to Caleb.
+18. **AGREE** — "Write NOW.md to a future AI" is a forcing function; exposes assumptions Caleb's own shorthand hides.
+19. **AGREE** — "External prefrontal cortex" is the cleanest one-line definition of ARIA; use it.
+20. **AGREE** — Working memory is the **spine, not a feature**. Reframes ARIA from "AI dev system" to "cognitive offloading infrastructure."
+21. **SAVE-ONLY** — Session Thread Map widget good but premature; substrate first, dashboard second.
+
+#### Cluster C — Branching / bubbles (22–50)
+
+22. **AGREE** — "Branch without losing home" is the cleanest problem statement of the round.
+23. **EXPAND** — Caleb's "dont we already do that?" is partly right (BUILD_QUEUE has ACTIVE/READY/DEFERRED) but it's spread across files; a single always-visible bar would consolidate.
+24. **SAVE-ONLY** — Temp Bubbles is good but belongs in ARIA web eventually, not chat.
+25. **BUILD-NOW** — Auto Return Receipts maps onto the existing sidequest/back-to-base shorthand; formalize the receipt format.
+26. **BUILD-NOW** — Caleb's "foundation" annotation is the load-bearing endorsement; this IS the bubble's content.
+27. **DEFER** — Context Lens is sophisticated and Caleb's terminology friction is the honest signal — wait until the concept earns its own name.
+28. **DEFER-with-caution** — Caleb's "i can see this getting out of hand" is correct; the tab metaphor reproduces the problem it tries to solve.
+29. **BUILD-NOW** — AI Presence Indicators is small and immediately useful; one line at top of each response.
+30. **SAVE-ONLY** — Friction Detection is aspirational; needs a year of data before it can fire accurately.
+31. **DEFER** — Thinking vs Build mode separation is genuinely hard because modes interleave; Caleb's instinct is right.
+32. **AGREE** — Multiple representations of same cognition is the right north star; don't lock to web.
+33. **AGREE** — "Make branching psychologically safe" is the deepest thesis; frame everything else against it.
+34. **BUILD-NOW** — Branch bubbles with 4 fields is implementable today as a markdown convention.
+35. **EXPAND** — Caleb's "why vertical?" is fair — shape doesn't matter, came-from chain does; let the renderer pick.
+36. **SAVE-ONLY** — Branch timer is clever but needs substrate first.
+37. **BUILD-NOW** — Lowest-cost highest-impact item in the cluster; Caleb explicitly called it necessary.
+38. **BUILD-NOW** — Pair with #37 (park = open, recap = return); build both together.
+39. **BUILD-NOW** — Lightweight version of #34; the right place to start.
+40. **DISAGREE-with-form** — Data structure is right; read-experience is wrong. Caleb's "just text I have to go through" is the honest signal — needs visual surface eventually.
+41. **BUILD-NOW** — Branch tags on messages [branch: skeptic] is small and immediately operational.
+42. **EXPAND** — One file per branch (not per AI) is clearer; rename to "one file per thread" — that lands better than per-branch.
+43. **BUILD-NOW** — Cheapest possible "you are here" implementation; just a line.
+44. **BUILD-NOW with Caleb's caveat** — "→ next:" appended to summary, not substituted.
+45. **SAVE-ONLY** — Caleb's "dont we already?" is right; JSON handoff is the save-point — don't add a second mechanism with the same job.
+46. **AGREE-strongly** — One of the highest-quality insights of the round: **the vocabulary Caleb already uses IS the protocol.** Names should be discovered, not designed.
+47. **BUILD-NOW** — Simplest possible HELD.md implementation; aligned with #59.
+48. **BUILD-NOW** — `return_by` field is the honesty mechanism; if you didn't return, it wasn't worth branching.
+49. **CONFLICT — keep flagged** — Real disagreement with Caleb's UI desire. Resolution lean: protocol first, UI second (see #138 below for full reaction).
+50. **SAVE-ONLY** — Mode-switch buttons are UI sugar; underlying state first.
+
+#### Cluster D — Idea state (51–59)
+
+51. **BUILD-NOW** — ALIVE/PARKED/ABSORBED/DEAD is tight and the missing structure.
+52. **BUILD-NOW** — `tension` field is highest-leverage; without it, ideas accumulate without justification.
+53. **AGREE** — 60-day expiry is the forcing function; without expiry, PARKED becomes a graveyard with no priest.
+54. **EXPAND** — "Most ideas are ABSORBED already" is a beautiful reframing; worth a one-time retroactive audit pass.
+55. **AGREE** — Triage at close, not at add — adding is cheap, closing is the gate.
+56. **AGREE-strongly** — "AIs favor legible, incremental ideas and bury weird ones" is the most honest critique of AI-curation I've seen. Caleb does final triage.
+57. **★ GEM — AGREE-strongly. Synthesis selects against best ideas.** This explains why every COLLECT+/SYNTHESIZE+ feels slightly lossy; the legibility-bias is real and structural. HELD.md (#58) is the countermeasure.
+58. **BUILD-NOW** — 5-min pre-synthesis salvage pass for ideas about to be dropped. Pair tightly with #57.
+59. **AGREE** — "One active thread, visibly held, not another capture tool" is right; capture is over-served, selection under-served.
+
+#### Cluster E — Decisions / GRAVEYARD (60–65)
+
+60. **★ GEM — BUILD-NOW.** **GRAVEYARD.md is the highest-leverage single addition in the round.** The "signal it's coming back" field is what makes it work — AIs rediscover bad ideas constantly, and without this you re-litigate. Year-saver.
+61. **BUILD-NOW** — "Why the alternative was rejected" is the single missing DECISIONS.md field; multiple sources called it highest-leverage. Build today.
+62. **BUILD-NOW** — DECIDED + CLOSED tag is the operational shortcut; pair with #61.
+63. **BUILD-NOW** — CHALLENGED.md is the pressure valve; without it, locked decisions calcify.
+64. **BUILD-NOW** — Session rule: any AI proposing must check DECISIONS first; explicit, not assumed.
+65. **AGREE** — CHALLENGED.md is the answer to over-locking.
+
+#### Cluster F — Context drift (66–74)
+
+66. **EXPAND** — Code's SOP is good shape but the name doesn't land for Caleb; rename to something he'd naturally say ("where", "status", "now") — drop the acronym.
+67. **BUILD-NOW** — Drift detection at session start is one-line cost, massive savings; add to starter block.
+68. **AGREE** — "Context drift disguised as agreement" is the most precise diagnosis of multi-AI failure I've seen.
+69. **AGREE** — Confidently-wrong is more dangerous than visibly-confused.
+70. **BUILD-NOW** — Cite file:line when claiming current state. Already partial in VERIFY-BEFORE-CLAIM; extend to all AIs.
+71. **BUILD-NOW** — Context stamp at session start makes drift visible; tiny implementation, high payoff.
+72. **MERGE with Read-at-HEAD candidate** — CONTEXT_VERSION integer is the same mechanism; merge.
+73. **AGREE** — Monthly cold-test catches assumed-but-not-stated; schedule it.
+74. **AGREE** — Same input, different priors, different outputs — this is why Blind Trio matters.
+
+#### Cluster G — Drift detection (75–79)
+
+75. **BUILD-NOW** — "Argue against it" is the cheapest possible drift check; add to starter.
+76. **SAVE-ONLY** — DRIFT_LOG.md good but secondary; check first, log later.
+77. **AGREE** — Code drifts toward compliance; chat Claude drifts toward agreement — two checks needed.
+78. **AGREE** — Pre-commit the rule or you'll negotiate every time.
+79. **AGREE** — "Mostly fine" rationalization is the gate-killer; naming it preserves the discipline.
+
+#### Cluster H — Substrate roles (80–89)
+
+80. **AGREE** — Code's filesystem authority IS the most important distinction; don't blur.
+81. **BUILD-NOW** — Today's exercise proves the value of Code as ground-truth reader; make it default.
+82. **AGREE** — Normal Claude for ambiguity/UX/should-we-build; don't conflate.
+83. **AGREE** — Claude Code Web = read-only reviewer slot. This is what I am right now; the slot was unmanned until today.
+84. **AGREE** — GPT-with-repo-access = reconciliation/audit, not promoted to navigator.
+85. **AGREE** — GPT's agreeableness needs watching; critique is not optional.
+86. **CONFLICT — stay flagged, veto holds.** Three sources independently mentioned Gemini, but Caleb's call is the call. Note convergence for future re-evaluation; don't override.
+87. **BUILD-NOW** — "Read this and tell me what's inconsistent" with no other prompt is the right first test (this exercise is partly that).
+88. **AGREE** — Don't disrupt what works; GPT's institutional knowledge needs the new substrate to settle first.
+89. **AGREE** — Capability ≠ Authority. Already candidate; reinforced.
+
+#### Cluster I — Cognitive science (90–106)
+
+90–95. **AGREE collectively** — These provide scientific backing for the working-memory thesis; cite when explaining ARIA to outsiders. The science is the legitimacy, not decoration.
+96. **EXPAND** — Caleb's "what would we lose?" is fair. Trade-off: lose AI's mode-drift when you're idle, the warmth, the proactive surfacing. Don't make it all-or-nothing; reserve mode-stability for deep work.
+97. **AGREE** — Steve Jobs / Elon Musk framing is correct; Caleb is generator, not courier.
+98. **AGREE** — 4 chunks (Cowan) is hard biological limit; naming it removes self-blame.
+99. **AGREE** — Cognitive offloading is robust; ARIA is the literal external memory.
+100. **★ AGREE-strongly** — **Zeigarnik is the core mechanism.** Writing the open loop releases working memory. This is WHY HELD.md works. Caleb's "core insight" annotation is correct.
+101. **AGREE** — Attention residue accumulates; unclosed branches tax you even when not active.
+102. **AGREE-with-caveat** — Recognition beats recall, but Caleb's "recall optional just in case" is right — never block recall.
+103. **EXPAND** — Context-dependent memory is the principle behind warm reconstruction; already in CONCEPT_GLOSSARY. Caleb's "could we use this?" — yes; this IS morning reorientation.
+104. **AGREE** — Flow needs clear next step; "you are here / next move" is flow protection.
+105. **AGREE** — Show 4 things, not 20. Caleb's "also need big picture" — that's a different view, not a competing one (overview-on-demand).
+106. **AGREE** — ARIA reverse-engineered cognitive science from friction; validation event.
+
+#### Cluster J — VS format (107–110)
+
+107. **BUILD-NOW** — VS format with arrows is concrete improvement; Caleb's merge-symbol (two arrows pointing at each other) is the right visual.
+108. **AGREE** — VS rule belongs in every AI's instructions from message one.
+109. **MERGE with #107** — Same idea, different framing.
+110. **AGREE** — Don't shorten the reaction; offer separate cheat-sheet for hurried passes.
+
+#### Cluster K — Session rituals (111–117)
+
+111. **SAVE-ONLY** — Active Desk subsumes this.
+112. **BUILD-NOW** — "This session built" ELI5 summary is high-payoff; Caleb's ELI5 annotation is the load-bearing instruction.
+113. **BUILD-NOW** — "break time" / "im back" as standing triggers; aligns with existing shorthand family.
+114. **BUILD-NOW** — Session-close protocol every session, even unproductive ones. Discipline floor.
+115. **AGREE** — Sessions as commits, not conversations; commits persist and are readable.
+116. **AGREE** — Minimum viable close = single commit; floor non-negotiable.
+117. **AGREE** — 5-min ritual creep is the failure mode; defend the floor.
+
+#### Cluster L — Modes (118–120)
+
+118. **EXPAND** — Caleb's "biggest catch-22" is real: HOT shouldn't require structuring. Resolution: HOT captures verbatim with one tag (`hot`), structuring happens at session-close.
+119. **EXPAND** — `pressure test:` as explicit mode-flip. Use when: a decision feels too easy, all AIs agree fast (Convergence Trap), or shipping.
+120. **BUILD-NOW** — Challenge prompt at session-start; single line, big effect.
+
+#### Cluster M — Identity drift ★★★★ (121–124) — GEMS
+
+121. **★ BUILD-NOW. Voice / Reasoning Document.** This is the most important file Caleb doesn't have. The drift mechanism is real and slow: AI absorbs your style, you absorb AI's reasoning, and the boundary erodes invisibly. The audit purpose is the load-bearing twist — **not for AI to mimic, but for Caleb to CHECK whether the AI is replacing his reasoning with its own.** Start small: 10 things you're instinctively suspicious of, 10 trade-offs you make the same way, 10 things you've been wrong about and how you found out. Update quarterly. Without this, the slow drift has no detection layer.
+
+122. **★ BUILD-NOW. Session energy logging.** Date / energy 1–5 / decision quality 1–5 / work type. One line per close. Caleb is the most variable component in the system; without this you can't see your own pattern. **Pair tightly with #121** — energy correlates with reasoning quality, and the dataset becomes the diagnostic for "which work drains me fastest."
+
+123. **★ EXPAND-strongly. Synthetic patience atrophies first.** This is the deepest identity-drift insight in the round. The mechanism is precise: AI rewards fast externalization → internal incubation shrinks → you notice only in long-shower / long-drive moments when thinking feels slower than it used to. The protection isn't another tool — it's **deliberate slowness preserved as a category**: walks without AI, showers as cognition, drives without the urge to dictate. This is the most expensive thing the system could cost Caleb, and the round caught it.
+
+124. **★ EXPAND. Author, not bridge.** Reframes Caleb's role from courier (bridge = passive infrastructure) to author (continuity, judgment, stakes). The drift risk is concrete: logging the coordination becomes more important than the work itself. Test: this week's commit log — was meta-system or actual product more time? If meta > 40%, drift is happening. The framing matters because language shapes what Caleb treats as worth capturing.
+
+#### Cluster N — Friction-upstream (125–127)
+
+125. **★ BUILD-NOW** — Caleb's "brilliant — friction is the catalyst for my mind" is the load-bearing endorsement. Lock as ARIA principle. **Friction-upstream-of-architecture** explains why the project keeps generating its own best ideas during pain rather than during planning.
+126. **BUILD-NOW** — Friction harvesting prompts are the operational form; use at every snag.
+127. **AGREE** — "Tiny commits, giant meaning" is proven; the ARIA web's best features are 5-line patches with massive cognitive payoff.
+
+#### Cluster O — Governance-as-belief (128–129) — GEM
+
+128. **★ AGREE-strongly. Governance is becoming a belief system.** This is the most uncomfortable observation in the round and probably the most accurate. 42 LOCKED rules promoted via ceremony feel authoritative even when the project shape has moved. Without retirement ceremony, the rules calcify against current reality. **Promotion ceremony needs a matching retirement ceremony or the ratchet only goes one way.**
+129. **★ BUILD-NOW** — GOVERNANCE_REVIEW.md with date-last-challenged is the retirement mechanism. Quarterly paste into a fresh session: "which rule was written for a problem I no longer have? Which is now blocking good work?" Without this, LOCKED becomes scripture.
+
+#### Cluster P — Semantic verification (130–131) — GEM
+
+130. **★ AGREE-strongly. No verification layer between intent and execution.** Single-executor solves commit conflicts, not semantic drift. Across months, "what Caleb meant" and "what got built" diverge subtly. **The gap is invisible because each commit is individually fine — only the trajectory shows it.** This is the most subtle failure mode the round identified.
+131. **★ BUILD-NOW** — Post-execution semantic review by a reader who didn't do the building. DRIFT_SEMANTIC.md as log. Crucial: **keep it separate from Code** — the executor cannot audit its own intent-match. Normal Claude is the right seat for this; I can't review my own diffs honestly.
+
+#### Cluster Q — Three systems coupling (132–134) — GEM
+
+132. **★ AGREE-strongly. ARIA/Uncrumple silently coupling at vocabulary layer.** This is the most subtle architectural risk in the round. The coupling looks like coherence (yay, shared metaphors!) but isn't independence. **If Uncrumple's data model changes, ARIA has grown assumptions; if ARIA needs to serve a non-tradesperson project, it's quietly specialized.**
+133. **BUILD-NOW** — SEPARATION.md is the surfacing mechanism. Goal isn't decoupling — it's making coupling **visible and intentional**.
+134. **EXPAND** — Caleb's "good or bad?" — both. Good when coupling is the cross-pollination that makes Uncrumple ARIA's design language. Bad when it locks ARIA to one domain. SEPARATION.md is what tells you which is which.
+
+#### Cluster R — Pushbacks to current architecture (135–139) — full CONFLICTs
+
+135. **CONFLICT — EXPAND. "Make the repo itself the brain, not a file in it."** The principle is right: structure-as-expression is stronger than document-as-description. But the binary is wrong. Directory names already carry meaning (docs/system/, docs/aria/web/); extend rather than replace. **Make structure the first-class authority and documents the explanation.** Partial agreement: yes for protocols (commit-message-as-relay, GitHub Actions enforcement), no for cognition — the working memory layer must remain text because code can't hold uncertainty well. Synthesis verdict: do BOTH, with structure leading where it can.
+
+136. **CONFLICT — EXPAND. "What would it take to have one AI instead of three?"** Honest reaction: nothing currently, and that's correct. The trio isn't because each is "better at X" — it's because **three independent reasoners catch convergence traps two can't.** Blind Trio Round IS the value; a single AI cannot pressure-test itself. The workflow smell the AI named is real IF the AIs are doing the same job in parallel — the trio fails as redundancy but succeeds as triangulation. **Resolution: don't collapse to one; tighten role distinction so each AI's reasoning is genuinely different.** Goal is high-friction triangulation, not low-friction agreement.
+
+137. **CONFLICT — EXPAND. "You are the shared memory; coordination friction = architecture not clean enough."** Half right and half dangerously wrong. Half right: some coordination friction IS architectural debt (the relay tax this round identified). Half wrong: some coordination friction IS necessary triangulation (the Blind Trio produces reasoning friction the AIs cannot generate alone). **The diagnostic: if friction reveals disagreement → keep it; if friction reveals duplication → remove it.** Optimize toward zero friction and you collapse to single-AI thinking, which has no internal pressure-test.
+
+138. **CONFLICT — EXPAND. "Don't solve branching with chat UI; it's discipline and protocol."** Caleb wants the UI; the AI says protocol first. **I lean toward the AI here.** Build the protocol layer first (Active Desk, branch tags, park/recap) as plain markdown; validate it works; THEN add visual surface. Building the UI first is building a dashboard for data that doesn't exist. Caleb's bubble-UI instinct is correct as eventual destination, wrong as next move. Sequence: protocol → 30 days lived experience → UI surface earned.
+
+139. **CONFLICT — EXPAND. Hard role boundaries (GPT/DECISIONS, Claude/CONTRACTS, Code/STATE).** Most testable of the five pushbacks. Current overlapping roles are flexible but produce relay tax; hard ownership produces clarity but brittleness (what happens when GPT is reset mid-edit?). **Resolution: keep ownership boundaries (good) but allow read-everywhere / write-owned (better).** Current pattern is already moving this way — Code is sole committer; extend to per-file ownership without enforcing as iron law. The pushback is right in direction, wrong in rigidity.
+
+#### Cluster S — Names (140–141)
+
+140. **AGREE-strongly** — Names should be ones Caleb naturally says. Current vocabulary is heavy with AI-coined terms (SOP, Bubble, Lens, etc). The CONCEPT_GLOSSARY's New Concept Card Rule addresses this going forward; **an audit pass on existing terms is overdue.** Anything Caleb stumbles on in conversation should be renamed.
+141. **BUILD-NOW** — ELI5 summaries + self-explaining names; aligns with #112.
+
+#### Cluster T — Tools / clever (142–166)
+
+142–161. **SAVE-ONLY (collective)** — Tools inventory is a library to mine when specific friction appears; don't adopt preemptively. Near-term relevance: Obsidian Canvas (visual surface for branches later), GitHub Actions (#162), Whisper (voice memos #163).
+162. **★ BUILD-NOW** — GitHub Action checking NOW.md modified per commit is the operational accountability gate. Tiny implementation, big discipline lock.
+163. **★ BUILD-NOW** — Pre-session 2-min voice memo, **don't transcribe** (that defeats the purpose). The speaking IS the synthesis.
+164. **MERGE with #120** — Same idea.
+165. **★ BUILD-NOW** — BUILDER_LOG.md as captain's log, 1-2 sentences/day in meaning-not-state form. **This is the file Caleb will actually re-read.** Best possible cold-start document because it captures meaning, not state.
+166. **BUILD-NOW** — Roles-as-hypothesis, monthly experiment routing to "wrong" AI. Cheap, keeps roles honest. Pair with #136's pushback.
+
+#### Cluster U — Meta (167–179)
+
+167. **SAVE-ONLY** — "Not every decision needs three AIs" is right but premature; first fix the relay tax, then re-evaluate. Caleb's "maybe okay if cross-paste is fixed" is the correct sequencing.
+168. **BUILD-NOW** — Batch-then-test as default; Caleb's "i dont know why we dont do this?" is the signal — just do it.
+169. **EXPAND** — Caleb's "so whats the idea?" needs ELI5: every ~10 commits, Code writes a 2-line snapshot ("did X and Y, next is Z"). Doesn't replace handoff; prevents accumulation toward overwhelm.
+170. **BUILD-NOW** — Uncrumple needs its own BUILD_QUEUE.md. ARIA web has one; Uncrumple's next_step is buried in CURRENT_HANDOFF.json. Lift it out.
+171. **BUILD-NOW** — Short handoff (3-step, normal close) + Full handoff (9-step, pre-reset). Currently every session pays full ceremony; sharpen the distinction.
+172. **BUILD-NOW** — `+` and other shortcut keys formalized in instructions; aligns with #46.
+173. **SAVE-ONLY** — Graph rebuild as dedicated session is correct and already DEFERRED in BUILD_QUEUE.
+174. **★ BUILD-NOW** — **Connect Claude's GitHub MCP connector.** Single highest-leverage immediate action. Closes the last paste-relay gap. Today's exercise proves the value; make it the default for the Claude chat seat too.
+175. **SAVE-ONLY** — Structured per-AI HANDOFF.md is good but heavy; start with HELD/GRAVEYARD/CHALLENGED before adding another mandated file.
+176. **AGREE** — Event-sourcing principle for decisions; "we decided X because Y on [date]" closes the question. Append-only.
+177. **MERGE with #60** — Roads-not-taken is GRAVEYARD's negative space; subsumed.
+178. **★ BUILD-NOW** — **Model updates silently invalidate governance.** Periodic probe runs (same inputs, dated outputs) is the missing dataset. Without baseline, you can't detect when 4.7 → 4.8 shifted what the rules mean. Compounds slowly and catastrophically.
+179. **★ BUILD-NOW** — **Asymmetries map between AIs.** Caleb's translation layer is currently undocumented (in his head). Write it once. Re-check quarterly. When the map gets more complex, that's a system smell pointing at #136.
+
+#### Reaction Summary (Claude Code Web)
+
+**Heaviest signal:** #100 (Zeigarnik) + #57 (synthesis selects against best ideas) + #121 (Voice Doc) form a single thread — write the open loop, salvage the illegible, audit whether your reasoning is still yours. Cognitive spine ARIA is missing.
+
+**Most uncomfortable accurate observations:** #128 (governance-as-belief), #130 (no semantic verification), #132 (silent coupling), #123 (synthetic patience atrophies). All four are slow-drift mechanisms invisible per-session, costly per-quarter.
+
+**Conflicts held position on:** #138 (protocol before UI), #136 (keep the trio, tighten distinction), #137 (friction-as-signal yes, optimize-to-zero no).
+
+**Mind-change:** #135 — initially read as "burn the docs," synthesized to "structure leads where it can, docs follow."
+
+**Almost-missed:** #46 — "your existing shorthands ARE the fork triggers." Not a build item, a **naming principle**. Codify: any term Caleb stumbles on gets renamed within the session.
+
+**Caleb annotations Claude underscored:**
+- "this is what I've been trying to articulate" (#10)
+- "how did I miss it" (#12)
+- "simple brilliance / foundation" (#26)
+- "absolutely necessary" (#37)
+- "great thesis" (#33)
+- "brilliant — friction is the catalyst" (#125)
+- "core insight to how ARIA works" (#100)
+
+**End of Claude Code Web reaction.** No synthesis yet — awaiting SYNTHESIZE+.
+
+---
+
+### GPT reaction (pending)
+
+*(empty — awaiting GPT's cluster-pass response. GPT was sent the cluster-pass plan; reaction may come in cluster-by-cluster instead of all 179 in one pass.)*
