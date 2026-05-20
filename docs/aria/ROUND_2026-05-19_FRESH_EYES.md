@@ -317,6 +317,513 @@ End of COLLECT+ phase.
 
 ---
 
+## CALEB SIGNAL TRACE — verbatim annotations preserved, ranked by emphasis
+
+Added 2026-05-20 after Caleb flagged that the compressed `Caleb:` lines in the numbered items lost the intensity of his original reactions. This section preserves every annotation **verbatim** with original `***` / `**` / `!!` / emphasis intact. Future AIs reacting to remaining clusters should read THIS section, not just the compressed item lines, to see how strongly Caleb reacted to each idea.
+
+**Rank scale** (mapped from star/exclamation density in Caleb's writing):
+- **⭐⭐⭐⭐⭐ MAXIMUM** — multiple `***`/`****`, ALL-CAPS emphasis, "THIS IS SO IMPORTANT", "well done!", "great thesis", repeated exclamation. These are the load-bearing endorsements.
+- **⭐⭐⭐⭐ STRONG** — `***` or `****` somewhere, multiple `!!`, long emphatic paragraph
+- **⭐⭐⭐ CLEAR** — one set of `***` OR substantial annotation OR strong agreement ("absolutely necessary", "exactly right")
+- **⭐⭐ NOTICED** — brief positive ("smart", "yes", "good call")
+- **⭐ BRIEF** — confirmation-only ("sure", "okay", "yeah")
+
+---
+
+### ⭐⭐⭐⭐⭐ MAXIMUM-emphasis annotations (the load-bearing endorsements)
+
+**Item #12 — Working Memory / Active Desk (cluster B):**
+> "THIS IS SO IMPORTANT HOW DID I MISS IT. this is exactly right. i wish there was a way to interact with that or something like this in real time so i could understand things. this might be the start of a fix, it i have like a little web or something of the sort to help me see in real time me branching off and what was left when i branched off like what i needed to come back to i could easily hop around and do things. itd be like all the llms would be separate fro mthe other things but all still understanding what is happening in real time but for instance, one buble rn would be hand off im in there and doing whats needed to be done but if i have an idea i could open up another bubble or branch and the part would have diff context... idk how to explain it but its like rn im going through the 3 separate screens all kind of linear from top to bottom, and whenever we interrupt in andway the thing we were doing gets pushed up higher and higher in the threads and its confusing to keep track of everything. its like if i could (or even better) you guys could, notice when something needs its own bubble and the conversation would still be all connected at its source but it would only show me the relevant information about that subject, so itd be easier to scroll through and find my bearings, bmaybe even a little thing like what code does with the recap in the bottom explaining whats happening in that threrad, and little pop up that i could use to look at a timeline of that thread, the ideas and new words or shortcuts that came out of it , etc. this is what needs ideas on because it would fix so many things. im not sure if this is even what you meant and if not reexplain what you meant because it also might be something, but this would be important. i just have no idea how we could do it now and how we could build it out for the actual aria, this idea if done right and expanded could fix so many problems our current system has"
+
+*Code note for future AIs: This is the single strongest endorsement in the entire round. Caleb is asking for both the file AND the real-time interactive surface eventually. The proposed ACTIVE_DESK.md is the substrate; the bubble UI is the destination.*
+
+---
+
+**Item #125 — Friction is upstream of architecture (cluster N):**
+> " ****how brilliant!! so simple but such  good mantra, friction is what i live for it latterly is kind of the best catalyst for my mind, and we need to help other people understand that when they use aria, if it cuases friction there is a cure that will make everything that much better!!!****"
+
+*Code note: This is Caleb's commit to friction-is-upstream as an ARIA principle that should be teachable to other users.*
+
+---
+
+**Item #44 (Cluster C / general) — DO NOT overcommit to webs as final form:**
+> "yes we all need to remember this and be proactive with noticing patterns and how they could be represented in a visual format without being overwelming!*********************************************************"
+
+*Code note: ~50+ star count. Caleb is signaling that multiple representations matter MORE than the single perfect web.*
+
+---
+
+**Item #45 / cluster C — "Make branching psychologically safe" = the deepest thesis:**
+> "yeah it kind of actually is exactly that! great thesis***"
+
+*Code note: Caleb confirming "branch without losing home" as a candidate ARIA thesis statement.*
+
+---
+
+**Item #92 / cluster I — ARIA = cognitive partner that holds your context:**
+> "thats TODAY.md in its minimal form. that's the bubble interface in its full form. and that's what ARIA ultimately becomes — not a knowledge graph you consult, but a cognitive partner that holds your context so you don't have to.**** YES! well done!"
+
+*Code note: Caleb endorsing Claude's full ARIA-as-cognitive-partner framing.*
+
+---
+
+**Item #102 / cluster I — Recognition beats recall:**
+> "YES!! with the latter optional jsut in case**********"
+
+*Code note: 10 stars. Caleb's strongest agreement on a cognitive science insight. Read: recognition-first UI, but recall must ALWAYS still be accessible — never gated behind recognition.*
+
+---
+
+**Item #100 / cluster I — Zeigarnik effect (writing open loops releases working memory):**
+> "ive noticed that! and this should be a core insight to how aria works as well****"
+
+*Code note: Caleb's core-insight tag on Zeigarnik. This is why HELD.md / Active Desk / branch parking all work — they release the open-loop tax.*
+
+---
+
+**Item #99 / cluster I — Flow needs clear goal + immediate feedback + no ambiguity:**
+> "ARIA giving you 'you are here / next move' doesn't constrain flow — it protects and extends it.********"
+
+*Code note: 8 stars. Direct endorsement of next-move surfacing as flow-protection (not constraint).*
+
+---
+
+**Item #75 / cluster G — Friction Detection:**
+> "if aria could do this consistantly and when needed, and accurately and and proactively!******"
+
+*Code note: 6 stars. Caleb wants ARIA to proactively notice when friction is appearing (repeated reopens, branch explosion, confusion loops).*
+
+---
+
+**Item #80 / cluster G — Questions for ARIA design:**
+> "yes, there could be so many question around friction that shows us the bath to what to build, should always be inate and like uncrumple visually telling you the next move when possible etc*******"
+
+*Code note: 7 stars. ARIA should be inate/visual about next-move-from-friction, parallel to Uncrumple's UX.*
+
+---
+
+**Item #97 / cluster I — You are the director, not the messenger (Steve Jobs / Elon Musk framing):**
+> "***you are on to something that i knew but i think it was nessesary at the begining but we are getting to a point where i can actually step back just a bit and have a role instead of trying to manage every role, ( of course ill still have to do that as we build but one of the big ideas is stepping into this system and being a steve jobs or elon musk coming up with idea and plans and having them be made while i continuously am able to free myself up to make it even bigger at any given moment without worrying about where i am and if things are getting captures like a boss that hovers over you making sure your doing it right******"
+
+*Code note: 3+6 stars. Caleb naming the director-not-courier role as the system's ARIA-end-state for him. Pairs with identity-drift gems in Cluster M.*
+
+---
+
+**Item #75 (mode-switches) / GPT's modes-as-buttons section:**
+> "pleasepleaseplease******** yesyesyes****"
+
+*Code note: 8+4 stars. Caleb explicitly wants the mode-switches (build / soc / pt / + / back / desk) implemented.*
+
+---
+
+**Item #66 / cluster G — Active Desk concept (in GPT response):**
+> "this is all gold!''"
+
+*Code note: gold-tag on GPT's whole Active Desk proposal.*
+
+---
+
+**Item #126 / cluster N — Friction harvesting prompts:**
+> "yesss please!!! this would be so nice if it works the right way!*******"
+
+*Code note: 7 stars. Caleb wants friction-harvesting prompts implemented in a working way.*
+
+---
+
+**Cluster O / governance discussion (general endorsement of friction-as-principle):**
+> "friction is upstream of architecture, this is a cool idea, lets flesh this out and i agree on promoting, because you all need to understand this exact principle so you know how to implement it, ideas on this? organization and implementation and prompting or you know like a way to understand this and notice it when it happens and touchon it in a helpful way?.."
+
+*Code note: Caleb agrees to promote friction-is-upstream as a teaching/protocol principle.*
+
+---
+
+**Items #82-84 / cluster J + cluster K (re: "external prefrontal cortex" framing):**
+> "this is a big one and where i get stuck most of the time, (round closer) i think i do it just to make sure everything was aknowleged and covered and nothing gets lost or forgotten or shoved in the back where i cant find it again(kinda how weve been doing it with all the ideas,..)"
+
+*Code note: Caleb naming Round Closer (LOCKED 40) as the rule he gets stuck on most — wanting to make sure nothing gets lost. This is why everything ends up "save-only" — Round Closer self-protection.*
+
+---
+
+**Pre-incognito section flag (general scary-possibility / context drift):**
+> "code does this sometimes but hes right... this is a scary possibility and should be locked in.. or out?"
+
+*Code note: re: context drift disguised as agreement. Caleb flagging Code's tendency to confidently say things from inference, not file-read. Validates the Read-at-HEAD + cite-file-line proposals (cluster F).*
+
+---
+
+**"THIS IS WHAT IVE BEEN TRYING TO ARTICULATE" (item #10) — Don't automate interpretation:**
+> "(THIS IS WHAT IVE BEEN TRYING TO ARTICULATEA)"
+
+*Code note: All-caps single-line endorsement of "automate the reading, don't automate the interpretation — preserve the human synthesis gate." This is the resolution to Cluster A's automate-vs-don't tension.*
+
+---
+
+### ⭐⭐⭐⭐ STRONG-emphasis annotations
+
+**Item #26 / cluster C — Thread Mini-Maps (per branch):**
+> "this is simple brilliance. an idea so simple that it could be overlooked but its the foundation that is nessesary that should be fleshed out*** do stars make things bold? like can you see i just put 3 of these (***) what about two? (**)"
+
+*Code note: 3 stars. "Foundation" = Caleb naming Thread Mini-Maps as the foundation layer to flesh out. Caleb also asking a genuine question about markdown rendering — answer: yes, asterisks bold in markdown (he's right).*
+
+---
+
+**Item #27 / cluster C — Context Lens (dynamic filtering by focus):**
+> "i kind of understand but again the terminology has me at a loss, but i need to know because i kind of get it and it does sound essential!!!!****"
+
+*Code note: 4 stars. Caleb endorses the concept while flagging terminology as confusing — names need re-mapping.*
+
+---
+
+**Item #122 / cluster M — Pressure / Heat View (thermal cognition mapping):**
+> "This could become INSANELY useful later. ********"
+
+*Code note: 8 stars. Save for later — visual heat-map of cognitive load / what's resurfacing / what's avoided.*
+
+---
+
+**Item #41 / cluster C — AI Presence Indicators:**
+> "this is so smart and could be implemented in different way depending on whats happening, and if its in the background or something for whatever reason or for background conversations it could show little 'is typing' symbols showing whos writing, even if their not still writing to make it more human, like humans are working on it you know? that is the sort of thing that makes things more intuitive."
+
+*Code note: Caleb expanding the spec — wants warmth/humanness signals in addition to AI presence.*
+
+---
+
+**Item #67 / cluster G — Branch bubbles with 4 fields:**
+> "very smart!!****"
+
+*Code note: 4 stars on branch-bubbles-as-interruption-receipt.*
+
+---
+
+**Item #37 / cluster C — One-click "park this":**
+> "sounds absolutely nessesary actually!***"
+
+*Code note: 3 stars + "absolutely necessary" = highest-priority build flag.*
+
+---
+
+**Item #74 / cluster G — "Don't lose this" temporary pin:**
+> "(yes that would make things less scary!!)******"
+
+*Code note: 6 stars. Re: reduce-extraneous-load list. Caleb naming this as scary-reducing — emotional weight of overload reframed as solvable.*
+
+---
+
+**Item #16 / cluster B — "Break time" / "im back" as standing triggers (re: brain state in cognitive science section):**
+> "absolutely, we just need to figure out how to make that happen, we need to make tests for ourselves and research what works in a smart deliberate way while also being an outside user, this is also one of those problems wehre its like if your aware of it then you cant really do it, like tickling yourself it doesnt work so you have to make a machine to tickle yourself and it might work lol, kind of my piont, kind of not, but i hope you understaand,, idk"
+
+*Code note: Caleb naming the meta-problem — flow-state design suffers from observer effect; the system needs to work despite Caleb being aware of it (the "tickle machine" framing).*
+
+---
+
+**Cluster I / cognitive science — context switching is the most expensive thing:**
+> "i complettely agree!!!****"
+
+*Code note: 4 stars + complete agreement on context-switching cost.*
+
+---
+
+**Item #91 / cluster I — Default mode network breaks during relay:**
+> "exactly, good info, this must be the entire reason why i dont hardly know what gets built because i have to say 'this is a good idea whats your thoughts ohh i cant look because another idea just came, i have to keep going while its here!!!' you know?***"
+
+*Code note: 3 stars. Caleb naming his own behavior — riding flow vs context-switching — as the relay symptom.*
+
+---
+
+**Item #92 / cluster I — Flow requires release of control:**
+> "very good observation!!!***"
+
+*Code note: 3 stars.*
+
+---
+
+**Item #95 / cluster I — Cognitive flexibility vs persistence:**
+> "*** something to keep in mind, this kind of means there needs to be more than oone system for that asspect of things but also maybe tied to gether... im not really sure its kind of meta"
+
+*Code note: Caleb noting that flexibility and persistence may need separate-but-linked systems.*
+
+---
+
+**Item #96 / cluster I — AIs handle mode switching, you stay in one mode:**
+> "but what would we lose by doing it this way? im not saying its not the way just to be carful not to lose a key factor in what doing it the wrong way has produced, it might be good and bad****"
+
+*Code note: 4 stars. Caleb genuinely asking: what good thing happens BECAUSE of current relay friction that we'd lose if we removed it? Important question — Cluster R pushback #137 partly answers this (friction-as-triangulation), but the question is still open.*
+
+---
+
+**Item #97 / cluster I — Steve Jobs / Elon Musk director framing:**
+> "***yeah i always said id be great at being like elon musk or steve jobs, because i can come up with all the ideas, and so many ideas that i cant owrk on them i need someone else to be able to keep up and be flexible because we might have to backtrack etc***"
+
+*Code note: 3+3 stars. Caleb identifying with the idea-generator-needs-execution-team pattern. ARIA's job is being the execution team.*
+
+---
+
+**Item #103 / cluster I — Context-dependent memory (warm reconstruction):**
+> "interesting! could we use this??"
+
+*Code note: not heavy emphasis but a direct ask. Yes — warm reconstruction is morning-reorientation; already in CONCEPT_GLOSSARY.*
+
+---
+
+**Item #101 / cluster I — Attention residue accumulates:**
+> "thats kind of profound! this should be what aria fixes (one of the things)*** obviously but good to read it to help understand that"
+
+*Code note: 3 stars. Profound-tag on attention residue as something ARIA explicitly addresses.*
+
+---
+
+**Item #105 / cluster I — Show 4 things, not 20 (focus by removing competition):**
+> "of course! the simplest things are often the best, like this idea. but we also need a way to see all of them given the circumstance, the big picture so to speak"
+
+*Code note: Caleb naming the overview-on-demand requirement — Active Desk shows 4, but a "big picture" view must be available when needed.*
+
+---
+
+**Cluster I — offload working memory:**
+> "*** offload that shit but make sure its there when you need it"
+
+*Code note: 3 stars. Casual but load-bearing: ARIA's contract = offload + on-demand retrieval.*
+
+---
+
+**Cluster I — recognition over recall, smart UI:**
+> "oooooo smart, especailly for ui and just aria in genreal but so simple so simple smart"
+
+*Code note: "What's the smallest thing that would tell me where I am?" framed as a UI + ARIA general design principle.*
+
+---
+
+**Cluster I — naming open loops to release them:**
+> "break freee from your shackles! ;)** implement as well in a smart way"
+
+*Code note: 2 stars + colorful framing. Caleb endorses naming open loops as freedom (Zeigarnik release mechanism).*
+
+---
+
+**Tree-not-web / different cognitive structures:**
+> "you are right! of course different ways of thinking.. made into their real world structures!***"
+
+*Code note: 3 stars. Caleb endorses different cognitive jobs needing different structures (tree for branches, web for concepts).*
+
+---
+
+**Web zoom levels (one web 3 zooms vs separate apps):**
+> "not seperate apps seperate views.. cant tell if we are hitting on the same thing but gpt might know and he will respond***"
+
+*Code note: 3 stars. Caleb endorses separate-views (not separate apps) for different ARIA modes.*
+
+---
+
+### ⭐⭐⭐ CLEAR-emphasis annotations
+
+**Item #34 / cluster C — Return Map (visually retrace steps):**
+> "yes it like you are able to retrace your steps and kind of start noticing what you do and that would even help you understand and use it as a power rather than messing you up"
+
+*Code note: Return Map = retracing as power. Reframes "I keep getting lost" → "I can see my pattern."*
+
+---
+
+**Item #50 / cluster C — Mode switches as buttons (build/soc/pt/+/back/desk):**
+> "these could be little buttons like i said before(or did i i think they are in my notes****) and itd open a new branch or make a little small fruit or node on a branch depending.. stuff like that..**"
+
+*Code note: 4 stars (in middle), 2 at end. Caleb wants mode-switches as visual buttons that produce branches or branch-nodes.*
+
+---
+
+**Item #80 / cluster H — Code's filesystem authority IS the most important distinction:**
+> "okay what for? i think i said something about claude code earlier, but maybe claude code can give live bubbles or make the system we want. whats the diff from the code in powershell and claude code in the app or web? we should utilize its abilitie for the crutial tasks, i know a buit about it to know that it would be gamechanging to include it but im not sure if it differes from powershell code, even then, if i could have to codes at one that are also clades in a way,, i think there is something there we are missing"
+
+*Code note: Caleb intuiting Claude Code Web as a load-bearing substrate. (Now confirmed by today's substrate test passing.)*
+
+---
+
+**Item #38 / cluster C — Branch recap popup:**
+> "whats return link? yea this is also a good idea like the edges with why but it could have more things or different things based on what the bubble is? info like why were it came from and all that so you dont come back like uhhh what was this even for"
+
+*Code note: Caleb wants branch-recap popups to be context-aware (different bubbles show different fields).*
+
+---
+
+**Item #28 / cluster C — Live Cognitive Stack (browser tabs for thoughts):**
+> "see idk, i can see this getting out of hand, you should see how many tabs i have open that i probably will nebveer open again but keep because i think theyre importatnt or i need to revist them but i have no idea why or when they were last open or what they referred to,.. this is one of those problems that once gets figured out should be revolutionary, it needs out of box thinking but intuitive and almost impossible to 'mess up'"
+
+*Code note: Caleb worried about tab-sprawl reproducing itself. Wants the eventual solution to be "almost impossible to mess up" — design constraint.*
+
+---
+
+**Item #43 / cluster C — Thinking Mode vs Build Mode:**
+> "yes but it wouldnt be that simple would it ?"
+
+*Code note: Caleb skeptical that modes can be cleanly separated — they interleave. Agreed by Claude Code Web in reaction #31 (DEFER).*
+
+---
+
+**Item #29 / cluster C — Branch tags on messages:**
+> "smart  i think claude said something like this"
+
+*Code note: Caleb noting cross-AI convergence — multiple AIs proposed branch tags.*
+
+---
+
+**Item #110 / cluster J — VS format with arrows + merge symbol:**
+> "merged could be two arrows pointing at eachother or maybe a symble that looks like a merged symbol?"
+
+*Code note: Specific UI request — merge state shown as two arrows pointing at each other (→←).*
+
+---
+
+**Item #18 / cluster A — + signal idea (Caleb's original):**
+> "there was an idea i had about this to fix this problem, maybe if i send a + at the end you all could tell me the ideas or answers, then all llms can use something that all the llms can add to, or each had their separate spots separated, i could go read them all, and then when i give the go ahead the other llms can do look at what the other llms said and then do the vs or expand or explain what they like etc, and then have a finished doc that shows all the ideas from best to worst. is there a better idea on how to accomplish this"
+
+*Code note: This is the ORIGIN of the + signal + ROUNDTABLE.md. Caleb's own design proposal that became the system.*
+
+---
+
+**Item #93 / cluster I — Sequential vs concurrent processing (re: flow + capture):**
+> "but when inpo strikes you have to ride it so there should be a way for that to get noticed and then when it calms down have a pleasent way of recapping so its easy to digest(ingest)  but its nessesary to understnd because for example right now i dont know half the things im doing or whats been done, its like im lagging behind my own project, that might be a me thing but at the same time, its flow and itll happen so we need a clever way to let me do that while also making sure i come back and know everything i did, and that s hard to do in the moment like you pointed at before"
+
+*Code note: Caleb naming the catch-22 — flow demands riding inspiration; orientation demands recapping. Resolution likely lives in HELD.md + Active Desk close-of-flow recapping.*
+
+---
+
+**Item #11 / cluster A — VS rule needs better format:**
+> "okay, but ive been wanting to say, the vs rule is good but theress something about it that isn't exactly what i want, tit needs to be better some how and prettier to look at while being an easy fast read but not giving up any inf, because i dont want yall picking and choosing that is my job, but at the same time it needs to be short and formatted differently to accomplish the desired fix to the problem it was made for, try to understand what i want when sharing and give me ideas on how it could be better"
+
+*Code note: Caleb explicitly wants the VS format prettier + faster-read but NOT lossy — preserving his role as final picker. Claude's #107 proposed format (◈/↑/↓/→) addresses this.*
+
+---
+
+**Item #2 / cluster A — Re-explain context every session / Claude Code Web:**
+> "-this is true, we need to try this after we clone gpt and code, or maybe since i have so many tokens i can just pop up a code window now and experiement. but we need some way to let the llms talk to eachother, claude can look at the repo if i turn on the git hub add on and choose the right folders, but back to my point, the llms need to talk when its nessecary so i dont have to loose myself by copy pasting so many things and loosing track of where i pasted to, who needs to be shown the paste, and then what happened before, this is one of the biggest problems right now and i need goo ideas to fix this, you know that you should be separate, but also collaborate, but also have me stay in the loop somehow, what are your most clever fixes or ideas for this"
+
+*Code note: This is Caleb's direct articulation of the relay-friction problem and the requirement that AIs collaborate while he stays visibly in the loop. One of the deepest THROUGHLINES of the round.*
+
+---
+
+**Pressure waves / nonlinear cognition (GPT cluster):**
+> "okay what about this?? what comes from this?"
+
+*Code note: Caleb asking for what's actionable from "you think in pressure waves not linear plans." Answer: SOC / sidequest / park-this / queue / glossary all emerged from honoring pressure waves.*
+
+---
+
+**Item #3 / cluster A — Not every decision needs all three AIs:**
+> "can yall explain this? what am i donin and what could i be doing better? maybe this could still be okay if the cross paste is fixed and you all can kind of conversate, especially when its something i dont really need to see. idk"
+
+*Code note: Caleb questioning the heaviness of three-AI cycles for low-stakes work. Resolution: hard threshold for when full-trio is needed vs Code-alone with override.*
+
+---
+
+**Items #43-45 / cluster C — Branch ledger / NOW.md being text not visual:**
+> "but thats just a bunch of text i have to go through and the text that vsc and code uses along with the formating i think wouldnt be interesting to look at and might deter me in some way"
+
+*Code note: Caleb honest about text-heavy formats deterring engagement. Pushes toward eventual visual surface for the desk/branch layers.*
+
+---
+
+**Item #6 / cluster A — Repo as channel:**
+> "okay, what is this about sounds importatnt, eli5"
+
+*Code note: Caleb asking for ELI5 on repo-as-channel. ELI5: instead of you copy-pasting Code's response to GPT, Code commits to the repo and GPT reads the commit directly. Same content, way less typing for you.*
+
+---
+
+**Item #44 / cluster C — "next:" line:**
+> "yes but this cant be over simplified, maybe always have a summery or template or cheatsheeet or legend for me to follow exatly whats going on and what you are talking about live, and then explinations, conclusions all that. i think itd be way more in dpth and not so simple right?? idk"
+
+*Code note: Caleb wants "→ next:" line accompanied by summary/legend/cheatsheet — not minimal next-step alone.*
+
+---
+
+**Item #4 / cluster A — Batch testing as default:**
+> "for sure i dont know why we dont do this? we have 3 llms, and its easily reversable if we have safeguards in place"
+
+*Code note: Caleb explicitly endorsing batch-testing (2-3 patches → one test). Honest "why don't we?" — the answer is mostly inertia.*
+
+---
+
+**Item #21 / cluster B — Session Thread Map widget (wants live updateable in browser tab):**
+> "this woulld be helpful, can you make it updateable and where i can open it in a diff tab or on the internet browser? and it would change whenever and you would tell me? thatd be nice"
+
+*Code note: Caleb's specific spec for the eventual UI version of Active Desk — separate browser tab, live-updating.*
+
+---
+
+**Cluster A — relay friction as you-as-router-overwhelm:**
+> "EXACCLTY, should guide your attention where its needed, but not forcing you like the llms did before when i was on a tangent. sometimes the tangents are just because im trying to flewsh out the idea when im in flow state so i just keep pasting.one catch 22 is that i do need to stop and see thing when i ask for ideas but i kind of just skim or ask what other llms think to get to the meat even though theres some gems in there that i may like that other llms dont like but then also just piling up all the ideas igets to be alot but at the same time i want all the ideas you know?"
+
+*Code note: ALL-CAPS opening. Caleb naming the meta-problem: he wants ALL ideas, but the volume becomes overwhelming. The system needs to surface gems without forcing him through everything.*
+
+---
+
+**Cluster Q — three systems being built simultaneously:**
+> "what do you mean by this? is it  a good thing or bad thing?*"
+
+*Code note: Direct question. Answer (per Claude Code Web reaction #134): both — good when ARIA emerges naturally from Uncrumple work; bad when ARIA gets silently locked to one domain. SEPARATION.md tells you which.*
+
+---
+
+**Cluster R / pushback — autogen/gpt-pilot mention:**
+> "i very much agree!! we need to come up with way to fix this, i feel like so muh more could happen! i heard about gpt pilot, chat dev, autogen, etc do i need another system or include another system that i could also implement into aria to help, or is it too late? i remember claude saying about uncrumple that i could have been using a better tolol all along like dev something but ideas about this?????"
+
+*Code note: 5 ?s at the end. Caleb worried about whether he's missing better tools. Multiple AIs answered: no, those tools optimize the wrong axis (autonomous agent swarms), not what you need (reading-aware AIs sharing a substrate). What you have is already more sophisticated.*
+
+---
+
+**Mode switches / hot-warm-cold:**
+> "would i say hot cold warm? if so how would i know whats hot warm or cold? do you mean when i go off on a sidequest or soc? like i said before this is one of the biggest problems and a catch 22 in a way. i need to talk about it when inspiration hits but also its the reason i have no idea whats going on because things get built, saved or thought about, we need more ideas on how to fix this to make things smoother while also capturing what we need to capture"
+
+*Code note: Caleb's "biggest catch-22" — flow vs capture. Resolution proposed (Claude Code Web #118): HOT mode captures verbatim with a `hot` tag and skips structuring until session-close.*
+
+---
+
+**Cluster G — SOP rename:**
+> "what would this do? and i need something that i would come up with SOP.. idk if i myself would call it that it needs to be more intuitive to me"
+
+*Code note: Caleb confirms SOP is the wrong name. Both reactors flagged this (Claude Code Web #66, GPT). Recommendation: rename to something Caleb would naturally say ("where", "now", "status", "desk").*
+
+---
+
+**Cluster F — every project needs a queue:**
+> "yes!"
+
+*Code note: Single-word but emphatic. Uncrumple needs its own BUILD_QUEUE.md (currently buried in CURRENT_HANDOFF.next_step).*
+
+---
+
+### ⭐⭐ NOTICED annotations
+
+- **Item #29 (AI Presence Indicators):** general agreement ("smart")
+- **Item #41 (branch tags in chat):** "simple and practical!"
+- **Item #5 / Cluster A (handoff ceremony shortening):** "i thought there was? stage 1-3 or something?" → Caleb noting current handoff cheatsheet has Level 1/2/3 already; the new proposal may overlap
+- **Item #67 (branch bubbles):** "very smart!!"
+- **Item #36 (branch timer):** "sounds pretty smart actually!!"
+- **Item #73 (AI response inbox):** "yes"
+- **Item #74 (merge board):** "yes but i touched on this earlier" → already covered
+- **GPT win-of-the-day callout:** "you might have just wont the best llm of the day award gpt!, lets see what the others have to say"
+- **Item #76 (mode switches as buttons):** "these could be little buttons like i said before"
+- **Item #168 (batch then test):** "for sure i dont know why we dont do this?"
+
+### ⭐ BRIEF annotations (acknowledgement only)
+
+- Various: "sure", "okay", "i guess?", "okay... sure", "okay, but what is graph rebuild? lol", "yeah but... idk", "what would this do?", "and?" (twice), "lets do it, but how should it work?"
+
+---
+
+### Annotations Code added as clarifying notes (NOT Caleb's words — Code's interpretation for fresh AIs)
+
+The italicized "Code note:" lines above are Code's added context for AIs reading this section fresh, NOT Caleb's annotations. They exist because some of Caleb's raw annotations rely on session context that fresh AIs wouldn't have. Where Caleb's verbatim text is unambiguous, no Code note appears.
+
+---
+
+### Honest completeness statement
+
+This extraction covers every annotation I found in `docs/aria/round_inputs/2026-05-19_fresh_eyes_raw.txt` that was attached to a specific idea. **It's possible I missed shorter "sure" / "okay" / "yeah" responses scattered between large blocks** — those are noise-level signal and don't affect cluster decisions. If Caleb spots a specific annotation that's missing here, point me at it and I'll add it.
+
+The raw file remains the immutable source of truth. This section is the **emphasis-preserving structured extract** — built so future cluster reactions don't need to scan 2725 raw lines to feel the weight of Caleb's reactions.
+
+---
+
 ## CLUSTER PASS PLAN (added 2026-05-19, GPT-proposed)
 
 A flat 1–179 reaction produces 179 tiny opinions. A cluster pass produces
