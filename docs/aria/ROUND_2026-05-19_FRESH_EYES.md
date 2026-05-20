@@ -1060,6 +1060,450 @@ The raw file remains the immutable source of truth at `docs/aria/round_inputs/20
 
 ---
 
+## CALEB ANNOTATIONS — EXHAUSTIVE VERBATIM EXTRACT (correction pass 3, 2026-05-20)
+
+Caleb flagged that compressed `Caleb:` lines in NUMBERED ITEMS (and even some in Signal Trace) didn't match his actual words — specifically item #38 (Branch recap popup) was compressed when his actual annotation was substantive. This section is the **authoritative verbatim extract** organized by raw-file line position. Future AIs reading this round should treat this as the source for "what Caleb said" — compressed lines elsewhere in the file are scan-summaries only.
+
+Format: `[raw line(s)] — re: [item / topic mapping] → verbatim quote`
+
+### Section A — re: Code's Pass-3 session reflection (raw lines 1–72)
+
+**Line 18 — re: item #1 cross-paste relay tax / origin of ROUNDTABLE+/+ signal:**
+> "there was an idea i had about this to fix this problem, maybe if i send a + at the end you all could tell me the ideas or answers, then all llms can use something that all the llms can add to, or each had their separate spots separated, i could go read them all, and then when i give the go ahead the other llms can do look at what the other llms said and then do the vs or expand or explain what they like etc, and then have a finished doc that shows all the ideas from best to worst. is there a better idea on how to accomplish this"
+
+**Line 26 — re: item #2 OPEN_LOOPS / no single "where are we" board:**
+> "nice idea like to see this expanded on by other llms to see if there are better ideas on this"
+
+**Lines 33–34 — re: item #167 not every decision needs all three AIs:**
+> "can yall explain this? what am i donin and what could i be doing better? maybe this could still be okay if the cross paste is fixed and you all can kind of conversate, especially when its something i dont really need to see. idk"
+
+**Line 39 — re: item #168 batch the testing as default:**
+> "for sure i dont know why we dont do this? we have 3 llms, and its easily reversable if we have safeguards in place"
+
+**Line 45 — re: item #169 handoff earlier lighter:**
+> "so whats the idea?"
+
+**Line 57 — re: item #59 capture-is-solved-selection-isn't:**
+> "explainlikeimfive (eli5)"
+
+**Line 63 — re: Code should flag thread-multiplication earlier:**
+> "what would this do?"
+
+**Line 71 — re: save Pass-3 reflection to CURRENT_HANDOFF.json:**
+> "i guess?"
+
+### Section B — re: Claude session response (raw lines 73–132)
+
+**Line 84 — re: item #170 every project needs a queue file (Uncrumple included):**
+> "yes!"
+
+**Line 89 — re: item #171 short vs full handoff:**
+> "i thought there was? stage 1-3 or something?"
+
+**Line 94 — re: new ideas interrupt active builds / flow-vs-capture catch-22:**
+> "we talked about how when im in flowstate it matters more to get the idea settled when im knee deep in it, but at the asame time yes, vie been trying to think of a way to fix this but at the same time it just happens, thats where sidequest and stuff came from i think but still, there needs to be a better way to do this here and in aria, explain the problem with an example and we can think about clever ways to fix this"
+
+**Line 99 — re: item #11 VS rule doesn't exist yet / needs better format:**
+> "okay, but ive been wanting to say, the vs rule is good but theress something about it that isn't exactly what i want, tit needs to be better some how and prettier to look at while being an easy fast read but not giving up any inf, because i dont want yall picking and choosing that is my job, but at the same time it needs to be short and formatted differently to accomplish the desired fix to the problem it was made for, try to understand what i want when sharing and give me ideas on how it could be better"
+
+**Line 105 — re: item #2 re-explain context every session / Claude Code Web closes the relay gap:**
+> "-this is true, we need to try this after we clone gpt and code, or maybe since i have so many tokens i can just pop up a code window now and experiement. but we need some way to let the llms talk to eachother, claude can look at the repo if i turn on the git hub add on and choose the right folders, but back to my point, the llms need to talk when its nessecary so i dont have to loose myself by copy pasting so many things and loosing track of where i pasted to, who needs to be shown the paste, and then what happened before, this is one of the biggest problems right now and i need goo ideas to fix this, you know that you should be separate, but also collaborate, but also have me stay in the loop somehow, what are your most clever fixes or ideas for this"
+
+**Line 111 — re: item #111 session-open checklist:**
+> "sure"
+
+**Line 114 — re: item #112 "this session built" summary in ELI5:**
+> "yes but in eli5 kind of so i can understand quickly and make sure i know things before moving on along with the names, the solid names for aria but also names that kind of explain to me what they are so i can understand"
+
+**Line 117 — re: item #172 + signal in every AI's instructions / other shortcuts:**
+> "sure thing, and other shortcuts that are easily pressable to signal a something like * and + for other things to help certain situations run smoother?"
+
+**Line 120 — re: item #113 "break time" / "im back" automatic state check:**
+> "okay... sure"
+
+**Line 123 — re: item #173 graph rebuild dedicated session:**
+> "okay, but what is graph rebuild? lol"
+
+### Section C — re: GPT response with numbered ideas 1–9 (raw lines 133–493)
+
+**Line 188 — re: item #66 SOP / STATE OF PLAY command:**
+> "what would this do? and i need something that i would come up with SOP.. idk if i myself would call it that it needs to be more intuitive to me"
+
+**Line 240 — re: item #118 temperature routing HOT/WARM/COLD:**
+> "would i say hot cold warm? if so how would i know whats hot warm or cold? do you mean when i go off on a sidequest or soc? like i said before this is one of the biggest problems and a catch 22 in a way. i need to talk about it when inspiration hits but also its the reason i have no idea whats going on because things get built, saved or thought about, we need more ideas on how to fix this to make things smoother while also capturing what we need to capture"
+
+**Line 267 — re: item #119 pressure test mode:**
+> "this is a good idea, PT. but when should i use and and what for? and how would it help, ideas on this ?"
+
+**Lines 286–287 — re: item #12 working memory layer (inline annotation amid GPT text):**
+> "*******Meaning:" / "a temporary live workspace."
+
+(Code note: Caleb's 7 leading asterisks emphasizing "temporary live workspace" — the precise framing he validates for Active Desk.)
+
+**Line 315 — re: item #12 working memory:**
+> "Very important.******* YES"
+
+**Lines 317–318 — re: item #12 working memory (THE max-emphasis paragraph):**
+> "THIS IS SO IMPORTANT HOW DID I MISS IT. this is exactly right. i wish there was a way to interact with that or something like this in real time so i could understand things. this might be the start of a fix, it i have like a little web or something of the sort to help me see in real time me branching off and what was left when i branched off like what i needed to come back to i could easily hop around and do things. itd be like all the llms would be separate fro mthe other things but all still understanding what is happening in real time but for instance, one buble rn would be hand off im in there and doing whats needed to be done but if i have an idea i could open up another bubble or branch and the part would have diff context... idk how to explain it but its like rn im going through the 3 separate screens all kind of linear from top to bottom, and whenever we interrupt in andway the thing we were doing gets pushed up higher and higher in the threads and its confusing to keep track of everything. its like if i could (or even better) you guys could, notice when something needs its own bubble and the conversation would still be all connected at its source but it would only show me the relevant information about that subject, so itd be easier to scroll through and find my bearings, bmaybe even a little thing like what code does with the recap in the bottom explaining whats happening in that threrad, and little pop up that i could use to look at a timeline of that thread, the ideas and new words or shortcuts that came out of it , etc. this is what needs ideas on because it would fix so many things. im not sure if this is even what you meant and if not reexplain what you meant because it also might be something, but this would be important. i just have no idea how we could do it now and how we could build it out for the actual aria, this idea if done right and expanded could fix so many problems our current system has"
+
+**Line 356 — re: item #125 friction is upstream of architecture:**
+> " ****how brilliant!! so simple but such  good mantra, friction is what i live for it latterly is kind of the best catalyst for my mind, and we need to help other people understand that when they use aria, if it cuases friction there is a cure that will make everything that much better!!!****"
+
+**Line 390 — re: item #127 tiny commits giant meaning:**
+> "this is also brilliant! its the small things that help untangle your mind and allow you to free up your thinking for flow state instead of getting jolted and jostled"
+
+**Line 417 — re: item #134 three systems simultaneously (Uncrumple + ARIA + workflow):**
+> "what do you mean by this? is it a good thing or bad thing?*"
+
+**Line 455 — re: relay friction throughline / autogen / gpt-pilot question:**
+> "i very much agree!! we need to come up with way to fix this, i feel like so muh more could happen! i heard about gpt pilot, chat dev, autogen, etc do i need another system or include another system that i could also implement into aria to help, or is it too late? i remember claude saying about uncrumple that i could have been using a better tolol all along like dev something but ideas about this?????"
+
+**Line 491 — re: pressure waves vs linear plans (general endorsement):**
+> "okay what about this?? what comes from this?"
+
+### Section D — re: more Claude/GPT on + signal, VS, bubbles (raw lines 494–845)
+
+**Line 503 — re: item #5 ROUNDTABLE.md:**
+> "roundtable is very good"
+
+**Line 509 — re: bubble idea + flow-state interruption (diff repos / sidequest sandbox proposal):**
+> "the fi to this is the idea i had about gpts response but maybe for now i get the idea to you guys and maybe right about in in my personal notes app kind of how ive been doing instead of trying to build it right then and there. but the bubble thing is cool because i can switch back and forth but also jump to anything and still be confident i know what going on, we need like an early satge prototype kind of way to do this but im not surre if its entirely possible, maybe i can have diff repos, maybe only with code or app based claude code where it can see the repo and understand everything live and i just do my sidequests there? and when its time to build it it would tell me, like idk or i could tell code and he would make a folder and in that folder i could just do some soc and stuff and then code would read it itermittantly? and respond when i say or something and you guys can read it but im not sure if you could add your comments to it (which would be very helpful) expecially since there is usually a lot of + moments to refine the idea etc. im sure there  are better ideas, mayve iven a web based web or environment we could build real fast trying to solve this problem? what are some clever things about this?"
+
+**Line 518 — re: item #107 VS format with arrows / merge symbol:**
+> "merged could be two arrows pointing at eachother or maybe a symble that looks like a merged symbol?"
+
+**Line 520 — re: ARIA origin story before closing GPT:**
+> "do we need to get the sotry of aria right before closing this gpt? in aria web?"
+
+**Line 526 — re: bubble idea / multiple webs as form factor:**
+> "yes i THINK that the original idea was multiple 'webs' or something that better helps with organizing one was for the project, one was like the homepage (i forget what the homepage was) but also like a current building view, and id use that instead of having 3 windows open with diff llms, idk when we could build that but its literally the thing that is needed, if we cant build it now we have to find workarounds that fix this problem rn as we move on,. btw there would be many diff webs to look at like explained before, and also im still wondering if webs are the right from factor or if something else would work better , especially for phone use but we already touched on that"
+
+**Line 528–529 — re: friction-upstream principle / promotion / organization:**
+> "friction is upstream of architecture, this is a cool idea, lets flesh this out and i agree on promoting, because you all need to understand this exact principle so you know how to implement it, ideas on this? organization and implementation and prompting or you know like a way to understand this and notice it when it happens and touchon it in a helpful way?.."
+
+**Line 533 — re: GPT pilot / autogen / smarter dev tools:**
+> "good point, i guess we are building a smarter version? because aria is supposed to help you build things and actually build them, but i meant more for fast coding to make a quick foundation for the ideas about aria we have so it can work in the background or something as we continue to build here,,, theres something there i cant grasp but worth expanding on, thoughts and opinions?"
+
+**Line 541 — re: Blind Trio Round / + signal already built:**
+> "does this mean we built this already, how do i use it and could it be better? idea on this?"
+
+**Line 560 — re: Pressure/Heat View / thermal cognition mapping:**
+> "This could become INSANELY useful later. ********"
+
+**Line 581 — re: item #34 Return Map (retrace steps):**
+> "yes it like you are able to retrace your steps and kind of start noticing what you do and that would even help you understand and use it as a power rather than messing you up"
+
+**Line 610 — re: "Branch without losing home" — needs it now even simple:**
+> "if we need to build it now or if it takes a long time, we need it to work even if its simple we can start now and build it and figure out what it needs so when the time comes we have more concrete ideas of how it should look or how it should be traversed, etc"
+
+**Line 628 — re: item #23 Active Thread Bar:**
+> "dont we kind of already do that? its still a bit linear no?"
+
+**Line 630 — re: Idea 1 (active thread bar) / using a system to build / shortcuts costing more:**
+> "what did you think about my ideas ? could they refined into something workable now? do i need to use a system that can build that right now and have you guys give me a structured way to tell it how to build it? there might be smarter options out there to accomplish this faster unless you all have ideas and agree that we should continue doing it ourselves, but remember that if it saves time that doesn't mean its worth it. i find taking shortcuts usually leads to it taking way longer."
+
+**Line 665 — re: Auto Return Receipts / names being fluid:**
+> "yeah but things like working memory realization and ophrases like that that are trying to explina something that we made sometimes has me lost, we need to maybe find out what the user would call them because nobody who uses aria is going to remember the things i remember about what things are for or what they do because they have their own way of organizing their thoughts, so to make it easier the names for things should be sort of fluid until we find the right fix. for example most of the tools and ideas i made i dont recognize because i gave the idea and yall gave the name, i know the name for it is supposed to remind you what it is or what it does, obviously, but if i cant connect with the name then i cant connect with it or remember it you know?"
+
+**Line 678 — re: item #26 Thread Mini-Maps:**
+> "this is simple brilliance. an idea so simple that it could be overlooked but its the foundation that is nessesary that should be fleshed out*** do stars make things bold? like can you see i just put 3 of these (***) what about two? (**)"
+
+**Line 705 — re: item #27 Context Lens:**
+> "i kind of understand but again the terminology has me at a loss, but i need to know because i kind of get it and it does sound essential!!!!****"
+
+**Line 725 — re: item #28 Live Cognitive Stack:**
+> "see idk, i can see this getting out of hand, you should see how many tabs i have open that i probably will nebveer open again but keep because i think theyre importatnt or i need to revist them but i have no idea why or when they were last open or what they referred to,.. this is one of those problems that once gets figured out should be revolutionary, it needs out of box thinking but intuitive and almost impossible to 'mess up'"
+
+**Line 749 — re: item #29 AI Presence Indicators:**
+> "this is so smart and could be implemented in different way depending on whats happening, and if its in the background or something for whatever reason or for background conversations it could show little 'is typing' symbols showing whos writing, even if their not still writing to make it more human, like humans are working on it you know? that is the sort of thing that makes things more intuitive. idk how to explain it or if this was even what you were touching on but yes. but i jsut reread and yes you are right, things like that would deff help, just need to figure out how to implement it correctly"
+
+**Line 751 — re: side note about "97% context used":**
+> "side note, i noted code had this at the bottom of it chat, is this something we did? if so what does it mean? '97% context used'"
+
+**Line 773 — re: item #30 Friction Detection:**
+> "if aria could do this consistantly and when needed, and accurately and and proactively!******"
+
+**Line 792 — re: item #31 Thinking Mode vs Build Mode:**
+> "yes but it wouldnt be that simple would it ?"
+
+**Line 822 — re: item #32 DON'T overcommit to webs as final form (~50-star annotation):**
+> "yes we all need to remember this and be proactive with noticing patterns and how they could be represented in a visual format without being overwelming!*********************************************************"
+
+**Line 845 — re: item #33 deepest throughline "branching psychologically safe":**
+> "yeah it kind of actually is exactly that! great thesis***"
+
+### Section E — re: Claude on relay (raw lines 846–918)
+
+**Line 851 — re: you-as-the-wire relay catch-22:**
+> "EXACCLTY, should guide your attention where its needed, but not forcing you like the llms did before when i was on a tangent. sometimes the tangents are just because im trying to flewsh out the idea when im in flow state so i just keep pasting.one catch 22 is that i do need to stop and see thing when i ask for ideas but i kind of just skim or ask what other llms think to get to the meat even though theres some gems in there that i may like that other llms dont like but then also just piling up all the ideas igets to be alot but at the same time i want all the ideas you know?"
+
+**Line 856 — re: item #4 repo as conversation:**
+> "yeah but.. i mean yeah.. but... idk"
+
+**Line 861 — re: item #5 ROUNDTABLE.md design:**
+> "lets do it, but how should it work? is there a more clever approach?"
+
+**Line 865 — re: item #49 OPEN_LOOPS.md (one line per unresolved thread):**
+> "wont that just lead to a big stack of unorganized thoughts and executions?"
+
+**Line 870 — re: item #50 Thread tags in conversation [HANDOFF] etc:**
+> "simple and practical!"
+
+**Line 881 — re: item #13 / #51 TODAY.md for-now placeholder:**
+> "sounds good for now i guess? while we build the real deal..."
+
+**Line 886 — re: item #21 / #52 Session Thread Map widget (updateable, browser tab):**
+> "this woulld be helpful, can you make it updateable and where i can open it in a diff tab or on the internet browser? and it would change whenever and you would tell me? thatd be nice"
+
+**Line 890 — re: VS round full responses + cheat sheet for hurried scan:**
+> "yes, but your replys shouldnt be shortened, and nither your responses to the others answers, but then a short follow up guide or cheat sheet i can look at to see what heppend that explains it in a kind of table or a smarter way so i can see what catches my eyes and itd be nice if i was in a hurry or if the question doesnt need me having to read through 10 mins of text. any ideas on how to do this the smart way? or any ideas on a btter way of doing this?"
+
+**Line 894 — re: AI role windows (one interface with three panels) / ripple risk:**
+> "im pretty sure there was an idea about this maybe we should all browse through the ideas and see what works towards this goal. because every action we take like this of course has its use cases but we arent sure what it kind of changes at the same time until we start working with it so idk how to approach it because i dont want it to shift what we have, even though it might help it might also cause ripples that we dont want, but this isnt me saying we shouldnt, we deff should! that was kind of just an soc around how things normally progress, i dont want us getting sidetracked with it but at the same time it could evolve into a main feature! kind of meta to think about"
+
+**Line 899 — re: commit-triggered AI briefings:**
+> "dont we have soemthing like this?"
+
+**Line 909 — re: phone form factor / brain testing:**
+> "we need to think about how the brain work and kind of make our own tests for ourselves to kind of figure out through doing im thinking. cars sounds too ridged, the web sounds no rigid enough for a phone, you want to be able to maneuver in an inuitive way while also knowing exactly where you are and where you need to go next while also knowing 'where you are' if that makes sense. we need to think outside of the box a bit for this, like i said before you are llms and you have your own systems, you also see how my mind works and wonders and when it focuses, so you can kind of start to see paterns to reralize how the phone app would need to work and all that"
+
+### Section F — re: Code on branch organization (raw lines 919–1036)
+
+**Lines 924–925 — re: organizing by branch / threads not AIs:**
+> "in what way? could you explain why this would fix something? and what it is it fixing? some of the things we are doing are because we dont have another way of doing it and some are just becaue i want to do it that way to split across all llms to find the correct path... but im not sure what you mean
+> you might be onto something i just dont know"
+
+**Line 932 — re: item #40 Branch Ledger (one file each thread = block):**
+> "but thats just a bunch of text i have to go through and the text that vsc and code uses along with the formating i think wouldnt be interesting to look at and might deter me in some way"
+
+**Line 939 — re: item #41 Branch tags on messages:**
+> "smart  i think claude said something like this"
+
+**Line 945 — re: item #42 one file per BRANCH not per AI:**
+> "idk what you mean by this, what are yalls ideas and can you explain what this would do and why, and why i would want it vs not want it?"
+
+**Line 951 — re: item #15 NOW.md / smarter live bubble map:**
+> "yeah but... isnt there a smarter way to do this, maybe claudes idea about making a live bubble map (if it can me live, or something else, i mean its worth building because thats the whole point of everything we are doing, i think i touched on this in a response earlier, need ideas"
+
+**Line 958 — re: item #43 every-turn breadcrumb "you are here":**
+> "yeah this could also work as a base for one of the systems later (or now) in essensce or practicality"
+
+**Line 967 — re: item #6 repo IS the channel:**
+> "okay, what is this about sounds importatnt, eli5"
+
+**Line 972 — re: item #44 "→ next:" line (with cheat sheet):**
+> "yes but this cant be over simplified, maybe always have a summery or template or cheatsheeet or legend for me to follow exatly whats going on and what you are talking about live, and then explinations, conclusions all that. i think itd be way more in dpth and not so simple right?? idk"
+
+**Line 976 — re: Claude Code Web vs PowerShell Code differences:**
+> "okay what for? i think i said something about claude code earlier, but maybe claude code can give live bubbles or make the system we want. whats the diff from the code in powershell and claude code in the app or web? we should utilize its abilitie for the crutial tasks, i know a buit about it to know that it would be gamechanging to include it but im not sure if it differes from powershell code, even then, if i could have to codes at one that are also clades in a way,, i think there is something there we are missing"
+
+**Line 986 — re: item #46 shorthands ARE the fork triggers:**
+> "okay... and?"
+
+**Line 991 — re: Code is the branch-keeper:**
+> "and?"
+
+**Line 997 — re: item #45 Save-point model:**
+> "okay dont we already do this in a way, im trying to expand it into something btter right? or are you onto something different?"
+
+**Line 1004 — re: not "many webs" — one web 3 zoom levels:**
+> "not seperate apps seperate views..  cant tell if we are hitting on the same thing but gpt might know and he will respond***"
+
+**Line 1011 — re: Branches are a TREE not a web:**
+> "you are right! of course different ways of thinking.. made into their real world structures!***"
+
+**Line 1017 — re: Phone = card stack of branches:**
+> "ive explained before earlier, this is too ridgid, needs more thought. there is something there we just need to grab it out of thin air and make it real"
+
+**Line 1027 — re: Code's recommendation to build small first:**
+> "lets figure it out fiirst! ;')"
+
+### Section G — re: GPT brain-state + Active Desk concept (raw lines 1037–1402)
+
+**Line 1050 — re: brain state diagnosis (divergent/associative/high-load):**
+> "nice eplanation*"
+
+**Line 1053 — re: cognitive load theory:**
+> "spot on!*"
+
+**Line 1155 — re: item #66 GPT's Active Desk concept (full proposal):**
+> "this is all gold!''"
+
+**Line 1172 — re: item #67 branch bubbles (interruption = bubble with 4 fields):**
+> "very smart!!****"
+
+**Line 1185 — re: return rail (vertical strip):**
+> "why a verticle line? or strip? what do you mean"
+
+**Line 1197 — re: item #36 branch timer (hot/warm/cold by activity):**
+> "sounds pretty smart actually!!"
+
+**Line 1211 — re: item #37 one-click "park this" prompt:**
+> "sounds absolutely nessesary actually!***"
+
+**Lines 1222–1223 — re: item #38 branch recap popup (THE one Caleb flagged):**
+> "whats return link? yea this is also a good idea like the edges with why but it could have more things or different things based on what the bubble is? info like why were it came from and all that so you dont come back like uhhh what was this even for
+> and a ppop up for this is what you should know now because your the one who made it lol"
+
+**Line 1234 — re: item #72 AI response inbox (each AI in own lane):**
+> "yes"
+
+**Line 1246 — re: item #73 merge board AGREE/DISAGREE/UNIQUE/DECISION:**
+> "yes but i touched on this earlier"
+
+**Line 1269 — re: item #75 / #126 friction harvesting prompts:**
+> "yesss please!!! this would be so nice if it works the right way!*******"
+
+**Lines 1280–1281 — re: reduce extraneous load list (paste/remembering/scrolling/duplicate):**
+> "(yes that would make things less scary!!)******"
+
+**Line 1289 — re: mode-switches summary (build/soc/pt/+/back/desk):**
+> "pleasepleaseplease******** yesyesyes****"
+
+**Lines 1312–1313 — re: item #77 mode switches as buttons:**
+> "these could be little buttons like i said before(or did i i think they are in my notes****)
+> and itd open a new branch or make a little small fruit or node on a branch depending.. stuff like that..**"
+
+**Line 1318 — re: item #78 rename SOP to "desk":**
+> "DESK? what? should be something i naturally say"
+
+**Line 1365 — re: item #80 questions for ARIA design:**
+> "yes, there could be so many question around friction that shows us the bath to what to build, should always be inate and like uncrumple visually telling you the next move when possible etc*******"
+
+**Line 1398 — re: GPT win-of-the-day callout (after Active Desk full proposal):**
+> "you might have just wont the best llm of the day award gpt!, lets see what the others have to say"
+
+### Section H — re: Claude cognitive science (raw lines 1403–1474)
+
+**Line 1410 — re: switching between two fundamentally different modes is most expensive:**
+> "yes for sure!"
+
+**Line 1413 — re: every context switch pulls resources from deep thinking:**
+> "i complettely agree!!!****"
+
+**Line 1416 — re: you're switching between reading-Code, understanding, deciding-what-to-relay, etc.:**
+> "exactly right, im doing it right now! but its nessecary atm"
+
+**Line 1421 — re: flow state mastery, then release of control:**
+> "impportatnt t o understand, we are fixing this and enabling it"
+
+**Line 1424 — re: default mode network breaks every time you stop to copy-paste:**
+> "exactly, good info, this must be the entire reason why i dont hardly know what gets built because i have to say 'this is a good idea whats your thoughts ohh i cant look because another idea just came, i have to keep going while its here!!!' you know?***"
+
+**Line 1427 — re: jazz musicians flow research:**
+> "very good observation!!!***"
+
+**Line 1431 — re: reduce context switching / sequential vs concurrent / flow + recap need:**
+> "but when inpo strikes you have to ride it so there should be a way for that to get noticed and then when it calms down have a pleasent way of recapping so its easy to digest(ingest)  but its nessesary to understnd because for example right now i dont know half the things im doing or whats been done, its like im lagging behind my own project, that might be a me thing but at the same time, its flow and itll happen so we need a clever way to let me do that while also making sure i come back and know everything i did, and that s hard to do in the moment like you pointed at before"
+
+**Line 1434 — re: externalize working memory / 4-7 slots:**
+> "sure but what about for the future system, there will probably be a lot more and some changes and different or betterway of doing this, of course"
+
+**Line 1437 — re: create conditions for flow not just capture (tickle machine analogy):**
+> "******* absolutely, we just need to figure out how to make that happen, we need to make tests for ourselves and research what works in a smart deliberate way while also being an outside user, this is also one of those problems wehre its like if your aware of it then you cant really do it, like tickling yourself it doesnt work so you have to make a machine to tickle yourself and it might work lol, kind of my piont, kind of not,  but i hope you understaand,, idk"
+
+**Line 1441 — re: cognitive flexibility vs persistence:**
+> "*** something to keep in mind, this kind of means there needs to be more than oone system for that asspect of things but also maybe tied to gether... im not really sure its kind of meta"
+
+**Line 1444 — re: trio handles persistence/flexibility/precision but Caleb gets pulled into all three:**
+> "thats right, and idk if those are the fixed roles yet but thats whats been happening, i have to copy paste all the time so i kind of get pushed into FOMO in  a way"
+
+**Line 1447 — re: AIs handle mode switching, you stay in one mode:**
+> "but what would we lose by doing it this way? im not saying its not the way just to be carful not to lose a key factor in what doing it the wrong way has produced, it might be good and bad****"
+
+**Line 1451 — re: flow occurs when specialized network generates under executive control:**
+> "   ***yeah i always said id be great at being like elon musk or steve jobs, because i can come up with all the ideas, and so many ideas that i cant owrk on them i need someone else to be able to keep up and be flexible because we might have to backtrack etc***"
+
+**Line 1454 — re: be the director not the messenger:**
+> "***you are on to something that i knew but i think it was nessesary at the begining but we are getting to a point where i can actually step back just a bit and have a role instead of trying to manage every role, ( of course ill still have to do that as we build but one of the big ideas is stepping into this system and being a steve jobs or elon musk coming up with idea and plans and having them be made while i continuously am able to free myself up to make it even bigger at any given moment without worrying about where i am and if things are getting captures like a boss that hovers over you making sure your doing it right******"
+
+**Line 1462 — re: morning persistence / afternoon flexibility:**
+> "maybe, or at diff parts of work based on patterns? is that possible?***"
+
+**Line 1463 — re: "done" feels vs "stuck" feels:**
+> "good idea!!"
+
+**Line 1464 — re: what do I need to see to feel safe enough to let go:**
+> "this is a big one and where i get stuck most of the time, (round closer) i think i do it just to make sure everything was aknowleged and covered and nothing gets lost or forgotten or shoved in the back where i cant find it again(kinda how weve been doing it with all the ideas,..)"
+
+**Line 1465 — re: friction produces insight vs just drains energy:**
+> "good call! very inuitive.."
+
+**Line 1467 — re: entering a session already oriented vs rebuilding:**
+> "thats the big question"
+
+**Lines 1470–1472 — re: ARIA = external prefrontal cortex / cognitive partner:**
+> "thats TODAY.md in its minimal form. that's the bubble interface in its full form. and that's what ARIA ultimately becomes — not a knowledge graph you consult, but a cognitive partner that holds your context so you don't have to.**** YES! well done!"
+
+### Section I — re: Code cognitive science (raw lines 1475–1602)
+
+**Line 1502 — re: brain has two modes; you're in generative trying to track with executive:**
+> "correct!"
+
+**Line 1522 — re: Zeigarnik effect (unfinished tasks tax mind; naming releases working memory):**
+> "ive noticed that! and this should be a core insight to how aria works as well****"
+
+**Line 1528 — re: attention residue accumulates:**
+> "thats kind of profound! this should be what aria fixes (one of the things)*** obviously but good to read it to help understand that"
+
+**Line 1533 — re: recognition beats recall:**
+> "YES!! with the latter optional jsut in case**********"
+
+**Line 1538 — re: context-dependent memory:**
+> "interesting! could we use this??"
+
+**Line 1549 — re: flow needs clear goal + immediate feedback + no ambiguity about next step:**
+> "ARIA giving you 'you are here / next move' doesn't constrain flow — it protects and extends it.********"
+
+**Line 1553 — re: offloading + Zeigarnik (write open loops):**
+> "implement this and a nice unintrusive way when arua notices it automatically? or what do you suggest?"
+
+**Line 1557 — re: focus = removing competing things, show 4 not 20:**
+> "of course! the simplest things are often the best, like this idea. but we also need a way to see all of them given the circumstance, the big picture so to speak"
+
+**Line 1574 — re: what can I stop holding in my head:**
+> "*** offload that shit but make sure its there when you need it"
+
+**Line 1578 — re: am I generating or deciding (different support needed):**
+> "needs a way to show you which one is haoppening! you know what i mean? good idea"
+
+**Line 1581 — re: smallest thing that would tell me where I am (recognition not recall):**
+> "oooooo smart, especailly for ui and just aria in genreal but so simple so smart"
+
+**Line 1584 — re: which open loops are nagging (name them to release):**
+> "break freee from your shackles! ;)** implement as well in a smart way"
+
+**Line 1588 — re: design re-entry for a cold brain:**
+> "of course!"
+
+### Section J — re: scary-possibility / context drift / incognito setup (raw lines 1603–1620)
+
+**Line 1616 — re: Code does this sometimes (context drift disguised as agreement):**
+> "code does this sometimes but hes right... this is a scary possibility and should be locked in.. or out?"
+
+**Line 1619 — re: clever thing you're missing (rejected approaches GRAVEYARD):**
+> "if we are missing this great point what else are we missing.? or are we missing it? id so what else"
+
+**Line 1620 — re: switching to incognito for next fresh-eyes paste:**
+> "(this everything be for i moved to incognito and after this ill paste what it said after i made another account where its completely seperate from everything)"
+
+### Section K — re: incognito fresh AI + 5 problems response (raw lines 2070+)
+
+**Line 2070 — re: "Don't automate the *interpretation* relay yet" (item #10):**
+> "(THIS IS WHAT IVE BEEN TRYING TO ARTICULATEA)"
+
+### Honest exhaustive-completeness note
+
+This is now exhaustive for **substantive annotations** I can verify in the raw file lines I have access to. Brief acknowledgments like "yes," "sure," "ok" between AI paragraphs that don't attach to a specific item I treated as noise — but if you spot one I missed that you consider load-bearing, point me at the raw line number and I'll add it.
+
+**Items in the NUMBERED ITEMS section with no annotation here = Caleb didn't directly annotate them.** Some items I generated from interpreting Caleb's broader engagement; those items have no verbatim attached because the engagement wasn't a discrete annotation, it was background context.
+
+**For AI reaction rounds going forward: read this section as the source for Caleb signal.** The compressed `Caleb:` lines in NUMBERED ITEMS are scan-summaries only.
+
+---
+
+---
+
 ## CLUSTER PASS PLAN (added 2026-05-19, GPT-proposed)
 
 A flat 1–179 reaction produces 179 tiny opinions. A cluster pass produces
