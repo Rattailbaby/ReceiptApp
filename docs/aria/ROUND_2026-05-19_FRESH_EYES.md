@@ -819,6 +819,228 @@ This cluster is the most-converged of the round, which by Cluster O's logic (gov
 
 ---
 
-### GPT reaction (pending)
+### GPT — Cluster B reaction (2026-05-20)
 
-*(empty — awaiting GPT's cluster-pass response. GPT was sent the cluster-pass plan; reaction may come cluster-by-cluster.)*
+**Reactor:** GPT
+**Read at HEAD:** f330e29
+**Format:** 10-field cluster reaction (followed strictly)
+
+#### 1. Core problem
+ARIA has long-term memory but not live working memory. *"The graph remembers what things mean. The desk remembers what you are doing right now."* The missing layer.
+
+#### 2. Strongest repeated signal
+Same artifact under 5 names: ACTIVE_DESK / TODAY.md / NOW.md / ARIA_STATUS / context/now. Different names, same structure (ACTIVE / OPEN BRANCHES / PARKED / WAITING ON / RETURN TO).
+
+#### 3. Best unique idea
+**#18 "Write NOW.md TO A FUTURE AI, not to yourself"** — changes the writing style from reflective to operational.
+
+#### 4. Conflict / risk
+**File multiplication and name confusion.** Already have CURRENT_HANDOFF / BUILD_QUEUE / SESSION_LOG / ROUNDTABLE / ARIA_IDEAS / CONCEPT_GLOSSARY — adding NOW.md + TODAY.md + ARIA_STATUS.md + ACTIVE_DESK.md all at once recreates the same problem under new names.
+
+#### 5. Caleb signal
+**#12 "THIS IS SO IMPORTANT HOW DID I MISS IT"** — recognition of missing cognitive layer, not casual enthusiasm. **#21 widget/browser-tab** — markdown is the seed, not the final form.
+
+#### 6. BUILD NOW
+**`docs/aria/live/ACTIVE_DESK.md`** with 7 sections: ACTIVE / OPEN BRANCHES / PARKED / WAITING ON / RETURN TO / **DO NOT LOSE** / **LAST UPDATED**. Volatile, overwritten freely, one screen, no philosophy. **Don't build widget yet.**
+
+#### 7. SAVE ONLY
+Widget · bubbles UI · clickable thread map · separate app surface · "external prefrontal cortex" framing · cognitive science layer.
+
+#### 8. DEFER / REJECT
+- **Defer** the three-tier CORE/NOW/DECISIONS triad (would duplicate existing governance files).
+- **Reject** multiple competing names. Pick one: **ACTIVE_DESK.md** (desk metaphor matches Caleb's intuition).
+
+#### 9. Smallest next action
+Create `docs/aria/live/ACTIVE_DESK.md`. Don't update every system file yet. Pointer in starter only if it proves useful after live use.
+
+#### 10. Code prompt (paste-ready)
+
+```
+Fix only docs/aria/live/ACTIVE_DESK.md.
+
+If the file or folder does not exist, create it.
+
+Goal: first simple working-memory layer for ARIA.
+
+This is not long-term memory. Not a session log. Not a replacement for 
+CURRENT_HANDOFF.json. This is a temporary live desk for what Caleb and 
+the AIs are actively holding right now.
+
+Create with this structure:
+
+# ACTIVE DESK
+
+Purpose:
+Temporary working-memory surface for current live state.
+Write for tired Caleb and the next AI, not for archival completeness.
+
+Rules:
+- Keep it short.
+- Overwrite freely.
+- Do not turn it into a history log.
+- Use plain names Caleb would naturally understand.
+- Capture what is active, parked, waiting, and where to return.
+- If it grows too long, it is failing.
+
+ACTIVE:
+- [current main thread]
+
+OPEN BRANCHES:
+- [branch] — [why it opened] — [next move]
+
+PARKED:
+- [parked item] — [why parked]
+
+WAITING ON:
+- [person/tool/AI] — [what is needed]
+
+RETURN TO:
+- [where Caleb should resume]
+
+DO NOT LOSE:
+- [small but important live reminders]
+
+LAST UPDATED:
+- YYYY-MM-DD — [short note]
+
+Seed with current known live state:
+ACTIVE:
+- Fresh-eyes cluster-pass reaction round
+
+OPEN BRANCHES:
+- Cluster B — Working memory / Active Desk
+- Cluster C — Branching / bubbles / safe exploration
+- Fresh-eyes synthesis round
+- ARIA graph rebuild
+
+PARKED:
+- Uncrumple flagged transaction flow inspection
+- Full 1–179 reaction pass
+- Bubble UI / browser-tab working-memory surface
+
+WAITING ON:
+- GPT / Claude / Claude Code Web cluster reactions
+- Caleb to decide next cluster after B
+
+RETURN TO:
+- Finish Cluster B decision, then run Cluster C focused pass
+
+DO NOT LOSE:
+- Working memory is the missing live layer between chat and long-term graph.
+- Build protocol/file first, UI later.
+
+Do not touch app code. Do not touch ARIA_WEB.html. Do not touch ARIA_GRAPH.json.
+Do not modify CURRENT_HANDOFF.json yet.
+Commit and push. Report HEAD.
+```
+
+-GPT
+
+---
+
+### VS — Cluster B (Claude Code Web vs GPT, Code synthesis)
+
+**Both reactors converged. This is the strongest signal-of-decision in the round.**
+
+#### ◈ Agreements (no synthesis tension)
+
+| Field | Claude Code Web | GPT | Verdict |
+|---|---|---|---|
+| Core problem | "Live within-session 'what's hot right now' surface" | "ARIA has long-term memory, not live working memory" | **MERGED** — same diagnosis |
+| Strongest signal | Six-source convergence on the same artifact | Five-name convergence on the same structure | **MERGED** |
+| Best unique idea | #18 "Write to a future AI" | #18 "Write NOW.md to a future AI" | **MERGED** |
+| Caleb signal | #12 strongest authorship endorsement of round | #12 missing-cognitive-layer recognition | **MERGED** |
+| File name | ACTIVE_DESK.md | ACTIVE_DESK.md | **MERGED** — both picked the same name on independent reasoning |
+| BUILD NOW shape | 5 sections + boundary statement + future-AI framing + one-screen cap | 7 sections (adds DO NOT LOSE + LAST UPDATED) + don't-build-widget-yet | **MERGE deltas** — see below |
+| Save-only | UI widget, Session Thread Map, external-prefrontal-cortex framing | Widget, bubbles UI, browser-tab surface, ePFC framing | **MERGED** — defer all UI |
+| Defer | Three-tier CORE/NOW/DECISIONS rename | Three-tier CORE/NOW/DECISIONS triad | **MERGED** — same defer |
+| Reject | None outright | Multiple competing names | **MERGED** — pick one name (already done: ACTIVE_DESK.md) |
+
+#### ↔ Real deltas to merge
+
+- **5 sections vs 7 sections.** Claude Code Web: ACTIVE / OPEN BRANCHES / PARKED / WAITING ON / RETURN TO. GPT adds: DO NOT LOSE + LAST UPDATED. **Merge: take GPT's 7 sections.** DO NOT LOSE is a real working-memory primitive (the "don't leave without resolving" pin from earlier in the round, item #74). LAST UPDATED with HEAD hash exercises the Read-at-HEAD candidate. Both additions earn their place.
+- **Empty placeholders vs seeded with current live state.** Claude Code Web: empty placeholders, populated at next session close. GPT: seed with current Cluster B work + parked items now. **Merge: take GPT's seed approach.** Empty file teaches nothing; seeded file is immediately useful AND demonstrates the structure to future AIs reading it cold.
+- **Top-of-file boundary statement re: CURRENT_HANDOFF.json.** Claude Code Web explicitly proposed this; GPT didn't. **Merge: keep Claude Code Web's boundary statement** — Risk #2 (overlap with CURRENT_HANDOFF) is real, and the boundary mitigates it.
+- **2-week audit pre-commitment.** Claude Code Web flagged Convergence Trap risk and pre-committed to a 2-week audit. GPT didn't mention. **Merge: add the audit pre-commitment** to the file footer.
+
+#### → MERGED Code prompt (combining best of both, ready to paste-execute)
+
+```
+Create docs/aria/live/ACTIVE_DESK.md. Create the docs/aria/live/ 
+folder if it doesn't exist.
+
+Do not modify any other files.
+Do not touch app code, ARIA_WEB.html, ARIA_GRAPH.json, 
+CURRENT_HANDOFF.json, or SESSION_LOG.md.
+
+File content (exact):
+
+# ARIA Active Desk
+
+Live within-session working-memory layer. Overwritten freely as work 
+moves. Written for tired Caleb and the next AI, not for archival 
+completeness.
+
+This is NOT a log — SESSION_LOG.md is the log.
+This is NOT between-session continuity — CURRENT_HANDOFF.json is that.
+This IS the desk: what is on Caleb's working surface right now.
+
+Boundary vs CURRENT_HANDOFF.json:
+- Handoff JSON = between-session, structured, slow to change, audited.
+- Active Desk = within-session, prose, overwritten freely, ephemeral.
+- They overlap deliberately. When in tension, handoff wins on facts; 
+  desk wins on attention.
+
+Rules:
+- Keep it short. One screen if possible. Past one screen = pruning needed.
+- Overwrite freely. Previous state is lost. That is intentional.
+- Do not turn it into a history log.
+- Use plain names Caleb would naturally understand.
+- Capture only what is active, parked, waiting, where to return, and 
+  what must not be lost.
+
+LAST UPDATED:
+2026-05-20 — initial seed at HEAD [Code fills in current HEAD]
+
+ACTIVE:
+- Fresh-eyes cluster-pass reaction round (Cluster B closing)
+
+OPEN BRANCHES:
+- Cluster B — Working memory / Active Desk (this file IS the decision)
+- Cluster C — Branching / bubbles / safe exploration (next cluster up)
+- Fresh-eyes synthesis round (after all priority clusters reacted)
+- ARIA graph rebuild (deferred 6-step plan in BUILD_QUEUE.md)
+
+PARKED:
+- Uncrumple flagged transaction flow inspection (CURRENT_HANDOFF next_step)
+- Full 1–179 flat reaction pass (superseded by cluster-pass discipline)
+- Bubble UI / browser-tab working-memory surface (build protocol first, UI later)
+
+WAITING ON:
+- GPT / Claude / Claude Code Web for remaining cluster reactions (C, E, F, P, O, M, R)
+- Caleb to direct next cluster after B closes
+
+RETURN TO:
+- Cluster B → build this file → audit after 2 weeks of use → 
+  decide Cluster C next
+
+DO NOT LOSE:
+- Working memory is the missing live layer between chat and long-term graph.
+- Build protocol/file first, UI later (per #138 cluster R pushback).
+- 2-week audit pre-committed: if this file stays unused, the answer was 
+  never "make a file" — something else this cluster didn't name.
+- Convergence Trap (LOCKED 39): six AIs naming the same artifact might 
+  mean shared blind spot, not certainty. Watch for it.
+
+Commit message: "aria: add ACTIVE_DESK.md — live within-session working-memory layer (cluster B merged decision, GPT+Claude Code Web converged + Code synthesis)"
+
+Report HEAD after commit.
+```
+
+#### DECISION
+
+**Cluster B is closed-by-convergence.** Both reactors independently picked the same name, same shape, same defer, same save-onlys. The MERGED Code prompt above combines GPT's 7-section seed-with-state approach with Claude Code Web's boundary statement + audit pre-commitment + Risk #2 mitigation. Output is a single file, one screen, no other system files touched.
+
+**Caleb approval needed before execution.** Per cluster-pass plan field 10 protocol. Three options: (a) approve the merged prompt as-is, (b) modify (which section/wording?), (c) hold while we run Cluster C in parallel and decide both together.
+
+---
