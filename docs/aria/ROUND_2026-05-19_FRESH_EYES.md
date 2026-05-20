@@ -1137,7 +1137,7 @@ Reactor: [GPT / Claude / Claude Code Web / Code]
 
 ### Status tracker (Code updates as we go)
 
-- [x] B — Working memory / Active Desk — *Claude Code Web reacted 2026-05-20*
+- [x] B — Working memory / Active Desk — *Claude Code Web reacted 2026-05-20* — **BUILT 2026-05-20: docs/aria/live/ACTIVE_DESK.md created, seeded with current state, 2-week audit pre-committed**
 - [x] C — Branching / bubbles / safe exploration — *Claude Code Web reacted*
 - [x] E — Rejected approaches / GRAVEYARD — *Claude Code Web reacted*
 - [x] F — Context drift / staleness — *Claude Code Web reacted*
