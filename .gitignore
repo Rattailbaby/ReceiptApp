@@ -41,3 +41,7 @@ app-example
 # generated native folders
 /ios
 /android
+
+# Obsidian local config — keep local, don't commit to repo
+.obsidian/
+
