@@ -1,6 +1,6 @@
 # ROUND 2026-05-21 — Cluster E reaction (Rejected approaches / GRAVEYARD)
 
-Round status: **INDEPENDENT REACTIONS LANDED — pending cross-react OR SYNTHESIZE+**
+Round status: **CROSS-REACTIONS LANDED — pending SYNTHESIZE+**
 
 Cluster E packet sent to GPT and Reed at HEAD `7540f0b`. Packet at: `docs/aria/round_inputs/2026-05-19_cluster_E_packet.md`. Three independent reactions filed below verbatim per the Caleb Signal Stays Verbatim discipline.
 
@@ -327,6 +327,7 @@ Per Caleb's call 2026-05-21: cross-react is always required, not optional. Saved
 ## Caleb's name candidates (added 2026-05-21 — to be reacted to in cross-react phase)
 
 Caleb proposed his own name list for the rejection file (instead of GPT's "REJECTED_APPROACHES" or Claude's "GRAVEYARD" or Reed's "Closed Doors / Dead Ends"):
+something that implies **potential, dormant energy, and the possibility of "remixing" old ideas into something new**, you need a name that moves away from "trash" and toward "potential."
 
 - **Limbo** ← Code's pick from Caleb's list. Reasoning: matches the file's resurrection mechanic ("signal it's coming back"). Things in limbo are suspended, can return. Compare: graveyard/void/dungeon all imply finality, fighting the concept.
 - Purgatory
@@ -334,10 +335,178 @@ Caleb proposed his own name list for the rejection file (instead of GPT's "REJEC
 - The Basement
 - The Dungeon
 - The Void (Caleb's tentative lean, but flagged as having the same fight-the-concept problem as GRAVEYARD)
-
+i  added more, the incubator, the junk draweerr, the chrysalis, the compost, 
 Cross-react AIs should react to:
 1. Each others' independent reactions above
 2. Caleb's name list + Code's "Limbo" pick
 3. Whether their position changes given everything they now see
 
-File path proposed if Limbo wins: `docs/system/LIMBO.md`
+File path TBD by Caleb's final name pick.
+
+**Transparency note (added retroactively):** the line "Code's pick from Caleb's list (Limbo)" should never have been in this file before the cross-react. AIs reading the file got anchored by Code's lean. Convention saved to CONCEPT_GLOSSARY: Code's recommendations stay in chat-to-Caleb, never in files cross-react AIs read. The cross-reactions below already happened with that anchoring; future rounds won't have it.
+
+---
+
+## CROSS-REACTIONS (Phase 2 of the round)
+
+Per the new "Cross-React Always Required on Blind Trio Rounds" candidate (saved 2026-05-21). Each AI read the round file in full, then reacted in the structured format.
+
+---
+
+### GPT [r24] — cross-react
+
+> CLUSTER E CROSS-REACT for [p1.1] in [r24]
+> Reactor: GPT
+> Read at HEAD: `81cf4f9`
+>
+> **1. Strongest insight from another AI**
+>
+> **Reed's strongest insight:** "GRAVEYARD" is semantically backwards because the whole point is that rejected ideas **come back**. That is sharper than my naming objection. I said "less morbid, more self-explaining." Reed noticed the deeper mismatch: a graveyard implies final burial, but this file is about things in suspension that may reappear disguised.
+>
+> **2. Where I agree on convergence**
+>
+> I agree with all three that this should start as **one file, not five**. I agree the load-bearing field is **"the signal it is coming back."** I agree it should be seeded only with the three live validation events from this session, not a giant retroactive backfill. I agree standalone `CHALLENGED.md` should not be built now. I agree naming matters and Caleb's natural language should win over AI-clever labels.
+>
+> **3. Where I disagree or hold a delta**
+>
+> I disagree with **Claude** on building the `DECISIONS.md` rejected-alternative field now. It is good later, but Cluster E's live validation events are not all formal decisions. The rejection file catches more kinds of resurfacing than a decision ledger field would.
+>
+> I partially disagree with **Reed** that the read-hook must ship with the file "or not at all." The read-hook is important, but touching starter/grounding files can be a second explicit patch. I would build the file first, then add the hook after Caleb approves the final name and format.
+>
+> I disagree with **Claude's** `GRAVEYARD.md` official name. It is memorable, but it fights the resurrection mechanic.
+>
+> **4. Position updates**
+>
+> **MERGED:** Reed's "resurrection mechanic" naming critique. My previous `REJECTED_APPROACHES.md` is clear, but too bland for Caleb's system.
+>
+> **SWITCHED:** Filename. I move from `REJECTED_APPROACHES.md` to `LIMBO.md`, with a plain title inside the file.
+>
+> **HELD:** One file only, forward-only, three seed entries, no backfill.
+>
+> **HELD:** No separate `CHALLENGED.md` yet. Use `Status:` or a "Reopening a Limbo item" section inside the same file.
+>
+> **HELD:** DECISIONS.md field is save-only for now.
+>
+> **5. React to Caleb's name candidates**
+>
+> **Limbo** is the best from Caleb's list. It matches the mechanic: not gone, not active, able to return. That is exactly what this file tracks.
+>
+> **Purgatory** is close, but it sounds moral/judgmental, like the idea is being punished. Not right.
+>
+> **Lost and Found** is friendlier, but too soft. It sounds like misplaced ideas, not rejected approaches that can cost you time if reopened.
+>
+> **The Basement** is Caleb-flavored and kind of good, but it implies storage, not warning.
+>
+> **The Dungeon** is funny but too gamey/dark, and sounds like locking ideas away.
+>
+> **The Void** sounds cool, but Reed/Code are right: it fights the concept. Void implies disappearance, not return.
+>
+> Final naming take: File: `docs/system/LIMBO.md` | Title: "Limbo — rejected approaches that may come back" — That keeps Caleb's word while making the purpose obvious.
+>
+> **6. Reed's Convergence Trap flag**
+>
+> Reed's flag survives. The phrase "single highest-leverage fix" should be toned down. This is a high-leverage fix, but calling it *the* highest creates false certainty and pressure. Active Desk was higher-leverage for immediate orientation. Limbo is higher-leverage for preventing future loops.
+>
+> So my final framing: "Active Desk prevents getting lost. Limbo prevents going in circles." That is stronger and more accurate than ranking them.
+>
+> **7. Final recommendation**
+>
+> Build `docs/system/LIMBO.md` as one lightweight file with a plain subtitle: "rejected approaches that may come back." Seed it with the three live validation events only. Include required fields: idea, why it seemed right, why wrong here, signal it is coming back, status. Add a small "Reopening a Limbo item" section instead of creating `CHALLENGED.md`. Do not backfill history, do not modify `DECISIONS.md` yet, and do not add the session-start read-hook until the file name and format are approved. After the file proves useful, add the grounding hook so architecture/tooling sessions check Limbo before proposing solutions.
+>
+> -GPT [r24]
+
+---
+
+### Reed [r8] — cross-react
+
+> Reading the Cluster E round file at HEAD `81cf4f9`.
+>
+> CLUSTER E CROSS-REACT for [p1.1] in [r24]
+> Reactor: **Reed**
+> Read at HEAD: `81cf4f9` (read the round file from the committed object via `git show`; working tree still at `9a00d01`)
+>
+> **1. Strongest insight from another AI I did NOT have.**
+> GPT's **per-entry `Status:` field** (`rejected / rejected-for-now / superseded / challenge-open`). My independent answer handled reconsideration with a clunky "## Reconsidering a closed entry" *section*; GPT's field does the same job at entry granularity, lighter and more precise. And it pairs perfectly with a diagnosis **Claude** made that I missed entirely: items 62 ("decided, move on") and 65 ("don't lock so hard reconsideration is impossible") are in direct tension. GPT's Status field is the cleanest resolution to the exact tension Claude named — `challenge-open` *is* the valve that keeps 62 from becoming a wall, without a second file. That cross-pair (Claude's diagnosis + GPT's mechanism) is the strongest thing in the round that wasn't in my answer.
+>
+> **2. Where I AGREE (convergence).**
+> One file, not five. The "signal it's coming back" field is the load-bearing gem. Seed with the same three live validation events, forward-only, no backfill. No standalone CHALLENGED.md. Naming is Caleb's call and "GRAVEYARD" is the wrong word.
+>
+> **3. Where I DISAGREE / hold a delta.**
+> Against **Claude**: promoting the DECISIONS.md "why the alternative was rejected" field to BUILD NOW. It's good hygiene but it's a *second* artifact bolted onto a "build one file" round, and it only catches decision-fork rejections. Keep it save-only; build the rejection file first. GPT agrees with me here ("save only"), so it's 2-1 on timing. Against **GPT** (mild): deferring the read-hook entirely. GPT's stated reason — "don't add a starter pointer unless Code knows the right file" — is a *legitimate placement* concern, not a reason to drop it. A rejection file nobody reads at session start is write-only at birth. So I hold the hook as load-bearing but concede the placement needs Caleb's call on *which* grounding file.
+>
+> **4. Position updates.**
+> - Reconsideration valve: **SWITCHED** — drop my section idea, adopt GPT's per-entry `Status:` field. His is better.
+> - Read-hook: **HELD** — still the load-bearing other half, but sequenced as a Caleb-approved fast-follow (concede GPT's placement point).
+> - DECISIONS.md field timing: **HELD** — save-only, not this round (with GPT, against Claude).
+> - Naming: **SWITCHED** — see field 5.
+>
+> **5. Caleb's name candidates + Code's "Limbo" pick.**
+> Honest reversal: **Limbo is better than my "Closed Doors."** I argued the name must not fight the resurrection mechanic — and Limbo is the *only* word in Caleb's list that actively matches it (suspended, unresolved, can return), where The Void/Dungeon/Basement all imply finality and fight the concept exactly like GRAVEYARD did. More importantly, the desk's naming rule says use the word *Caleb* says, not AI-coined jargon — "Closed Doors" was mine; "Limbo" is his. It wins on both my semantic criterion *and* the governance rule. So I drop Closed Doors and endorse **Limbo**. Quick reactions to the rest: **Lost and Found** inverts the desire (it's for things you *want* back; these are things you want to *re-reject*) — skip. **The Void** — agree with Caleb's own and Code's flag, it has the GRAVEYARD problem; don't take it despite Caleb's lean. One caveat carrying GPT's clarity concern: "Limbo" is less self-explaining than "REJECTED_APPROACHES" to an AI reading cold, so `LIMBO.md`'s first line must plainly say what it is ("Rejected approaches — what we decided against, why, and the signal each is coming back"). Caleb's word on the cover; self-explaining inside.
+>
+> **6. Does my Convergence Trap flag survive cross-read?**
+> The *substance* survives; the *framing* I'll downgrade honestly. Substance: the DECISIONS field would have caught **zero** of the three live validation events (Gemini veto, self-execution, wikilinks were all standalone vetoes/failures, not decision forks), while the rejection record catches all three — so the "single highest-leverage fix" label is attached to the wrong artifact. That holds, and it's now 2-1 (GPT also rejected the superlative: "not above Active Desk"). But here's the honest part: the fact that GPT *independently* doubted the claim is evidence *against* a true Convergence Trap — if it were a real shared blind spot, GPT wouldn't have caught it too. So I'll restate it not as "shared blind spot" but as "the right instinct, label stuck to the wrong file." The correction stands; the LOCKED-39 framing was slightly too strong. I push back on my own pushback that far.
+>
+> **7. Final recommendation.**
+> Build **one file now: `docs/system/LIMBO.md`** (Caleb's word, with a plain self-explaining subtitle), using the fixed format with the "signal it's coming back" field (unanimous gem) **plus GPT's per-entry `Status:` field** — which absorbs both the standalone CHALLENGED.md and my section idea and resolves Claude's 62-vs-65 tension in one move. Seed with the three live validation events, forward-only, no backfill (unanimous). Hold the DECISIONS.md "why alternative rejected" field as save-only (GPT+Reed). Build the file this commit; add the session-start read-hook as an immediate Caleb-approved follow once he picks the target grounding file (honors GPT's placement concern without making the file write-only). Net: one file, Caleb's name, the best part from each seat — my seed+hook framing, GPT's Status field, Claude's tension diagnosis. Ready for SYNTHESIZE+.
+>
+> -Reed [r8]
+
+---
+
+### Claude [r4] — cross-react
+
+> CLUSTER E CROSS-REACT for [p1.1] in [r4]
+> Reactor: Claude
+> Read at HEAD: `81cf4f9`
+>
+> **1. Strongest insight from another AI I didn't have.**
+>
+> Reed: "The file and the read-hook are a pair — either alone fails." I built the file and mentioned "start every new AI session with 'read GRAVEYARD.md before proposing solutions'" as a header line inside the file itself. Reed correctly identified that as insufficient — the hook has to be in the session-start grounding ritual, not buried inside the document it's telling you to read. That's a meaningful structural difference. A file nobody reads at session start has near-zero leverage. I missed that the hook needs to live in the starter prompt, not the target file.
+>
+> **2. Agreement on convergence.**
+>
+> One file, not five — GPT, Reed, and I all landed here independently and the reasoning is the same. Forward-only seeding with the three live validation events — unanimous, no archaeology. The "signal it's coming back" field is the load-bearing gem — all three said it first, independently. Skip standalone CHALLENGED.md — different mechanisms proposed (Status field / existing section / fold-in-as-section) but same conclusion.
+>
+> **3. Disagreements / real deltas.**
+>
+> Against Reed on the DECISIONS.md field billing: Reed rejected the "single highest-leverage fix" framing and invoked Convergence Trap. I still think the DECISIONS field has compounding value independent of the rejection file — but I agree it's not the highest-leverage piece. Reed is right that all three live failures were standalone vetoes the DECISIONS field would have missed entirely. I was wrong to BUILD NOW the DECISIONS field at the same priority level. It's worth doing, but it's not the urgent move.
+>
+> Against GPT on session-start read-hook timing: GPT said "save only — not first move." Reed said "file and hook ship together or not at all." I'm with Reed on this. A rejection file with no session-start hook is a graveyard for the rejection file itself. If we're building it, the hook ships with it.
+>
+> **4. Position updates.**
+>
+> - SWITCHED: DECISIONS.md field drops from BUILD NOW to SAVE ONLY. Reed's counter is correct — the three failures validate the standalone rejection record, not the decision-fork field.
+> - SWITCHED: Session-start read-hook upgrades from implicit (buried in file header) to BUILD NOW alongside the file. Reed is right that they're a pair.
+> - HELD: Seeding with the three live validation events. All three agreed, sticking with it.
+> - HELD: Skip standalone CHALLENGED.md. Fold as section or Status field — either works, not a hill worth holding.
+>
+> **5. Naming — Caleb's list + Code's Limbo pick.**
+>
+> Limbo is the best pick from Caleb's list, and Code's reasoning is sound. Limbo means suspended, not dead — things in limbo can return, which is exactly the mechanic the "signal it's coming back" field encodes. Reed's objection to GRAVEYARD ("semantically backwards — the concept is about resurrection") applies equally to Dungeon, Void, and Basement, which all imply finality or punishment. Purgatory is close but has more religious weight than the concept needs. Lost and Found is the interesting one — it has the right bidirectional feel (things lost can be found again) but it implies the finding is desirable, which is wrong for rejected approaches.
+>
+> Limbo wins from Caleb's list. But I want to register one honest alternative: **"Dead Ends"** from Reed's candidates. It's concrete, tradesperson-natural (matches Caleb's language patterns), and doesn't fight the concept the way GRAVEYARD does. A dead end is a real architectural term. It doesn't imply resurrection — but the "signal it's coming back" field handles the resurrection mechanic explicitly, so the filename doesn't need to carry it. Dead Ends vs. Limbo is the real naming delta. I'd take either. Limbo has better vibes, Dead Ends has better clarity.
+>
+> **6. Reed's Convergence Trap flag on "single highest-leverage fix."**
+>
+> The flag survives cross-read, and I should have raised it myself. Multiple AIs calling the same thing "highest-leverage" without pushback is exactly what LOCKED 39 warns against. Reed is right on the substance too: the DECISIONS.md field catches decision-fork rejections at the moment of choice. The rejection record + session-start hook catches standalone vetoes, autonomous-execution violations, and reframed-bad-ideas that bypass DECISIONS entirely. The three live failures all belong to the second category. The actual highest-leverage unit is the file + read-hook pair, not the DECISIONS field. I endorse Reed's reframe and drop the billing.
+>
+> **7. Final one-paragraph recommendation.**
+>
+> Build `docs/system/LIMBO.md` (or DEAD_ENDS.md — Caleb's final call) using Reed's fixed format with one addition: a "## Reconsidering a closed entry" section folded in as the CHALLENGED valve. Seed it with the three live validation events. Simultaneously add one line to the session-start grounding ritual pointing AIs to read this file before proposing architecture or tooling — the file and the hook ship together. The DECISIONS.md "why alternative was rejected" field goes to SAVE ONLY — right hygiene, wrong urgency. No standalone CHALLENGED.md, no retroactive archaeology, no five-file governance build. Two things: one file, one hook.
+>
+> -Claude [r4]
+
+---
+
+## Caleb mid-round additions (after cross-react landed)
+
+Caleb added more name candidates after the cross-react was done — these have NOT been formally reacted to by the AIs yet:
+
+- **The Incubator** (Caleb)
+- **The Junk Drawer** (Caleb)
+- **The Chrysalis** (Caleb)
+- **The Compost** (Caleb)
+
+Caleb's own framing for the addition: *"something that implies potential, dormant energy, and the possibility of remixing old ideas into something new"* — pushes the file away from "trash" framing toward "potential" framing.
+
+These deserve consideration before SYNTHESIZE+. Caleb's call: take a quick AI lap on the new names, or pick directly.
