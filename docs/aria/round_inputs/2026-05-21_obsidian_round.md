@@ -1,6 +1,55 @@
 # ROUND 2026-05-21 — Obsidian utilization (+ triggered by Caleb)
 
-Round status: **CROSS-REACTIONS LANDED — READY FOR FINAL DECISION** (awaiting Caleb approval)
+Round status: **CLOSED — Caleb approved final decision 2026-05-21**
+
+---
+
+## ✅ FINAL DECISION (Caleb approved 2026-05-21, after independent + cross-react + synthesis)
+
+Read this section. The rest of the file is the trail (independent answers, cross-reactions, convergence analysis) for anyone who wants the full reasoning.
+
+### Build
+
+1. **`Related:` → `[[wikilinks]]` conversion in `docs/aria/CONCEPT_GLOSSARY.md`** — done in this commit. 39 `Related:` lines converted; Obsidian graph view, backlinks panel, and link hover now activate across all 30+ Concept Cards in the glossary. **Reed's idea, endorsed by Claude and GPT in cross-react, highest-leverage first move.**
+2. **Vault scope: `C:\Users\caleb\ReceiptApp\docs` only** — NOT the whole repo. Three-of-three cross-react convergence. Caleb to configure this in Obsidian Settings → Vault. Filters graph view to only ARIA-relevant content.
+3. **Pin `docs/aria/live/ACTIVE_DESK.md` in Obsidian.** Use the checkbox workflow already validated 2026-05-20 (split-view + Markdown All in One + `Ctrl+S` writes back to disk).
+4. **Zero plugins to start.** All four seats converged. Add only when a specific recurring pain appears. Built-in features (checkboxes, wikilinks, backlinks, collapsible headers, reading mode, graph view) are sufficient.
+
+### Code's new discipline (effective immediately)
+
+- After every commit, Code reports in chat: changed files, new HEAD short hash, dirty status if any. Replaces the passive awareness Caleb loses by leaving VS Code. All three AIs flagged this as required mitigation.
+
+### Don't do (active warnings from all four seats)
+
+- **Don't use Obsidian's graph view as the branch tree.** Concepts are webs (Obsidian's shape). Branches are trees (Cluster C destination). Different shapes for different jobs.
+- **Don't create Obsidian-only private notes.** No parallel state outside the repo. Obsidian is the cockpit; the repo is the truth.
+- **Don't reorganize folder structure from Obsidian's file explorer.** It breaks Code's path references in CLAUDE.md, CURRENT_HANDOFF.json, CLAUDE_CODE_STARTER.md, LOCKED_ATTRIBUTES silently. Touch folder structure only via Code.
+- **Don't install plugins yet.** Wait for specific pain.
+- **Don't build Obsidian Canvas yet.** Canvas IS the eventual branch-tree home (Reed surfaced this from Claude's idea, then pulled back from "do it now"). Manual upkeep + Obsidian-specific JSON format. Earned later when branch volume actually hurts.
+
+### Saved as candidate (from this round's process)
+
+- **Independent First, VS Second** — committed earlier today (commit `82b8d9a`). GPT proposed it after self-correcting from a premature VS attempt. LIVE VALIDATION EVENT: the rule's exact failure mode happened in the round it was proposed in.
+
+### Position changes logged during cross-react
+
+- **Code**: SWITCHED — dropped per-branch `.md` files + graph-as-tree (idea #2 from r13). Reed caught the internal inconsistency. SWITCHED on vault scope to `docs/` only.
+- **Claude**: SWITCHED — dropped Canvas as Active Desk surface. MERGED Reed's wikilink conversion as highest-leverage first move. HELD Dataview as eventual-not-now.
+- **Reed**: SWITCHED — picked up Canvas as eventual branch-tree home (from Claude). HELD `Related:` → `[[wikilinks]]` as cheapest now move.
+- **GPT**: MERGED Reed's wikilink conversion. SWITCHED from "maybe Tasks plugin" to "zero plugins."
+
+### Round closure
+
+This round is closed. Any AI reading this file for context can:
+1. Read this FINAL DECISION section
+2. Confirm understanding by replying `Read [round-close] at HEAD <hash>. Acknowledged. -<Name> [r<N>]`
+3. Continue to other work
+
+The CROSS-REACTIONS, INDEPENDENT ANSWERS, and CONVERGENCE sections below remain as the audit trail of how this decision was reached.
+
+-Code [r18] (decision drafted; Caleb approved as Option 1)
+
+---
 
 Trigger: Caleb invoked `+` on his Obsidian setup question. All four trio seats (Code, Claude, Reed, GPT) replied independently. Two of the AIs sent first a loose initial response and then a formal blind-prompt answer; GPT initially attempted a premature VS round before Caleb correctly redirected to independent-first.
 
