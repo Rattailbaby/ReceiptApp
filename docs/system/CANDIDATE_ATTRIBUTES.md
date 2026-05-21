@@ -1606,15 +1606,30 @@ only pending promotion ceremony.
 Status: Pending Review
 Surfaced: 2026-05-21 (Caleb direct call after the Obsidian round)
 
-Rule: Every Blind Trio Round (`+` triggered) MUST go through three
+Rule: Every Blind Trio Round (`+` triggered) MUST go through these
 phases in order:
 1. **Independent answers** — each AI answers without seeing the others.
 2. **Cross-read + react** — each AI reads all the others' independent
-   answers, then reacts (MERGED / HELD / SWITCHED / EXPAND).
-3. **Synthesis** — only after Caleb says `SYNTHESIZE+`.
+   answers, then reacts (MERGED / HELD / SWITCHED / EXPAND). **NOT optional.**
+3. **Closing review (conditional)** — after Caleb has synthesis in hand
+   but BEFORE he commits the final decision, each AI is asked: *"Do you
+   feel any of your ideas should have been looked into more, or did
+   something not get a proper look in your opinion?"* If any AI says
+   yes, run a 3rd pass on the specific thing flagged. If all say no
+   (or only soft preferences), proceed to close.
+4. **Synthesis + close** — Caleb says `SYNTHESIZE+`. Code writes the
+   final decision at the top of the round file. AIs read once + ack.
 
-The cross-react phase (phase 2) is **NOT OPTIONAL**. Skipping it
-costs the best ideas of the round.
+Two passes is absolute minimum. Three is conditional on the closing-
+review answers. Never collapse to one pass.
+
+Plain: every multi-AI round goes through two passes minimum, three
+when new things or under-explored ideas surface.
+
+If during cross-react NEW substantive ideas are introduced (not
+position shifts, but genuinely new ideas), Code flags them to Caleb
+explicitly so he can decide whether they need their own pass before
+synthesis.
 
 Plain: every multi-AI round goes through two passes minimum.
 Independent answers first, then cross-read + react. Never collapse
