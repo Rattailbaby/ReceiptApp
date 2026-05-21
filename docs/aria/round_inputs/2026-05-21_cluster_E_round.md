@@ -320,10 +320,24 @@ Reed's Convergence Trap flag on the "highest-leverage" claim is the most-importa
 
 ---
 
-## Pending
+## Pending — Cross-react phase (per new "Cross-React Always Required" candidate, 2026-05-21)
 
-Cross-react phase OR straight to SYNTHESIZE+ — Caleb's call.
+Per Caleb's call 2026-05-21: cross-react is always required, not optional. Saved as candidate rule (CANDIDATE_ATTRIBUTES.md).
 
-Cross-react gives each AI a chance to react to the others' framing. Worth it for the naming question (real disagreement) and Reed's Convergence Trap flag (challenges the "highest-leverage" framing GPT and Claude endorsed).
+## Caleb's name candidates (added 2026-05-21 — to be reacted to in cross-react phase)
 
-Straight to synthesis is faster and may be sufficient given the strong convergence on the substantive build.
+Caleb proposed his own name list for the rejection file (instead of GPT's "REJECTED_APPROACHES" or Claude's "GRAVEYARD" or Reed's "Closed Doors / Dead Ends"):
+
+- **Limbo** ← Code's pick from Caleb's list. Reasoning: matches the file's resurrection mechanic ("signal it's coming back"). Things in limbo are suspended, can return. Compare: graveyard/void/dungeon all imply finality, fighting the concept.
+- Purgatory
+- Lost and Found
+- The Basement
+- The Dungeon
+- The Void (Caleb's tentative lean, but flagged as having the same fight-the-concept problem as GRAVEYARD)
+
+Cross-react AIs should react to:
+1. Each others' independent reactions above
+2. Caleb's name list + Code's "Limbo" pick
+3. Whether their position changes given everything they now see
+
+File path proposed if Limbo wins: `docs/system/LIMBO.md`

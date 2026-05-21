@@ -1602,6 +1602,62 @@ only pending promotion ceremony.
 
 ---
 
+### Candidate: Cross-React Always Required on Blind Trio Rounds
+Status: Pending Review
+Surfaced: 2026-05-21 (Caleb direct call after the Obsidian round)
+
+Rule: Every Blind Trio Round (`+` triggered) MUST go through three
+phases in order:
+1. **Independent answers** — each AI answers without seeing the others.
+2. **Cross-read + react** — each AI reads all the others' independent
+   answers, then reacts (MERGED / HELD / SWITCHED / EXPAND).
+3. **Synthesis** — only after Caleb says `SYNTHESIZE+`.
+
+The cross-react phase (phase 2) is **NOT OPTIONAL**. Skipping it
+costs the best ideas of the round.
+
+Plain: every multi-AI round goes through two passes minimum.
+Independent answers first, then cross-read + react. Never collapse
+to one pass.
+
+Why: AIs build on each other's ideas in the second pass. Reed
+explicitly picks up Claude's Canvas insight in the Obsidian round
+cross-react — that breakthrough only happens because the second pass
+exists. Claude pulls back from Canvas-as-Active-Desk in its own
+cross-react after seeing Reed's framing. GPT switches plugin
+position. The breakthroughs are second-pass products, not first-
+pass.
+
+Caleb's words 2026-05-21: "the llms can see the other llms thoughts
+so they can maybe come up with better ideas off of those ideas, and
+build on them or expand or change them to work better etc... the
+second pass is alwasys nessesary to get the best ideas out of
+everyone."
+
+How to apply: Code defaults to cross-react after independent answers
+land. Don't ask "cross-react or synthesize?" — assume cross-react.
+Only skip if Caleb explicitly says "skip cross-react, go to
+synthesize."
+
+Connects to: Independent First VS Second (the partner rule —
+independent FIRST, then cross-react and VS).
+
+LIVE VALIDATION EVENTS:
+- 2026-05-21 Obsidian round: Reed picked up Canvas from Claude's
+  first response, refined it (Canvas IS the branch tree but manual
+  upkeep so defer). Claude withdrew Canvas-as-Active-Desk after
+  reading own response in cross-read. GPT switched plugin position.
+  None of these would have happened without phase 2.
+- Cluster B (no formal cross-react): convergence was straightforward
+  but the build's deeper "DESK naming" flag came from later session
+  use, not the round itself — suggesting phase 2 might have caught
+  it earlier.
+
+Surfaced + endorsed by Caleb 2026-05-21. Save-only pending promotion
+ceremony.
+
+---
+
 ### Candidate: Quota Is Not Permission
 Status: Pending Review
 Surfaced: 2026-05-19 (GPT-proposed after substrate VS round + feature
