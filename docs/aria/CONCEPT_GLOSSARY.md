@@ -273,14 +273,27 @@ rather than inventing a date.
 - **Related:** Making Cognition Traversable Without Flattening It.
 - **Status:** Idea (ARIA web node).
 
-### Response numbering convention (r1 / p1 / -Code [rN])
-- **Plain meaning:** Each Code response in a session gets a sequential number (`r1`, `r2`, `r3`...) so Caleb can refer to a specific past response by name. Prompts inside a response get sub-tags (`[p1]`, `[p2]`...) so a specific prompt within a response is addressable. Signature line becomes `-Code [r<N>]`.
-- **Why:** Long sessions produce many responses with multiple prompts each. When Caleb sends multiple messages or pastes consecutive things, there's no easy way to point at a specific past prompt or response. Numbering fixes that.
-- **How Caleb uses it:** "use the prompt in r3" / "your [p2] from r47" / "in r12 you said..."
-- **How Code uses it:** End each response with the signature `-Code [r<N>]`. Tag prompts inside with `[p1]`, `[p2]`, etc. Reset response numbers at every `/clear`.
-- **Other AIs:** Lightly encouraged to do the same (`-GPT [r1]`, `-Reed [r1]`) but not enforced. When relayed through Code, Code can stamp them if needed.
-- **Born from:** Caleb noticing 2026-05-20 that consecutive messages got hard to track when responses had multiple sections.
-- **Status:** Convention starting r1 of this session post-2026-05-20.
+### Response numbering convention (r / p / p.X / c — flimsy, fleshing out incrementally)
+- **Plain meaning:** Conversation turns get tagged so Caleb can reference past exchanges by name. Each Code response gets a sequential number (`r1`, `r2`...). Prompts inside a response get sub-tags (`[p1]`, `[p2]`...). Sub-prompts that EXTEND a prior prompt get `[p1.1]`, `[p1.2]`. Caleb-direct casual chat with a single AI (outside a structured round) gets `[c<N>]` with optional one-word descriptor.
+- **Why:** Long sessions produce many responses with multiple prompts each. Cross-react prompts extend prior prompts. Casual chat doesn't fit the prompt/response shape. Without numbering, references collapse to "you said earlier" — useless across long sessions.
+- **The letters:**
+  - **`r<N>`** — response (Code's responses to Caleb's messages, or any AI's response to a formal prompt). Reset at `/clear`.
+  - **`p<N>`** — prompt (formal prompt inside a round, written by Code for Caleb to relay).
+  - **`p<N>.<M>`** — sub-prompt extending a prior prompt (cross-react, follow-on edits within the same process). NOT a new prompt — same lineage.
+  - **`c<N>`** — Caleb-direct casual chat with a single AI outside a structured round. Optional descriptor: `c3-obsidian`, `c7-naming`.
+- **How Caleb uses it:** "use the prompt in r3" / "your [p2] from r47" / "in r12 you said..." / "the [p1.1] follow-up from [r24]" / "your [c3-obsidian] thing"
+- **How Code uses it:** End each response with the signature `-Code [r<N>]`. Tag prompts inside with `[p1]`, `[p2]`, etc. Cross-react and follow-on prompts use `[p1.1]`, `[p1.2]`. Reset response numbers at every `/clear`.
+- **When AIs reply:** they should stamp `for [pX.X] in [rY]` at the top of their reply so the prompt they're answering is anchored. Code reminds them in the prompt itself.
+- **SIGNATURE RULE — REQUIRED on every response, no exceptions** (strengthened 2026-05-21): Every AI signs `-<Name> [r<N>]` (or `[c<N>]` for casual chat) at the end of every response, every phase, every time. Independent answers, cross-react, closing review, ack, casual chat — all of it. AIs were forgetting this, making cross-paste attribution painful. Code reminds them in every prompt. For GPT and Claude, the rule belongs in their platform-side project rules; for Reed, REED_ROLE.md already states it.
+- **Born from:** Caleb noticing 2026-05-20 that consecutive messages got hard to track. Sub-prompt convention added 2026-05-21 after a cross-react prompt was tagged `[p1]` when it should have been `[p1.1]`. `c<N>` added 2026-05-21 for casual side-chat that isn't a structured prompt/response. Caleb's words on the system: *"the system is kind of flimysy we can flesh it out LATER just make it c for now."*
+- **Status:** Convention active, marked flimsy/iterating. Will refine when real pain surfaces.
+
+### Don't anchor cross-react AIs with Code's recommendations
+- **Plain meaning:** When AIs are about to do a cross-react pass (reading each other's answers + reacting), Code MUST NOT include its own "pick" or "lean" or "recommendation" in the file or prompt the AIs see. Anchoring biases their reaction. Code's picks/leans go in Code-to-Caleb chat ONLY, never in files AIs will read.
+- **Why:** A round's value comes from independent reasoning compounding through cross-read. If Code's pick is visible to them, they either anchor on it or work to push back against it — either way, their reasoning is compromised.
+- **Born from:** 2026-05-21 Cluster E cross-react. Code added "Code's pick from Caleb's list - Limbo" into the round file before the cross-react. All three AIs converged on Limbo. They might have reached it independently anyway, but Code's pick made it easier than it should have been. Caleb caught it: "dont give your recommendations and stuff like that in the cross react, they should come to disisions naturally."
+- **How to apply:** Round files document AI reactions + Caleb's input only. Code's analysis/picks/leans live in chat to Caleb, not in committed files until AFTER synthesis closes the round.
+- **Status:** Convention active. Pending formal save as candidate rule.
 
 ### later / q / queue (trigger)
 - **Plain meaning:** A shorthand trigger Caleb uses when he wants to defer a CONCRETE future task to surface later when current work closes. Distinct from `soc` (fuzzy idea, no concrete task) and `park` (focus shift). Adds an entry to ACTIVE_DESK.md's QUEUE section.
