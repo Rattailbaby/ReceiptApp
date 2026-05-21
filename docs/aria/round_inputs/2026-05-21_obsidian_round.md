@@ -1,6 +1,6 @@
 # ROUND 2026-05-21 — Obsidian utilization (+ triggered by Caleb)
 
-Round status: **READY FOR SYNTHESIS** (awaiting Caleb's `SYNTHESIZE+`)
+Round status: **CROSS-REACTIONS LANDED — READY FOR FINAL DECISION** (awaiting Caleb approval)
 
 Trigger: Caleb invoked `+` on his Obsidian setup question. All four trio seats (Code, Claude, Reed, GPT) replied independently. Two of the AIs sent first a loose initial response and then a formal blind-prompt answer; GPT initially attempted a premature VS round before Caleb correctly redirected to independent-first.
 
@@ -390,3 +390,123 @@ Distinctions:
 GPT proposed saving "Independent First, VS Second" as a candidate rule, validated by GPT's own initial mistake (premature VS). Code will save this candidate alongside the round commit.
 
 When Caleb says `SYNTHESIZE+`, Code writes the VS round comparing all four positions and proposes the action (most likely a single Code prompt to convert Concept Glossary + add a small set of wikilinks to ACTIVE_DESK).
+
+---
+
+## CROSS-REACTIONS (all three AIs reacted to each others' answers — Phase 2 of the round)
+
+Per the workflow Caleb specified in r15 and the new "Independent First, VS Second" candidate: now that everyone has seen the full set, each AI did MERGED / HELD / SWITCHED comparisons.
+
+---
+
+### Reed [r3] — cross-reaction (Read at HEAD `82b8d9a`)
+
+> Reading the round file in full before reacting. The round file doesn't exist in my sandbox, and my HEAD is `9a00d01`, not `82b8d9a`. Let me verify before concluding — checking the directory, the commit, and sandbox sync state. Confirmed: this is a real discrepancy, not a stale-read on my part. Let me check the remote to determine whether the commit was never pushed vs. my sandbox being behind.
+>
+> My sandbox was simply stale — Code did push `82b8d9a` to `origin/main`. After fetching, the commit exists. My working tree is still at `9a00d01`, but I can read the file from the committed object without touching the working tree (no checkout/pull needed).
+>
+> Read the full round at `82b8d9a` (fetched origin/main and read the file from the committed object — my working tree is still at `9a00d01`, so I read via `git show 82b8d9a:...`, no checkout). Reacting now that I've actually seen all four seats.
+>
+> **1. Strongest insight I did NOT have — Claude's Canvas.**
+> Claude's `ACTIVE_DESK.canvas` idea is the strongest thing in the round and it changes my position. I argued graph view can't represent the branch tree because it's auto-laid-out and undirected — and I left the tree as "build later." I missed that Obsidian *Canvas* already solves exactly that: manual spatial placement plus directed arrows. Canvas is a tree surface you control by hand; graph view is a web surface the engine controls. That cleanly resolves the tree-vs-web split all four of us flagged but none of us actually closed: **graph view = the concept web, Canvas = the branch tree.** None of the rest of us saw Canvas.
+>
+> **2. Convergence I agree with.**
+> Don't conflate graph view with the Cluster C branch tree (all four). Start with minimal/zero plugins. Checkboxes are the "Caleb reviewed → archivable" signal. Watch for Obsidian↔Code write collisions. Mobile Obsidian is a partial phone answer, read/check only. Treat the real docs files as the vault — no parallel or private state the AIs can't see.
+>
+> **3. Where I hold a delta — against Code [r13] idea #2.**
+> Code's strongest lean (per-branch `.md` files linked by `[[wikilinks]]`, "Obsidian's graph IS the branch tree") is the one thing I'll push back on, and it's internally inconsistent: Code is *also* counted in the convergence against conflating graph-with-tree. Even with one file per branch, graph view stays force-directed and undirected — you'd get a *web of branch files*, not a causal/temporal tree. It reproduces the exact misshaping we all warned against. The correct vehicle for branches-now is Claude's Canvas (manual + directed), not the graph. Minor second delta: I hold against Claude's *Dataview-now* — Canvas is core and needs no plugin, so my zero-plugins-to-start position survives intact; Dataview still waits for a real pain. And on vault scope I lean GPT (`docs/` only, graph filtered to `docs/aria/`) over Claude/Code's whole-repo, so the glossary graph isn't drowned in READMEs.
+>
+> **4. Position updates.**
+> - Branch-tree vehicle: **SWITCHED** — from "graph can't, build later" to "Canvas is the right shape" (merged Claude's insight). But see the caveat below.
+> - "Build it now?": **HELD** — Canvas is manual-maintenance: every `park`/`back` means someone hand-updates the canvas, and `.canvas` is Obsidian-specific JSON (semi-private state, against GPT's warning). So Canvas is the *earned-later* branch surface, not the now move.
+> - `Related:` → `[[wikilinks]]` for the concept web: **HELD** — still the cheapest highest-leverage now move; it's auto-maintaining where Canvas isn't.
+> - Vault scope: **MERGED** toward GPT (`docs/`).
+> - Write-collision caution: **HELD** — and it just validated itself live: my sandbox was stale at `9a00d01` and I had to fetch to even see this round. That's the exact "stale content / git-seam lag" risk from my blind answer #5, happening to me. The mitigation (Code states HEAD + changed files in chat every commit) is now load-bearing, not theoretical.
+>
+> **5. Final recommendation.**
+> Run **two surfaces, sequenced by cost.** Now: convert `CONCEPT_GLOSSARY.md`'s `Related:` fields to `[[wikilinks]]` (one scoped Code edit) and open `docs/` as the vault with graph filtered to `docs/aria/` — that gives the concept *web* for free and auto-maintaining. Use checkboxes for DONE acknowledgment immediately. Keep plugins at zero. **Defer** the branch *tree*: adopt Claude's Canvas as its eventual home (it's the only vehicle here that can show causal direction), but don't build it until branch volume actually hurts, because it's manual upkeep and Obsidian-specific. Explicitly do **not** use graph view as the branch tree (Code idea #2). And save GPT's "Independent First, VS Second" as a candidate — its own origin proves it. The whole thing stays a cockpit over repo truth, never a second brain.
+>
+> -Reed [r3]
+
+---
+
+### Claude [r2] — cross-reaction
+
+> Cross-read complete. Full round file in front of me via the pasted document. HEAD `82b8d9a` stamped.
+>
+> **1. Strongest insight from another AI that I didn't have.**
+> Reed: convert `Related:` plain-text fields in `CONCEPT_GLOSSARY.md` to `[[wikilinks]]` via a single scoped Code prompt. One edit, one file, 30+ Concept Cards become navigable, backlinks panel activates, graph view populates with real ARIA concept topology — all simultaneously. I mentioned Dataview as the high-leverage move. Reed's move is higher leverage because it costs almost nothing and the relationships are already written. I missed it entirely.
+>
+> **2. Agreement on convergence points.**
+> Don't conflate Obsidian graph with Cluster C's branch tree — all four said it, the reasoning is sound, hold the line. Checkboxes as "Caleb reviewed / Code can archive" is the right signal. Mobile Obsidian is a partial win for passive read/check, not the real phone form factor answer. No parallel private state outside the repo.
+>
+> **3. Disagreements / deltas worth holding.**
+> Against GPT on plugins: GPT said "only Tasks if checkbox workflow becomes real" and skipped Dataview entirely. I still think Dataview is worth having once the card format is stable — querying BUILD-NOW items across round files is a real use case that would otherwise require Code prompts for something Caleb should be able to do himself. Not now, but sooner than GPT implies.
+>
+> Against Code on vault scope: Code says open the whole ReceiptApp folder. GPT and Reed say `docs/` only. I lean `docs/` only — the graph is noise if it's mapping `node_modules` adjacency. Caleb's use case is ARIA navigation, not repo archaeology.
+>
+> Against myself on Canvas: I was the only one who mentioned Obsidian Canvas as the Active Desk surface. Nobody else touched it. After reading all four, I think Canvas is a distraction right now — it adds a surface that Code can't easily write to predictably. ACTIVE_DESK.md as a flat markdown file is cleaner for the seam. Pulling Canvas back.
+>
+> **4. Position updates.**
+> - SWITCHED: Canvas as Active Desk surface → drop it, flat .md is better for the Code/Obsidian seam.
+> - MERGED: Reed's `[[wikilinks]]` conversion is the highest-leverage first move, added to my position.
+> - HELD: Dataview eventually, against GPT's "almost none."
+> - HELD: `docs/` only as vault scope, against Code's whole-repo suggestion.
+>
+> **5. Final recommendation.**
+> Two moves, in order. First: have Code convert `Related:` fields in `CONCEPT_GLOSSARY.md` to `[[wikilinks]]` — single scoped prompt, zero logic change, activates graph view across the real ARIA concept layer immediately. Second: pin `docs/aria/live/ACTIVE_DESK.md` in Obsidian with vault scoped to `docs/` only, use it as the live desk with checkbox write-back as the reviewed signal. That's it for now — no Canvas, no plugins yet, no branch `.md` files until the pain is real. Everything else (Dataview, Templater, mobile sync, branch-per-file graph) is a deferred add that earns its place only when specific friction appears.
+>
+> -Claude [r2]
+
+---
+
+### GPT [r3] — cross-reaction (Read at HEAD `82b8d9a`)
+
+> **1. Single strongest insight from another AI**
+> **Reed's `Related:` → `[[wikilinks]]` idea is the strongest thing I did not have.** Reed's point was that the Concept Glossary already contains relationship data in plain text, and one scoped Code edit could make Obsidian graph/backlinks useful immediately by turning those relationships into actual links. That is better than my "add a few links to Active Desk" idea because it activates a whole existing layer instead of manually sprinkling links.
+>
+> **2. Where I agree with the convergence points**
+> I agree Obsidian graph should **not** be treated as the Cluster C branch tree. It is a concept/file link web, while branch navigation is causal and temporal.
+> I agree Obsidian should be a **human cockpit**, not the source of truth. The source of truth remains committed repo markdown.
+> I agree checkboxes are the cleanest immediate Obsidian win because they make Caleb-reviewed / done acknowledgement real.
+> I agree mobile Obsidian is a useful partial win for reading/checking Active Desk, not the final ARIA phone interface.
+> I agree plugin restraint is right. Start with core Obsidian and add only when a repeated pain appears.
+> I agree write-collision risk is real, so Code must remain git-state narrator and sole committer.
+>
+> **3. Where I disagree or hold a real delta**
+> I disagree with **Code's per-branch `.md` files as a near-term move**. It might become useful later, but right now it risks file sprawl and could prematurely force the branch tree into Obsidian's graph. Branch Cards inside Active Desk are still the safer first test.
+> I disagree with **Claude's "install Dataview + Templater now"** recommendation. Those are powerful, but they add maintenance before the core desk behavior is proven. Reed is closer: zero plugins first.
+> I disagree with opening the **whole ReceiptApp repo** as the Obsidian vault. Caleb already saw why: hundreds of README files and noise. Use `docs/` as the vault unless a specific reason proves otherwise.
+> I also hold against my own earlier "add links to Active Desk" idea slightly. It is okay, but Reed's glossary-link conversion is the cleaner first graph experiment.
+>
+> **4. Updates to my position**
+> **MERGED:** Obsidian as cockpit + Reed's glossary wikilinks. My original cockpit idea stays, but the graph experiment should start with the Concept Glossary, not Active Desk link clutter.
+> **HELD:** Active Desk remains the main Obsidian surface. Keep `ACTIVE_DESK.md` pinned and use checkbox write-back for review/done.
+> **SWITCHED:** Plugins. I move from "maybe Tasks soon" to "zero plugins until a specific pain appears." Built-in checkboxes, links, backlinks, folding, search, and graph are enough.
+> **HELD:** Obsidian graph is a compass, not the ARIA web and not the branch tree.
+> **MERGED:** Code must add git-state visibility in chat because Caleb will not be watching VS Code. That means changed files, last HEAD, dirty status when relevant, and what Code intends to commit.
+>
+> **5. Final recommendation**
+> Use Obsidian narrowly: open `ReceiptApp/docs` as the vault, pin `aria/live/ACTIVE_DESK.md`, use checkboxes as Caleb-reviewed signals, and let Code remain the only committer and git narrator. For graph value, do **one scoped experiment**: have Code convert `Related:` entries in `docs/aria/CONCEPT_GLOSSARY.md` into `[[wikilinks]]`, because that activates Obsidian backlinks/graph from real existing concept relationships without creating parallel notes. Do **not** add plugins, do **not** use Obsidian graph as the branch tree, do **not** reorganize folders from Obsidian, and do **not** create private Obsidian-only ARIA notes. Obsidian is the cockpit; the repo is the truth; Code is still the builder.
+>
+> -GPT [r3]
+
+---
+
+## Cross-reaction convergence (factual, all three AIs after seeing each others' answers)
+
+- **HIGHEST-LEVERAGE FIRST MOVE: Reed's `Related:` → `[[wikilinks]]` conversion in `CONCEPT_GLOSSARY.md`** — all three independently endorsed after cross-read. One scoped Code edit. Activates graph view, backlinks, hover across 30+ Concept Cards.
+- **VAULT SCOPE: `docs/` only** — Claude switched to this; Reed merged toward GPT's original; GPT held. Code (r13) said whole-repo. Three-vs-one delta in favor of `docs/`.
+- **PLUGINS: zero to start** — Claude pulled back from "install Dataview now" to "Dataview eventually, not now." GPT switched from "maybe Tasks" to "zero." Reed held. All three now aligned: zero plugins until specific pain.
+- **CANVAS: deferred** — Reed initially merged Claude's Canvas-as-branch-tree insight but then pulled back because of manual maintenance + Obsidian-specific JSON. Claude then withdrew Canvas entirely. Canvas is now: *eventual branch-tree home, NOT now*.
+- **CODE [r13] IDEA #2 (per-branch .md + graph as tree): REJECTED by all three cross-reactors** — Reed and GPT both explicitly named it as the wrong move; Claude implied agreement by not endorsing branch-per-file. The internal inconsistency Reed spotted (Code argued against graph-as-tree elsewhere then proposed it as #2) is genuine. Code's position should switch.
+- **GIT-STATE VISIBILITY: Code's responsibility** — all three say Code must narrate git state in chat after every commit (changed files, HEAD, dirty status). Replaces the passive awareness lost by leaving VS Code.
+- **NO PARALLEL/PRIVATE STATE** — all three say Obsidian is the cockpit, repo is the truth, no Obsidian-only notes.
+
+## Code self-correction after cross-read
+
+Reed correctly caught Code's internal inconsistency: arguing against graph-as-tree elsewhere then proposing per-branch `.md` files + graph as the branch tree in r13 idea #2. **SWITCHED — Code drops idea #2.** Graph view is not the branch tree. Canvas is the eventual home (Reed's insight, Claude's original mention). For now, branches stay inline in ACTIVE_DESK.md as Cluster C decided.
+
+Also **SWITCHED on vault scope: docs/ only**, not whole ReceiptApp folder. Three-vs-one delta is real and all three reasons are valid (less noise, focused graph, ARIA-relevant content).
+
+-Code [r17]
