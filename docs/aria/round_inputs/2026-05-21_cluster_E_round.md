@@ -555,3 +555,63 @@ Caleb added more name candidates after the cross-react was done — these have N
 Caleb's own framing for the addition: *"something that implies potential, dormant energy, and the possibility of remixing old ideas into something new"* — pushes the file away from "trash" framing toward "potential" framing.
 
 These deserve consideration before SYNTHESIZE+. Caleb's call: take a quick AI lap on the new names, or pick directly.
+
+**Caleb picked Junk Drawer directly** 2026-05-21. Built in commit `4ba0c98`.
+
+---
+
+## CLOSING REVIEW (Phase 3 — per the cross-react candidate rule, conditional third pass)
+
+All three AIs read the synthesis + built file + read-hook, then answered the closing-review question.
+
+### Reed [r9] for [p1] in [r26]
+
+> Closes clean on the build itself; flagging the read-hook coverage gap as the one real thing to close before this is truly "live" across the trio.
+>
+> The file's entire stated purpose is *cross-seat* AI continuity ("new models, new sessions... resurface rejected approaches"), but the read-hook was added only to `REED_ROLE.md` — so right now JUNK_DRAWER.md will only ever be read by Reed, while two of its three seed entries originated with GPT (Gemini) and Code (wikilinks).
+>
+> The file is most needed by the seats that currently aren't hooked to read it. Tightly-scoped 4th pass: at minimum, add JUNK_DRAWER.md to CLAUDE.md's "SYSTEM FILES READING RULE" list so PowerShell Code reads it. Note GPT/Claude project-rule updates as the handoff-step home.
+>
+> One tiny aside, not worth a pass: the Gemini entry is `rejected-for-now` while Caleb's "terrible and untrustworthy" reads closer to a hard `rejected` — leave it, the softer status is the safer default.
+>
+> -Reed [r9]
+
+### GPT [r25]
+
+> Round closes clean for me.
+>
+> I have one note for later, not a blocker: JUNK_DRAWER.md should eventually be added to the grounding list for GPT / Planner and Claude / Sensemaker too, not only Reed, because the failure mode it prevents is cross-AI. But Reed was the right first hook because Reed is the repo-aware reviewer, and adding more grounding hooks can be handled after this proves useful.
+>
+> No issue with the final decision. The name Junk Drawer is better than my Rejected Approaches because it matches Caleb's actual language while the subtitle keeps the purpose clear. The built file keeps the important parts: forward-only, no backfill, Status, and "signal it is coming back."
+>
+> -GPT [r25]
+
+### Claude [r5] for [p1] in [r26]
+
+> Closes clean, with a note for later.
+>
+> The file is exactly right. The Status field absorbs the CHALLENGED mechanism cleanly without another file. The three seed entries are precise. The naming provenance in the file is accurate and the Caleb-word-wins note is worth having there.
+>
+> The note: the read-hook was added to `REED_ROLE.md` only. Claude and GPT don't have a grounding file equivalent to REED_ROLE.md — so the "read JUNK_DRAWER.md at session start before proposing architecture" instruction currently only fires when Reed is active. When I start a new session, nothing points me to it automatically; same for GPT. Not urgent — Caleb can manually surface it when relevant — but if JUNK_DRAWER grows to 10+ entries, the hook-gap will start to matter. Worth a future candidate: add JUNK_DRAWER.md to whatever session-start routing exists for Claude and GPT, not just Reed.
+>
+> That's the only thing. Round closes clean on substance.
+>
+> -Claude [r5]
+
+---
+
+## 4TH-PASS RESPONSE (Code, authorized by Caleb "yes do all that 123" — 2026-05-21)
+
+Reed flagged a specific catch — read-hook coverage. GPT and Claude softly agreed (note-for-later, not blocker). All three converged on the same diagnosis: JUNK_DRAWER is in Reed's grounding list but not Code's, GPT's, or Claude's. The file's purpose is cross-AI continuity; the hook needs to cover the seats that DO the proposing the file is warning against.
+
+Fix applied (commit pending — this section is the synthesis record):
+
+1. **CLAUDE.md updated** — added `docs/system/JUNK_DRAWER.md` to the "SYSTEM FILES READING RULE" list. Now Code reads it at session start. Code re-proposed the in-file-wikilinks idea this session (entry #3) — this hook closes the gap directly.
+
+2. **JUNK_DRAWER.md Gemini entry softened** — Caleb stated 2026-05-21 *"i dont care to use gemini for time to time when needed."* Entry retitled to "Gemini as a Standing Seat in the Trio" (specifies the standing role is what's rejected, not occasional ad-hoc use). Clarification note added under the entry.
+
+3. **GPT and Claude grounding hooks** — these are external to the repo (in each AI's platform-side project rules). Caleb's manual handoff step. GPT has automatic repo read access via the GitHub tool, so a session-start prompt referring it to read JUNK_DRAWER works without file upload. Claude (chat) requires Caleb to manually upload or surface the file content, since Claude.ai's GitHub MCP isn't enabled yet — Caleb's call whether to enable it. This asymmetry recorded in CROSS_AI_NOTES for the AI-access map.
+
+### Round closure ack
+
+This is the final ack section. All three AIs read this round-close at HEAD (post-commit) and acknowledge with one short line: *"Round [r#] closed clean at HEAD <hash>. -<Name> [r<N>]"* — then the round is officially closed and we move to Cluster F.

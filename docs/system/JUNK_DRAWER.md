@@ -39,14 +39,16 @@ If new evidence appears, set Status to `challenge-open` and add an *italic line 
 
 ## Seed entries
 
-### Gemini as Cold Critic in the Trio
+### Gemini as a Standing Seat in the Trio
 
-**Rejected:** 2026-05-19
-**The idea:** Add Gemini as a fourth AI seat for cold-critic / adversarial-pressure duty alongside GPT, Claude, and Code.
+**Rejected:** 2026-05-19 (position softened 2026-05-21 — see note)
+**The idea:** Add Gemini as a fourth AI seat for cold-critic / adversarial-pressure duty alongside GPT, Claude, and Code, with standing access to project state.
 **Why it seemed right:** A different model with no relational history might catch blind spots the established trio misses.
-**Why it's wrong for this project right now:** Caleb explicitly vetoed Gemini 2026-05-19 — "terrible and untrustworthy" — and trust is non-negotiable for a role with read access to project state. Cold-critic function is already served by the Blind Trio Round + cross-react discipline.
-**Signal it is coming back:** Any proposal to add a "devil's advocate" AI, a "fresh perspective" from a new model, a "stress test pass" from an external AI, or Gemini in any standing role.
+**Why it's wrong for this project right now:** What's rejected is a *standing trio role*, not occasional ad-hoc use. As a standing seat, Gemini would have read access to project state on a recurring basis; Caleb judges Gemini unreliable enough that this risk isn't worth the marginal cold-critic value (Blind Trio Round + cross-react discipline already provides cold-critic function). Occasional ad-hoc use is fine — see clarification below.
+**Signal it is coming back:** Any proposal to add Gemini as a permanent seat, standing reviewer, fourth member of the trio, or default outside lens — anything implying ongoing access to project state.
 **Status:** rejected-for-now
+
+> *Clarification 2026-05-21:* Caleb stated *"i dont care to use gemini for time to time when needed."* Original wording "terrible and untrustworthy" (2026-05-19) was about Gemini as a standing role. Occasional one-off use (e.g., a single targeted lookup, screenshot analysis, broad comparison) is acceptable. This entry's veto applies to the standing-seat shape only.
 
 ### AI Self-Executing the Next Step
 

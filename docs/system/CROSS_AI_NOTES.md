@@ -307,6 +307,19 @@ The setup script is the strongest layer Caleb actually controls.
 **Canonical setup script lives in the repo:**
 `docs/system/REED_SETUP_SCRIPT.sh`
 
+**AI file-access asymmetry (recorded 2026-05-21):**
+
+| AI | File access to repo |
+|---|---|
+| **Code (PowerShell)** | Full read/write/commit/push via local git. Sole executor. |
+| **Reed (Claude Code Web)** | Read-only via GitHub Apps integration. Reads the repo natively when pointed at a path. |
+| **GPT (ChatGPT with GitHub tool)** | Read-only via GitHub Apps integration. Reads any file Caleb references by path automatically. No manual upload needed. |
+| **Claude (claude.ai chat)** | NO automatic GitHub access enabled. **Caleb must manually upload / paste / surface file content** when Claude needs to read a repo file. Claude.ai's GitHub MCP connector is available but not turned on in Caleb's setup (as of 2026-05-21). |
+
+**Implication for cross-AI rounds:** when a round file needs to be read by all AIs, GPT and Reed get it automatically from the repo at the given HEAD; Claude requires Caleb to paste the file content into the chat manually. This is a real coordination cost.
+
+**Future option (parked):** enabling Claude.ai's GitHub MCP connector would give Claude the same automatic repo read access GPT has. Tradeoff vs. setup overhead — Caleb's call when relevant.
+
 If REED_ROLE.md changes, the setup script needs to be updated in the
 repo AND re-pasted into Reed's environment settings. They're paired
 artifacts.
