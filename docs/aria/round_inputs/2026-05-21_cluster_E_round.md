@@ -1,4 +1,49 @@
-# ROUND 2026-05-21 — Cluster E reaction (Rejected approaches / GRAVEYARD)
+# ROUND 2026-05-21 — Cluster E reaction (Rejected approaches / Junk Drawer)
+
+---
+
+## ✅ FINAL DECISION (Caleb approved 2026-05-21 after independent + cross-react)
+
+Read this section. The rest of the file is the trail.
+
+### Built (this commit)
+
+1. **`docs/system/JUNK_DRAWER.md`** — created with the merged format:
+   - Reed's fixed-field entry structure
+   - GPT's per-entry `Status:` field (`rejected / rejected-for-now / superseded / challenge-open`) — absorbs both standalone-CHALLENGED.md and Claude's section-style valve; resolves the items 62-vs-65 tension cleanly
+   - Top of file: plain-English subtitle ("rejected approaches that might be useful later") per Reed's caveat that Caleb's-word-on-cover + self-explaining-inside
+   - Three seed entries from this session's live validation events (Gemini-after-veto, AI self-executing, in-file wikilinks)
+   - Forward-only; no backfill required; opportunistic only
+
+2. **`docs/system/REED_ROLE.md`** — JUNK_DRAWER.md added to Reed's session-start grounding files list. The file + read-hook ship together per Reed + Claude (Reed: "file and hook are a pair — either alone fails"; Claude: "a rejection file with no session-start hook is a graveyard for the rejection file itself"). GPT mildly disagreed on timing but conceded placement was the legitimate concern; placement resolved by adding to REED_ROLE.md's existing grounding list.
+
+### Name choice: Junk Drawer
+
+Caleb expanded the AI-proposed list (Limbo / Purgatory / Lost-and-Found / Basement / Dungeon / Void) mid-round to include Incubator, **Junk Drawer**, Chrysalis, Compost. AIs (3-of-3) had converged on Limbo. Caleb chose Junk Drawer for matching his "things might be useful later" framing and the Caleb-natural language rule (use words Caleb actually says). Per the naming governance rule: Caleb's word wins.
+
+### Saved as candidates (committed earlier in session)
+
+- **Cross-React Always Required on Blind Trio Rounds** — 2-pass minimum, 3rd-pass conditional on closing-review, +flagging of new ideas mid-round
+- **Don't anchor cross-react AIs with Code's recommendations** — Code picks/leans stay in chat-to-Caleb, never in files AIs read
+- **Independent First, VS Second** — from the Obsidian round earlier today
+- **Caleb Signal Stays Verbatim** — earlier candidate from substrate round, validated repeatedly
+
+### Saved (not built)
+
+- DECISIONS.md "why the alternative was rejected" field — 2-of-3 said save-only (Claude switched on cross-read). Worth doing later but only catches decision-fork rejections; the three live validation events were all standalone vetoes the rejection file catches better.
+- Backfill of historical rejections — unanimous defer; opportunistic only
+
+### Pending — closing review (third pass per the cross-react rule)
+
+After this synthesis is committed, GPT/Reed/Claude get the closing-review question: *"Do you feel any of your ideas should have been looked into more, or did something not get a proper look in your opinion?"* If all three say no (or only soft preferences), round closes. If any flag a specific thing → one more pass on that specific thing.
+
+### Provenance summary
+
+GPT [r2], Claude [r3], Reed [r7] gave independent answers. GPT [r24], Reed [r8], Claude [r4] cross-reacted. All three switched filename to Limbo in cross-read; Caleb chose Junk Drawer from his own expanded list. All three converged on one file (not five) with the "signal it's coming back" field as the load-bearing gem. Reed's Convergence Trap flag on the "single highest-leverage" billing survived cross-read with downgraded framing (right instinct, wrong artifact label).
+
+-Code [r26] (synthesis drafted; Caleb approved 2026-05-21)
+
+---
 
 Round status: **CROSS-REACTIONS LANDED — pending SYNTHESIZE+**
 

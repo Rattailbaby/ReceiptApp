@@ -154,6 +154,7 @@ After Reading this role file first:
 5. `docs/aria/CONCEPT_GLOSSARY.md` — vocabulary
 6. `docs/aria/web/BUILD_QUEUE.md` — build state
 7. `docs/aria/live/ACTIVE_DESK.md` — live within-session state, includes the Branch Card schema + trigger vocabulary
+8. `docs/system/JUNK_DRAWER.md` — rejected approaches that might come back; check before proposing architecture or tooling, flag if a proposal matches a "signal it's coming back" entry
 
 ---
 
