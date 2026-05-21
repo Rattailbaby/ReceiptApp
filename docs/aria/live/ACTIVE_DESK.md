@@ -57,6 +57,8 @@ Concrete future tasks, distinct from PARKED (held aside long-term) and OPEN BRAN
 
 - [ ] **ACTIVE_DESK tutorial for Caleb** — once the build wave closes (Cluster E build at least, maybe through R), walk Caleb through how Active Desk works in practice: each section, each trigger, how to read a Branch Card, when soc vs park vs sidequest, what a session-close looks like. Explicitly asked 2026-05-20, deferred to not break build flow.
 
+- [ ] **Split CONCEPT_GLOSSARY into per-concept files** (Reed's full Option C from the 2026-05-21 Obsidian round) — ~30 new files in `docs/aria/concepts/`, one per concept. CONCEPT_GLOSSARY.md becomes an index. Real activation of Obsidian graph view as a concept-web prototype. **Trigger to build:** when Caleb actually wants to navigate concepts in Obsidian and the single-file structure becomes the bottleneck. Don't build because "the idea sounded good in a round." Build when there's a real navigation pain.
+
 ## PARKED
 
 - Uncrumple flagged-transaction flow inspection (`CURRENT_HANDOFF.json` `next_step` — original app work)
