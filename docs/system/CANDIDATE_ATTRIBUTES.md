@@ -1561,6 +1561,47 @@ hold, not a typical candidate-to-promote).
 
 ---
 
+### Candidate: Independent First, VS Second
+Status: Pending Review
+Surfaced: 2026-05-21 (GPT-proposed after GPT's own self-correction in
+the Obsidian Blind Trio Round)
+
+Rule: When Caleb uses `+` (Blind Trio Round trigger), each AI must
+answer the question independently FIRST. Do NOT write a VS / MERGED /
+HELD / SWITCHED comparison until another AI's response has actually
+been provided. After Caleb relays other AI responses, THEN compare:
+what they got right, what to keep, what changes, MERGED / HELD /
+SWITCHED.
+
+Plain: `+` means prepare for multi-AI comparison, not pretend the
+comparison already happened.
+
+Why: An AI seeing `+` may pattern-match on the comparison format and
+produce a fake VS round comparing imagined responses. This collapses
+the value of the blind round — the whole point is independent
+reasoning before any cross-influence.
+
+LIVE VALIDATION EVENT (2026-05-21, same response as surfacing): GPT
+saw the `+` trigger and immediately wrote a VS section with placeholder
+"Other AI's likely best point" framing, before any other AI had
+responded. Caleb caught it: *"you arent supposed to do a vs until you
+see others responses and you dont assume, your meant to only respond
+to the question in an indeppendant way."* GPT corrected itself and
+proposed this rule. The exact mistake the rule is designed to prevent.
+
+How to apply: On `+`, write only the independent answer to the
+question. No VS section. No "Other AI's likely best point" framing.
+Wait for Caleb to relay other responses before writing comparison.
+
+Connects to: Convergence Trap (LOCKED 39), Caleb Signal Stays Verbatim,
+COLLECT+/SYNTHESIZE+ Protocol. This is the discipline that prevents
+each individual `+` round from drifting toward fake-consensus.
+
+Surfaced + self-validated by GPT 2026-05-21. Endorsed by Caleb. Save-
+only pending promotion ceremony.
+
+---
+
 ### Candidate: Quota Is Not Permission
 Status: Pending Review
 Surfaced: 2026-05-19 (GPT-proposed after substrate VS round + feature
