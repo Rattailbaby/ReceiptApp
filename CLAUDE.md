@@ -16,6 +16,7 @@ Before patching, read and use these files if they exist:
 - docs/system/GLOSSARY.md
 - docs/system/SYSTEM_EVOLUTION.md
 - docs/system/JUNK_DRAWER.md
+- docs/system/VIBE_CODING_TRAPS.md
 - docs/aria/ARIA_README.md
 - docs/aria/ARIA_IDEAS.md
 - docs/aria/ARIA_DECISIONS.md
@@ -25,6 +26,7 @@ Before patching, read and use these files if they exist:
 LOCKED_ATTRIBUTES.md contains permanent behavior rules.
 CANDIDATE_ATTRIBUTES.md contains possible future rules.
 JUNK_DRAWER.md contains rejected approaches with "signal it's coming back" patterns — check before proposing architecture or tooling; flag any proposal matching an entry's re-emergence signal.
+VIBE_CODING_TRAPS.md contains ongoing AI-collaboration warning patterns — name the trap explicitly when you notice yourself or Caleb sliding into one.
 ARIA files contain infrastructure and cognition-system context.
 
 If a task touches workflow behavior, handoff, ARIA, sidequests, SOC, or system rules, check these files before editing.
