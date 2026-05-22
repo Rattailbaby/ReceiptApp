@@ -30,11 +30,25 @@ This IS the desk: what is on Caleb's working surface right now.
 
 ## ACTIVE
 
-- Reed restart + onboarding test (Reed is in a stuck sandbox; restart pending Caleb action)
+- **[sidequest]** New app setup — Caleb spinning up a separate project on a new Windows desktop with its own Claude Code session. Don't port ARIA governance up-front; let the new project earn pieces by hitting failure modes.
 
 ## OPEN BRANCHES
 
-### 🫧 Cluster E — Rejected approaches / GRAVEYARD.md
+### 🫧 Cluster F (paused) — Context drift / staleness packet sent, waiting on three independent reactions
+
+- **State:** Packet committed at `749ad9f`. Sent to GPT + Reed + Claude. Awaiting all three independent answers, then mandatory cross-react phase per the Cross-React Always Required candidate.
+- **Changed:** Built with FOUR live validation events from this session (GPT stale-instruction, Reed sandbox staleness, Code wikilink mistake, Reed mid-round staleness gap). Read-at-HEAD candidate already exists — reactions should compound, not duplicate.
+- **Next:** Wait for the three reactions, file verbatim, run cross-react phase, then closing review, then SYNTHESIZE+.
+- **Return to:** Cluster F packet wait — resume when Caleb pastes the three reactions back.
+- **Do not lose:** Naming note in the packet — Caleb rejected "SOP" as a name; any state-of-play primitive needs a Caleb-natural name.
+
+### 🫧 Cluster E (done — moved to SESSION_LOG)
+
+(Junk Drawer built, round closed 2026-05-21 at HEAD `2b12a3a`. Full record in SESSION_LOG.)
+
+### 🫧 Cluster E (DONE earlier in queue list — placeholder removed; live cluster work continues with F)
+
+
 > Why opened: Multiple sources flagged "why the alternative was rejected" + GRAVEYARD.md with "signal it's coming back" as the single highest-leverage fix in the whole round.
 
 - **State:** Queued; not yet reacted to.
