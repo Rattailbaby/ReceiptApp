@@ -1,5 +1,15 @@
 # SESSION LOG
 
+## 2026-05-22 — Trio pattern propagated to LoadBlock; new Tier 1 primitive surfaced
+
+LoadBlock adopted the trio pattern (one committer Dex, drafter Reed, Caleb-approves). Both LoadBlock AIs independently surfaced "rules must live in repo, not chat" — a primitive ARIA had been using implicitly for ~40 LOCKED rules over months but never named explicitly.
+
+Added to `docs/PORTABLE_PRIMITIVES.md` as Tier 1 entry (top of tier — meta-foundation the other primitives stand on). Added to `docs/system/CANDIDATE_ATTRIBUTES.md` as candidate for LOCKED promotion at next handoff ceremony.
+
+First proof of trio-pattern portability outside ARIA — that's a real portability signal, not just a project-internal change. Also surfaced an interesting follow-up flag: ARIA periodic self-audit move worth considering later ("what are we doing in ARIA that we've never named?"). Logged in CANDIDATE entry, not scheduled.
+
+Earlier today: created `docs/PORTABLE_PRIMITIVES.md` (AI-facing reference for new projects, tiered by porting urgency) and `docs/HOW_I_BUILD.md` (Caleb-facing playbook). Both born from LoadBlock prep work — Caleb wanted shareable patterns and a personal reference doc.
+
 ## 2026-05-20 — Cluster C closed + acknowledged via checkbox cycle (full DONE mechanic verified)
 
 Closed-by-convergence: GPT and Reed (formerly Claude Code Web) independently picked the same answer in their packet-driven Cluster C reactions. Both proposed Branch Cards inside `docs/aria/live/ACTIVE_DESK.md` with the 🫧 schema (Why opened / State / Changed / Next / Return to / Do not lose).

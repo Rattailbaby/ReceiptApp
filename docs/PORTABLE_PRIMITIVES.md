@@ -8,6 +8,12 @@ Read this file at session start before proposing architecture or tooling. Surfac
 
 ## Tier 1 — port from day 1 (low-effort, universal value)
 
+### Rules must live in the repo, not the chat
+**Simple idea:** Rules that exist only in chat evaporate at the next session boundary. If a coordination convention matters, write it into a file the AI reads at session-start. Chat memory is not infrastructure.
+**When to use:** Any time you say "from now on, do X" or establish a coordination convention with an AI (or trio).
+**How to apply:** Write into CLAUDE.md, a role file, or a referenced doc that's in the session-start grounding list. If the rule isn't in a file an AI will read on first message of a new session, it doesn't exist.
+**Why it works:** ARIA used this implicitly for ~40 LOCKED rules over months but never named the principle. LoadBlock's Reed and Dex independently surfaced it on day 2 of their trio adoption — both AIs catching that four coordination updates we'd just agreed to in chat would evaporate at next session boundary unless committed. The naming makes the discipline teachable to new projects from day 1. This is the meta-foundation the other primitives stand on — they all assume rules persist somewhere; this is what makes that true.
+
 ### Pitch file with "what it's NOT" line
 **Simple idea:** One page. What the project is / who it's for / what problem it solves / **what it's deliberately NOT**. The "NOT" line is the scope-creep guard.
 **When to use:** Day 1 of any new project, before any code.

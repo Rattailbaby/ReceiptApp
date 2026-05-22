@@ -67,6 +67,32 @@ Possible future layers:
 Do not implement yet. Let the system prove which layers are 
 real through repeated use before formalizing them.
 
+[2026-05-22] — Rules must live in the repo, not the chat
+Rules that exist only in chat evaporate at the next session boundary.
+Coordination conventions, role definitions, and "from now on" agreements
+must be written into a file an AI reads at session-start grounding —
+otherwise they don't exist past the current session.
+
+ARIA has been doing this implicitly for ~40 LOCKED rules over months,
+but never named the principle. The omission was surfaced 2026-05-22 when
+LoadBlock's Reed and Dex independently caught that four coordination
+updates we'd just agreed to in chat would evaporate unless committed to
+their repo. Both AIs reached the same diagnosis without coordination.
+That's a cross-project validation event for a primitive ARIA had been
+violating by omission.
+
+If promoted to LOCKED: every "from now on" exchange in a session must
+result in a file edit, not just a chat acknowledgment. The chat record
+is a draft; the repo file is the artifact.
+
+Related: this also suggests a periodic ARIA self-audit move worth
+considering later — "what are we doing in ARIA that we've never
+named?" If LoadBlock surfaced one foundational primitive on day 2,
+there are probably more. Not asking for that audit now, just flagging.
+
+Added to docs/PORTABLE_PRIMITIVES.md Tier 1 (top of tier, before "Pitch
+file with NOT line") same session as candidate logged here.
+
 [2026-05-06] — Coordination-overhead awareness
 Advanced systems often fail not because individual components 
 are weak, but because coordination overhead grows faster than 
