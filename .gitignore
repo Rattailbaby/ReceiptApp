@@ -45,3 +45,10 @@ app-example
 # Obsidian local config — keep local, don't commit to repo
 .obsidian/
 
+# Obsidian accidental files (Ctrl+N or new-note button creates these
+# with default "Untitled" name in vault root). Don't pollute the repo.
+Untitled*.md
+Untitled*.canvas
+Untitled.base
+Untitled*
+
