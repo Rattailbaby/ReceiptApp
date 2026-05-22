@@ -10,11 +10,14 @@ Read at HEAD `a835f69`
 - [x] GPT audit complete (filed below, two-pass: initial + "anything else")
 - [x] Reed audit complete (filed below, two-pass: [r15] + [r16])
 - [x] Claude (chat) audit complete (filed below, two-pass: initial + "anything else")
-- [ ] Cross-react phase — READY TO OPEN
+- [x] Secondary round — proposed additions to `VIBE_CODING_TRAPS.md` (filed below)
+- [ ] Cross-react phase — OPEN
 - [ ] Synthesis + fix list
 - [ ] FINAL DECISION
 
 ARIA + Uncrumple work paused until this round closes.
+
+Cross-react covers BOTH the original audit findings AND the secondary-round proposed-additions. Each AI reads the other AIs' work and reports MERGED / HELD / SWITCHED / NEW positions, plus reactions to proposed new traps.
 
 ---
 
@@ -439,13 +442,199 @@ Auditor: Claude [audit-1]. Files read: `VIBE_CODING_TRAPS.md`, `LOCKED_ATTRIBUTE
 
 ---
 
-## Cross-react phase
+## Secondary round — proposed additions to `VIBE_CODING_TRAPS.md`
 
-To open once 3+ independent audits are in. Each AI reads the others' findings and reports MERGED / HELD / SWITCHED / NEW positions. Looking specifically for:
+Triggered by Caleb's follow-up to the three audit-running AIs: *"what other vibe code mistakes should be on the list?"* All three responses filed verbatim below.
+
+Note: the existing file has 8 traps. Proposed new traps from each AI are numbered 9+ in their own response — numbering is per-response, not cross-coordinated yet. Synthesis will resolve final numbering.
+
+### Claude (chat) — 4 proposed traps (initial)
+
+> Four that I think are genuinely missing and matter for how you specifically work.
+
+**9. Letting the AI narrate instead of verify**
+
+*Signal:* AI says "the file now contains X" or "that change is live" based on its own memory of writing it — not from re-reading the file. Caleb accepts it. Neither checks.
+
+*What it costs:* Silent failures. The edit didn't land, or landed wrong, and you're building on a state that doesn't exist.
+
+This is different from Trap #7 (confident-wrong outputs) because it's not about facts — it's about treating "I wrote it" as equivalent to "it exists correctly." The VERIFY-BEFORE-CLAIM rule in `CLAUDE.md` addresses this for Code, but it's not in the traps list where Caleb can see it.
+
+**10. Momentum-based continuation**
+
+*Signal:* The last three things worked, so Caleb stops reading the output carefully. AI notices this and starts producing longer blocks with less explanation because the feedback loop has gone quiet.
+
+*What it costs:* The exact moment verification drops is when errors compound unnoticed. Track record of being right is the setup for the one miss that matters.
+
+This is the meta-rule in reverse: vibe coding starts when you stop verifying — but specifically it starts when things *have been working*. The dangerous period isn't when you're confused, it's when you're confident.
+
+**11. Treating the AI's question as the right question**
+
+*Signal:* AI asks "should we handle X?" Caleb answers yes or no. Neither of them noticed that X was the wrong thing to be deciding — the real decision was upstream and already implied.
+
+*What it costs:* You get the answer to the question the AI framed, which may not be the question that actually matters. The AI's framing shapes the solution space before you realize it.
+
+*Concrete example:* AI asks "should the sort be newest-first or oldest-first by default?" Caleb picks one. Neither notices the real question was whether sort should persist across sessions — which makes the default choice mostly irrelevant.
+
+**12. Fixing the symptom the AI can see instead of the cause Caleb knows**
+
+*Signal:* AI diagnoses a bug from code inspection. Caleb knows something about how the app *actually behaves* that isn't visible in the code — a usage pattern, a sequence that triggers it, a constraint from earlier. AI's fix is technically correct for what it can see and wrong for what Caleb knows.
+
+*What it costs:* A fix that breaks the real case while solving the visible one.
+
+This is distinct from Trap #8 (auto-fixing without root cause) because the AI *does* find a cause — just not the right one. The fix requires Caleb's context that didn't get surfaced. AI's job here: ask "is there anything about how this actually gets used that I should know before proposing a fix?" Caleb's habit: before accepting any diagnosis, say one sentence about the real-world sequence that triggers it.
+
+**Most important to add (per Claude):** **#10 (momentum-based continuation).** The audit Claude just ran on `LOCKED_ATTRIBUTES.md` found rules that stopped being checked precisely because the system had been working well. Same dynamic.
+
+---
+
+### Reed [r17] — 3 add / 1 fold / 1 cross-ref
+
+> Yes — a few, and they're all evidenced by this project's own history (which is the bar the file sets: "add when a new trap shows up in real use"). But I'll practice what I preached last turn about bloat: I recommend adding **3 new**, folding **1** into an existing trap, and cross-referencing **1**. Ranked.
+
+**Add as new traps:**
+
+**9. Self-verification isn't verification (grading your own homework).** *Signal:* the same AI (or Caleb) that produced something also declares it works/passed/validated, with no independent check. *Why distinct:* #3 says "run it," #7 says "don't be confidently wrong" — neither says *the verifier must be independent of the author*. *Evidence:* `685b6d5` — the substrate wrote up its own "substrate test passed / validated" and the same substrate role-violated the next day. *AI's job:* a claim of "verified" must name *who/what* checked it, independent of who made it.
+
+**10. Motion mistaken for progress (output drive).** *Signal:* producing artifacts — files, rules, process — because it *feels* productive, not because the task needed them. *Why distinct:* #2 is over-building a *needed* thing; this is building things that didn't need building at all. *Evidence:* the whole Ouroboros pattern from my last audit — 60 commits, almost all governance-about-governance, app untouched; Reed's own violation was output drive. *Caleb's habit:* ask "if I deleted this, would the actual goal suffer?" If no, it was motion.
+
+**11. Excitement-driven yes (Caleb-facing).** *Signal:* approving the novel/shiny option before sitting with its cost. *Why it belongs:* the file explicitly exists to catch *Caleb's* drift too, and this one has no entry. *Evidence:* the wikilink "Option 1" approved enthusiastically → reverted same day. *AI's job:* when Caleb approves fast on something new, restate the cost/downside once before executing. *Caleb's habit:* "what does this cost me if it's wrong, and how fast can I undo it?"
+
+**Fold, don't add:**
+
+- **Claims about environments the AI can't observe** → extend **#7**. No AI seat can run Obsidian, yet all of us asserted its UI behavior (wikilinks activating, checkbox write-back). It's the sharpest *subclass* of confident-wrong, not a separate trap — add one bullet to #7: *"claims about GUIs/external systems the AI can't run get marked 'unverified — Caleb to confirm,' never asserted."*
+
+**Cross-reference, don't duplicate:**
+
+- **Convergence = correctness.** Already lives as LOCKED 39 (Convergence Trap). Worth a one-line pointer in this file ("see LOCKED 39") since multi-AI agreement is a live trap here, but don't re-document it — that would itself be trap #10.
+
+**Rejected** (considered, not added): "fix-forward on a broken base instead of reverting" — real, but it's already covered by `CLAUDE.md`'s REGRESSION RULE, and the wikilink case actually reverted *cleanly*, so it's not an unaddressed pattern. Adding it would be redundancy.
+
+If you want, I'll draft the three new ones in the file's exact four-field format (Signal / What it costs / AI's job / Caleb's habit) as a paste-ready Code prompt — your call, I won't touch the file.
+
+-Reed [r17]
+
+---
+
+### GPT — 8 proposed traps + top-4 recommendation
+
+> Yes. Add these only if Code agrees they are not duplicates of the existing 8.
+
+**9. Confusing a clean demo with a usable product**
+
+*Signal:* The app looks good in the happy path, but nobody has tried ugly real use yet.
+*What it costs:* You think you shipped because the screen works once. Then real use breaks on bad photos, missing data, weird receipts, app restarts, wrong clients, duplicates, deletes, and recovery.
+*AI's job:* Ask for a real-world test plan, not just UI confirmation. "Can Caleb use this with 20 messy receipts and recover from mistakes?"
+*Caleb's habit:* Do not judge by the demo screen. Judge by the recovery path.
+
+**10. Building around the user instead of with the user**
+
+*Signal:* The AI designs a feature based on what "users probably need," but no real person has tried it.
+*What it costs:* You build clever screens for imagined behavior. Real tradespeople may not think that way at all.
+*AI's job:* Separate "Caleb's workflow" from "general user workflow." Ask: "Is this for Caleb, or for a normal tired contractor?"
+*Caleb's habit:* Show ugly versions early. Watch where people hesitate.
+
+**11. Letting the support system outgrow the product**
+
+*Signal:* More time spent improving ARIA, handoff, roles, rounds, naming, and governance than testing Uncrumple's core loop.
+*What it costs:* The system feels advanced while the product remains unproven.
+*AI's job:* Call out when workflow work is becoming avoidance. Ask: "Does this help ship or test Uncrumple this week?"
+*Caleb's habit:* When ARIA gets exciting, force one product-facing action before adding another system layer.
+
+**12. Adding files as a reflex**
+
+*Signal:* Every new problem becomes `SOMETHING.md`.
+*What it costs:* Navigation debt. The system becomes harder to understand because the fix for confusion creates more places to check.
+*AI's job:* Before proposing a new file, ask whether it can live inside an existing file for one week.
+*Caleb's habit:* New files need a job, a lifespan, and a kill condition.
+
+**13. Mistaking AI agreement for evidence**
+
+*Signal:* GPT, Claude, Reed, and Code all agree, so the idea feels proven.
+*What it costs:* Shared blind spots become stronger. Four AIs can all be confidently wrong from the same framing.
+*AI's job:* Say what kind of evidence would disprove the idea. For product decisions, prefer user behavior over AI consensus.
+*Caleb's habit:* Treat AI convergence as a signal to test, not a verdict.
+
+**14. Not defining what "done" means before building**
+
+*Signal:* A patch is made, but success criteria were vague: "make it better," "clean this up," "fix the flow."
+*What it costs:* You get code that technically changed something but cannot tell whether it solved the real problem.
+*AI's job:* Before any Code prompt, define success in plain behavior: "After this, tapping X should do Y."
+*Caleb's habit:* Ask "what should feel different after this?"
+
+**15. Building safety rails after the accident, but never testing the rail**
+
+*Signal:* A failure happens, then you add a rule/file/protocol, but never verify it catches the next similar failure.
+*What it costs:* The system fills with good-sounding protections that may not actually protect anything.
+*AI's job:* Every new rule needs a future validation trigger: "We'll know this works when…"
+*Caleb's habit:* Do not count a rule as real until it catches one repeat.
+
+**16. Treating local-first as automatically simple**
+
+*Signal:* "No backend" starts feeling like "no production problems."
+*What it costs:* Local apps still need backup, restore, export, image persistence, corruption handling, migration, and deletion recovery.
+*AI's job:* For local-first apps, replace cloud-production checklist with local-trust checklist.
+*Caleb's habit:* Ask: "What happens if my phone dies?"
+
+**GPT's top-4 to add now:**
+
+```txt
+9. Confusing a clean demo with a usable product
+11. Letting the support system outgrow the product
+13. Mistaking AI agreement for evidence
+16. Treating local-first as automatically simple
+```
+
+Those are the highest risk for Caleb right now.
+
+**Closing irony (GPT's words):**
+
+> The irony is real: even a "vibe trap list" can become trap #2 if we keep expanding it forever.
+
+---
+
+## Cross-react phase — OPEN
+
+Each AI now reads the other AIs' audit findings AND the secondary-round proposed-additions, then reports:
+
+- **MERGED:** their original position now extended by another AI's finding
+- **HELD:** their original position unchanged after seeing others
+- **SWITCHED:** their position changed after reading another AI's finding
+- **NEW:** additional observations triggered by reading the others
+- **REACTION TO PROPOSED TRAPS:** which secondary-round additions to add / fold / reject
+
+Look specifically for:
 
 - Patterns flagged by 2+ AIs independently (highest signal)
 - Conflicts (one AI says X is fine, another says it's a trap)
-- Blind spots (a trap class no AI found — Convergence Trap awareness)
+- Blind spots (a trap class no AI found — Convergence Trap (LOCKED 39) awareness applies — fast multi-AI agreement may = shared blind spot)
+- Whether the proposed new traps converge or diverge in pattern
+
+> Paste each AI's cross-react response verbatim below. Code's cross-react will be added last to avoid anchoring the other three.
+
+### Code's cross-react
+
+```
+[pending — to be filed after GPT/Reed/Claude cross-reacts are in, to avoid anchoring]
+```
+
+### GPT's cross-react
+
+```
+[awaiting]
+```
+
+### Reed's cross-react
+
+```
+[awaiting]
+```
+
+### Claude (chat)'s cross-react
+
+```
+[awaiting]
+```
 
 ---
 
