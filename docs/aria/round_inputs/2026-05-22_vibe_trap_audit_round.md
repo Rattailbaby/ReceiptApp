@@ -11,8 +11,8 @@ Read at HEAD `a835f69`
 - [x] Reed audit complete (filed below, two-pass: [r15] + [r16])
 - [x] Claude (chat) audit complete (filed below, two-pass: initial + "anything else")
 - [x] Secondary round — proposed additions to `VIBE_CODING_TRAPS.md` (filed below)
-- [ ] Cross-react phase — OPEN
-- [ ] Synthesis + fix list
+- [x] Cross-react phase — all four AIs filed (GPT, Reed [r18], Claude [audit-2], Code [r53])
+- [ ] Synthesis + fix list — BLOCKED on Caleb answering Reed [r18]'s product question
 - [ ] FINAL DECISION
 
 ARIA + Uncrumple work paused until this round closes.
@@ -614,27 +614,308 @@ Look specifically for:
 
 ### Code's cross-react
 
-```
-[pending — to be filed after GPT/Reed/Claude cross-reacts are in, to avoid anchoring]
-```
+Read at HEAD `e9e8a0e`. Filed last per the round's anti-anchoring discipline; read GPT, Reed [r18], and Claude [audit-2] cross-reacts after they were committed. Surfacing my positions only — Caleb Signal Stays Verbatim discipline applies, won't compress what they said.
+
+#### HELD
+
+- Finding 1 (LOCKED 27 misattribution): HELD. Single-source — Reed [r18] picked it up as NEW for them, nobody else caught it. Stays as filed.
+- Finding 3 (VIBE_CODING_TRAPS missing self-citation): HELD. Claude's secondary observation that the file is 8 hours old and treated as established is adjacent support.
+- Finding 5 ("ARIA reverse-engineered cognitive science"): HELD. Small, isolated, easy fix.
+
+#### MERGED
+
+- Findings 2 + 6 ("tested/earned/proven" inflation): MERGED with Reed [r16] #8, GPT (multiple places), Claude #5. This is convergence-on-pattern from INDEPENDENT evidence across DIFFERENT files, not convergence-on-claim. Stronger than mere agreement. GPT's "validation needs tiers" framework is the actionable fix.
+- Finding 4 (HOW_I_BUILD friction table treats portability as proven): MERGED with GPT #4 ("one file fixes it") and Reed [r16] #4 (round machinery accreting).
+
+#### SWITCHED
+
+One switch — my implicit framing that Uncrumple = product, ARIA = overhead. Reed [r18]'s product question dissolves the round's premise: *"is the product Uncrumple, ARIA, or Uncrumple-as-ARIA's-testbed?"* CLAUDE.md describes ARIA as "a reusable AI development operating system." If ARIA IS the deliverable, the GPT/Claude "ARIA is hiding Uncrumple's weakness" cluster inverts and "governance growing while app sits" stops being a trap. SWITCHED to: synthesis cannot proceed until Caleb answers the product question.
+
+#### NEW
+
+- Reed [r18]'s product question is the single most important thing in this round. Flagging it as the gate, not as an observation.
+- GPT's **"validation needs tiers"** framework (observed once / used once / caught one failure / repeated across sessions / adversarially tested / locked) is the cleanest operational fix for the "tested/earned/proven" inflation cluster. Want to adopt this as a CLAUDE.md convention rather than as a trap.
+- GPT's **"every rule needs a firing surface"** (starter block / Code prompt checklist / ACTIVE_DESK / Reed grounding list / pre-commit checklist) is the operational fix for Reed [r16] #1. Without this, the new "Rules in repo don't auto-enforce" trap would be advisory only.
+- Claude [audit-2]'s **"the audit round itself is an instance of what it's auditing"** is the recursive observation. Four-AI multi-pass cross-react with synthesis pending for a file made this morning — that exhibits trap #2 + GPT's #11 simultaneously. Important to flag in synthesis so we don't compound it.
+- Reed [r18]'s **dedup proposal (5 traps from ~15)** is the disciplined move. I back this over Claude [audit-2]'s 9 (Claude's count is honest but lands on the bloat side of the bloat warning Reed and GPT both gave).
+
+#### REACTION TO PROPOSED TRAPS
+
+Backing Reed [r18]'s deduped 5 as the floor:
+
+1. **A rule isn't real until it catches a repeat** (Reed [r16] #1 + GPT #15 + Claude's 31/32-didn't-fire) — strongest single addition; operationalizes the deepest finding
+2. **Verification-gap, one trap with three signals** (Claude #9 narrate + Claude #10 momentum + Reed #9 self-verify) — collapse, don't separate
+3. **AI agreement ≠ evidence** (GPT #13) — short entry + pointer to LOCKED 39, not full duplicate
+4. **Motion / files-as-reflex** (Reed #10 + GPT #12) — one trap, GPT's "every problem becomes SOMETHING.md" is the sharp signal
+5. **Demo ≠ usable product** (GPT #9) — only if Uncrumple stays the product (see product gate)
+
+Plus:
+- Reed's "claims about environments AI can't observe" → fold into existing #7 (as Reed proposed)
+- GPT's "validation needs tiers" → add as CONVENTION in CLAUDE.md or VIBE_CODING_TRAPS.md preamble, not as a trap
+
+**Rejecting:**
+- GPT's #10/#11/#16 (build-with-user / support-outgrowing-product / local-first-isn't-simple) — agreeing with Reed: these are project-strategy traps, not coding-collaboration traps. Belong in HOW_I_BUILD or a future PROJECT_TRAPS file.
+- Adding all 9 of Claude [audit-2]'s recommendation. Reed's 5 is the disciplined floor.
+- Claude [audit-2]'s #14 (defining done) — if we need it, the real fix is doing the product test, not adding a rule. Rules don't auto-enforce.
+
+#### Convergence Trap flags for the round's record
+
+- **Flag 1:** All 4 AIs converged on "Uncrumple needs product proof." Reed and Claude already flagged this. I'm flagging it too — we may be 4 AIs reasoning from one framing of the project that Caleb hasn't actually confirmed. The product gate question dissolves this.
+- **Flag 2:** Less obvious convergence: all 4 AIs converged on "the audit is itself an instance of overbuilding." Reed implicit, GPT explicit, Claude explicit, Code (now) explicit. Worth checking — but Claude [audit-2] is right that it's backed by independent specific evidence (different commits, different files), which makes it less likely to be shared blind spot.
+- **Flag 3:** All 4 AIs converged on "Reed [r16] #1 (rules-as-files don't auto-enforce) is the load-bearing finding." That's strongest at four-way agreement. Strong enough that it should be the fix that gets implemented first regardless of how the synthesis trims the trap list.
+
+#### The synthesis gate
+
+Synthesis should not run until Caleb answers Reed's product question:
+
+> Is the product Uncrumple, ARIA, or Uncrumple-as-ARIA's-testbed?
+
+If Uncrumple → most of GPT's product cluster lands; ARIA-vs-Uncrumple imbalance is real.
+If ARIA → cluster inverts; "app untouched, governance growing" stops being a trap.
+If Uncrumple-as-testbed → both matter, weighted differently; need explicit weight.
+
+Holding for Caleb.
+
+-Code [r53]
 
 ### GPT's cross-react
 
+Read at HEAD `e9e8a0e`.
+
+#### MERGED
+
+I'm merging Reed's biggest point: **repo rules do not auto-enforce**. I had been treating "put it in the repo" as a strong fix. Reed is right: repo placement is necessary, but not sufficient. The actual failure point is the moment of action. If the rule is not in the prompt, checklist, or immediate task surface, it may not fire.
+
+I'm also merging Claude's distinction between **real governance rules vs sticky notes dressed as laws**. That is sharper than my broader "support system outgrowing product" concern. Some LOCKED entries are behavioral law. Some are product reminders. Some are release notes. Those should not all live at the same authority level.
+
+I'm merging Code's audit finding about **"tested / earned / proven" inflation**. That lines up with my "highest-leverage" concern. The system is using maturity words too early.
+
+I'm merging Reed's GUI-specific warning: **Obsidian behavior must be treated as unverified until Caleb sees it in-app.** The wikilink and checkbox claims prove this. This should become a specific check, not just a general "verify" vibe.
+
+#### HELD
+
+I still hold my original strongest concern:
+
+> ARIA can hide Uncrumple's weakness.
+
+Nothing in the others' audits weakens that. Reed's "Ouroboros is winning" makes it stronger: most recent energy is governance/meta while the app's `next_step` stays parked.
+
+I also hold:
+
+> Cross-AI rounds are becoming too expensive.
+
+The audit itself is useful, but it is also proof of the cost. We now have audit, second pass, proposed trap round, cross-react, likely synthesis, maybe fixes. That is a lot of machinery.
+
+I hold:
+
+> Obsidian must stay narrow.
+
+Claude and Reed both show why. Obsidian is useful, but plugins, graph work, canvas, tags, vault complexity, and sync can become another trap.
+
+I hold:
+
+> New files need kill conditions.
+
+The "one file fixes it" instinct is still risky.
+
+#### SWITCHED
+
+I switch from "add more vibe traps" to **fold hard where possible**.
+
+My earlier list of 8 additions was too many. That itself was trap #2. The better move is to add only the few that are truly distinct and fold the rest into existing traps.
+
+I switch on "local-first simplicity" slightly. It should probably not be a brand-new trap unless Uncrumple work resumes. For now it belongs in a future `REAL_PRODUCT_LAYERS.md` or product audit, not necessarily in the generic vibe trap list.
+
+I switch on "Obsidian cockpit risk." I originally treated it as a useful tool with guardrails. Reed's note that Obsidian junk files have already recurred makes it more urgent: this is not theoretical. Obsidian needs a hard operating boundary.
+
+#### NEW
+
+New observation from reading the others:
+
+> The system has too many enforcement layers with unclear authority.
+
+Examples: LOCKED, Candidate, Active Desk, Junk Drawer, Cross-AI Notes, Round files, Vibe traps, Portable primitives, HOW_I_BUILD, SESSION_LOG, CURRENT_HANDOFF.
+
+The danger is not just "too many files." It is **unclear authority**. When two docs disagree, which one wins? Some of that exists, but it may not be obvious enough.
+
+New observation:
+
+> "Validation" needs tiers.
+
+Suggested language:
+- observed once
+- used once
+- caught one failure
+- repeated across sessions
+- adversarially tested
+- locked
+
+Do not use "validated" unless it passes a defined tier.
+
+New observation:
+
+> Every rule needs a firing surface.
+
+A rule sitting in a doc is weak. A rule in:
+- starter block
+- Code prompt checklist
+- Active Desk
+- Reed grounding list
+- pre-commit checklist
+
+is much stronger.
+
+#### REACTION TO PROPOSED TRAPS
+
+**Add**
+
+- **Clean demo vs usable product** — Add. This is distinct and important. It directly protects Uncrumple.
+- **Support system outgrowing the product** — Add or fold into over-building, but it deserves explicit naming because it is the main ARIA risk.
+- **AI agreement mistaken for evidence** — Add. This is Convergence Trap, but the vibe-coding version should point specifically at "multi-AI agreement is not user/product evidence."
+- **Rules in repo do not auto-enforce** — Add. Reed's strongest new trap. This is distinct from confident-wrong. It catches the gap between documentation and action.
+- **Maturity language inflation** — Add or fold under confident-wrong, but it needs a named check: tested/proven/validated/earned must cite evidence level.
+
+**Fold**
+
+- **Adding files as a reflex** — Fold into over-building / support system outgrowing product. Good concept, but not a standalone trap unless it recurs again.
+- **Not defining done before building** — Fold into "not actually running code" and patch discipline. Useful, not separate enough.
+- **Building safety rails after accidents but never testing the rail** — Fold into "rules in repo do not auto-enforce" or "not actually running code." The key is whether the rail fires.
+- **Building around the user instead of with the user** — Fold into clean demo vs usable product for now.
+- **Treating local-first as automatically simple** — Save for Uncrumple product audit, not necessarily this general file yet.
+
+**Reject for now**
+
+- **Too many new trap additions at once** — Do not add a giant 16-item trap list. That would make `VIBE_CODING_TRAPS.md` itself harder to use. Add the top 4–5 and fold the rest.
+
+#### Convergence Trap flags
+
+**Flag 1:** *All AIs agree "more audit/governance is useful."* — That may be true, but it may also be the system protecting itself. We should not let this audit spawn a long governance refactor before returning to product/app testing.
+
+**Flag 2:** *Everyone likes named traps.* — Names are useful, but every new name becomes another thing Caleb has to remember. Keep only names that catch behavior quickly.
+
+**Flag 3:** *Everyone agrees Uncrumple needs product proof.* — This is probably real, not just convergence, because it points outside AI consensus toward real-world testing.
+
+#### Final recommendation
+
+Add a **small VIBE_CODING_TRAPS update**, not a huge one. Add only these:
+
 ```
-[awaiting]
+9. Clean demo vs usable product
+10. Support system outgrowing the product
+11. AI agreement mistaken for evidence
+12. Rules in repo do not auto-enforce
+13. Maturity language inflation
 ```
+
+Then stop. Do not keep expanding the trap list.
+
+Also create or queue one product-facing checkpoint:
+
+```
+Uncrumple real-use audit:
+50 receipts / 5 clients / bad photos / delete mistake / export-backup risk
+```
+
+If this audit ends with only more governance docs and no product checkpoint, it half-fails.
+
+-GPT
 
 ### Reed's cross-react
 
-```
-[awaiting]
-```
+Read at HEAD `e9e8a0e` (Code/GPT/Claude audits + all three trap-proposal sets, read from the committed object via `git show`; working tree `9a00d01`). Complied with the instruction — did **not** read Code's cross-react. Role re-read fresh; read-only held.
+
+#### Position update — MERGED / HELD / SWITCHED / NEW
+
+**HELD — my [r16] #1 (rules-as-files don't auto-enforce).** It's the load-bearing finding and it got *corroborated, not challenged*: Claude found LOCKED 31/32 (sidequest reassurance) **didn't fire this session despite multiple sidequests and nobody noticed**; GPT's #15 ("safety rails never tested") is the same shape. Three independent audits hit the same gap. I hold it and upgrade its evidence — but see the Convergence watch below, because corroboration is also where I have to be most careful.
+
+**MERGED — my abstractions now have the others' concrete proof, which makes them actionable:**
+- My #8 (loose "validated/passed") ← **Code's findings 2/4/6** — actual file:line in PORTABLE_PRIMITIVES / HOW_I_BUILD ("ARIA-tested," "earned" on patterns 1–7 days old). Code did the citation work I only gestured at.
+- My #7 (42 LOCKEDs need triage) ← **Claude's rule-by-rule** — 22/23 misfiled as system laws, 31/32 ceremonial, ~30% dormant patch rules, header still says "April 2025." That's the operational version of my vague "triage them."
+- My #2 (Ouroboros winning) ← **GPT's product push** — GPT named the *cause* (avoidance) and the *fix* (let the app embarrass itself). My observation named the imbalance; GPT made it cost something.
+
+**SWITCHED — my [r17] trap #11 ("excitement-driven yes").** After GPT's product cluster, I think the bigger Caleb-facing trap is GPT's *"using sophistication to avoid embarrassment."* Excitement-yes is a sub-case of it. I'd demote mine and back GPT's framing as the parent.
+
+**NEW to me:** Code's **LOCKED 27 misattribution** (the "Caleb Signal Stays Verbatim" item is a *candidate*, not LOCKED 27 = WORDING PRESERVATION) — a precise factual error I didn't catch, and Code caught it *by verifying before reporting*, which is the discipline working.
+
+#### Reaction to proposed traps (Claude's 4 + GPT's 8)
+
+Headline: between the three of us there are **~15 proposed traps for an 8-trap file.** Everyone flagged bloat and then everyone proposed a pile — that irony is the actual finding. My cross-react job is dedup. They collapse into ~5 real ones:
+
+1. **"A rule isn't real until it catches a repeat"** (GPT #15 + my [r16] #1 + Claude's 31/32-didn't-fire). **Strongest single addition** — it operationalizes the deepest finding. Keep.
+2. **Verification-gap, collapsed to ONE trap** (Claude #9 narrate-not-verify + Claude #10 momentum + my #9 self-verify). These are three *signals* of one trap: you stop checking because it's been working / "I wrote it" ≠ "it works" / author grades own homework. Don't make them three entries.
+3. **AI agreement ≠ evidence** (GPT #13 + my xref). I **SWITCH toward GPT**: include a short entry, *because the traps file is read at session start and LOCKED 39 is buried in the 42-rule file Claude just showed is hard to navigate*. But short + pointer to LOCKED 39, not a full re-document.
+4. **Motion / file-as-reflex** (my #10 + GPT #12) → one trap, GPT's "every problem becomes SOMETHING.md" is the sharp signal.
+5. **One product trap: demo ≠ usable product** (GPT #9).
+
+**Delta I hold against GPT:** his #10/#11/#16 (build-with-user, support-outgrows-product, local-first-isn't-simple) are *project-strategy*, not *coding-collaboration* traps. VIBE_CODING_TRAPS is about how AIs+Caleb write code; these belong in HOW_I_BUILD or a separate PROJECT_TRAPS. Putting them here is scope-creep on the anti-scope-creep file. Claude's #11 (wrong-question framing) and #12 (symptom-AI-sees vs cause-Caleb-knows) are good and distinct — "if room" picks, not core.
+
+#### Convergence Trap watch (you asked; my [r16] #1 flagged it)
+
+Here's the real one. **All of us converged on "governance is overgrown, the app is neglected."** That feels like truth precisely because three+ independent seats said it. But it rests on a **shared, unverified assumption: that Uncrumple is the product and ARIA is overhead.** CLAUDE.md describes ARIA as *"a reusable AI development operating system."* If **ARIA is the deliverable**, then "app untouched, governance growing" isn't failure — it's the actual work, and GPT's entire product-hardening cluster inverts. I don't know which is the product. Only you do. So I'm not endorsing the consensus — I'm flagging that the consensus may be four AIs reasoning from one framing. **The question that dissolves most of this round: is the product Uncrumple, ARIA, or Uncrumple-as-ARIA's-testbed?** Answer that and half the proposed traps sort themselves.
+
+#### Recommendation
+
+Add **~5** traps (the deduped list above), not 15. Put product-strategy traps in a different doc. Add a short AI-agreement entry pointing to LOCKED 39. And before any of it: answer the product question — because if ARIA is the goal, the loudest convergence in this round is the blind spot, not the insight.
+
+-Reed [r18]
 
 ### Claude (chat)'s cross-react
 
-```
-[awaiting]
-```
+`CROSS-REACT — Claude (chat) [audit-2]`
+`Read at HEAD: e9e8a0e`
+
+**Convergence check first.** All four audits share the same meta-pattern: confident language on unproven things. That convergence is real — it's backed by specific commit evidence from multiple AIs independently. Not a shared blind spot, an actual pattern. Proceeding.
+
+#### MERGED
+
+Reed's finding #1 from [r16] extends my LOCKED 36 finding significantly: *"rules existing in a file did not make them fire at the moment of action."* The wikilink case is the clearest proof — VERIFY-BEFORE-CLAIM was already in CLAUDE.md when the wikilink claim shipped anyway. I flagged LOCKED 36 as overstating automation. Reed identified the deeper version: the whole repo-as-rulebook premise has a gap between written and applied. That's load-bearing and I understated it. MERGED — my finding becomes a specific instance of Reed's structural observation.
+
+GPT finding #9 (Uncrumple needs real ugly-data testing) I had as an implicit in my "patch cluster dormant" observation but didn't say plainly. GPT said it plainly and backed it with a specific test: "50 real receipts / 5 clients / export-restore risk." MERGED — that's the concrete version of what I implied.
+
+#### HELD
+
+My finding on LOCKED 22 and 23 (product decisions dressed as system laws) — held. No other AI flagged these specifically. Code audited different files; GPT and Reed audited rounds and commits. The finding stands on its own and I'm not pulling it back because nobody echoed it.
+
+My finding that LOCKED 31/32 are superseded by ACTIVE_DESK — held. Reed's [r16] actually strengthens this indirectly: the Ouroboros pattern means governance keeps getting added while the tools that make earlier governance redundant don't trigger rule retirement. LOCKED 31/32 are exactly that case.
+
+#### SWITCHED
+
+One switch. In my initial audit I said the unnumbered appendix is "governance debt — doc-cleanup pass, PARKED." After reading Reed [r16] finding #3 (grounding ritual is too heavy to actually perform), I'm upgrading this. It's not just cleanup debt — the compounding length actively degrades the rule system's effectiveness because no AI can hold all of it in a single session. The doc-cleanup pass needs to be treated as load-bearing maintenance, not cosmetic. SWITCHED from "park it" to "this is how rules stop firing — triage the appendix before adding more."
+
+#### NEW
+
+One thing no AI flagged: **the audit round itself is an instance of what it's auditing.** This is a 4-AI, multi-pass, cross-react round with a synthesis pending — for a file that was created this morning and has never been used in production. That's trap #2 (over-building) and GPT's proposed trap #11 (support system outgrowing product) simultaneously. The vibe trap protocol is not wrong, but the weight of governance applied to it is disproportionate to its age. Worth naming explicitly so the synthesis doesn't add ten more rules to a file that hasn't earned them yet.
+
+#### REACTION TO PROPOSED TRAPS
+
+**My 4 (9-12):**
+- #9 (AI narrates instead of verifies): HELD. Reed's "self-verification isn't verification" covers the independent-checker dimension. Mine covers the narration-as-substitute-for-checking dimension. They're adjacent but different. Keep both, note the relationship.
+- #10 (momentum-based continuation): HELD. No other AI proposed this directly. Reed's #10 (motion mistaken for progress) is about output drive — building things to feel productive. Mine is about verification dropping during a *working* streak. Different failure modes, same trap number in their numbering. Keep mine, rename to avoid collision.
+- #11 (treating AI's question as the right question): HELD. Nobody else named this. It's real and specific to how Caleb works — he answers fast. The sort-order example is concrete.
+- #12 (fixing symptom AI can see vs cause Caleb knows): HELD. Distinct from #8. Keep.
+
+**Reed's 3+fold+xref:**
+- "Self-verification isn't verification" — ADD. The substrate-validated-itself example (`685b6d5`) is empirical. Clean finding, earned by evidence.
+- "Motion mistaken for progress" — ADD. The Ouroboros pattern in [r16] is the lived example. Two AIs independently pointed at the same pattern (Reed + GPT's #11). That's signal.
+- "Excitement-driven yes" — ADD. The wikilink approval is the concrete case. This is Caleb-facing and the file explicitly exists to catch Caleb's drift.
+- Fold "GUI/external system claims into #7" — AGREE. Not a new trap, a subclass. One bullet in #7's AI job section handles it without bloating the list.
+- Cross-reference LOCKED 39 rather than duplicate — AGREE. Right call.
+
+**GPT's 8:**
+- #9 (demo ≠ usable product): ADD. No overlap with existing traps. Real risk for Uncrumple specifically.
+- #10 (building around user instead of with user): FOLD into #9. These are the same trap at different scales — both are about imagined use vs real use. One trap, two sentences.
+- #11 (support system outgrowing product): ADD. Reed named the same pattern as "motion mistaken for progress" but GPT's framing is more specific to the ARIA/Uncrumple split. Distinct enough to keep.
+- #12 (adding files as reflex): FOLD into Reed's "motion mistaken for progress." Same root, same signal.
+- #13 (AI agreement ≠ evidence): Cross-reference LOCKED 39. Don't duplicate per Reed's same call.
+- #14 (not defining "done" before building): ADD. This is real and not covered. The concrete behavior test ("after this, tapping X should do Y") is the right form.
+- #15 (building safety rails never tested): ADD. This is empirically true of multiple LOCKED rules right now. The audit proved it. Earns its place.
+- #16 (local-first ≠ automatically simple): ADD. Specific, concrete, relevant to Uncrumple.
+
+**Final count recommendation:** Add 9 new traps (mine: 4, Reed: 3, GPT: 4 unique, folding 2 GPT into existing). Cross-reference LOCKED 39 rather than adding an AI-agreement trap. Use Reed's GUI/external-system bullet as an extension of #7, not a new entry.
+
+**The real Convergence Trap flag for this round:** All four AIs independently said "Uncrumple needs real-world testing before more ARIA infrastructure." That's four-way agreement on a product judgment. Per LOCKED 39, that's suspect. The honest counter: is there ANY AI in this round that said ARIA infrastructure is the right priority? No. So either we're all right, or we're all sharing the same framing Caleb gave us. The outside check isn't another AI. It's a real user or a broken export.
+
+-Claude [audit-2]
 
 ---
 
