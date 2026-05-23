@@ -12,8 +12,9 @@ Read at HEAD `a835f69`
 - [x] Claude (chat) audit complete (filed below, two-pass: initial + "anything else")
 - [x] Secondary round — proposed additions to `VIBE_CODING_TRAPS.md` (filed below)
 - [x] Cross-react phase — all four AIs filed (GPT, Reed [r18], Claude [audit-2], Code [r53])
-- [ ] Synthesis + fix list — BLOCKED on Caleb answering Reed [r18]'s product question
-- [ ] FINAL DECISION
+- [x] Product gate answered (Caleb 2026-05-22): Uncrumple-as-ARIA's-testbed, both matter, descriptor is placeholder
+- [x] Synthesis + fix list — light touch per Claude [audit-2]'s recursive observation
+- [x] FINAL DECISION — applied in single commit; round closed
 
 ARIA + Uncrumple work paused until this round closes.
 
@@ -921,18 +922,76 @@ One thing no AI flagged: **the audit round itself is an instance of what it's au
 
 ## Synthesis
 
-To open after cross-react.
+Read at HEAD `a77fb48`. Light-touch synthesis. The recursive observation Claude [audit-2] surfaced — *"the audit round itself is an instance of what it's auditing"* — is honored by NOT adding ten rules and three new files. We trim to what's actually earned.
+
+### Product gate answer (Caleb 2026-05-22)
+
+**Uncrumple-as-ARIA's-testbed. Both matter. Descriptor is a placeholder.**
+
+Branch result: most of GPT's product cluster lands but only as a balance check, not as commercial-product priority. Uncrumple must stay an honest testbed (real friction); commercial readiness isn't the success measure. "ARIA growing while app sits" stops being pure failure but the imbalance is real-ish — handled via the product-side checkpoint in ACTIVE_DESK, not via a new rule.
+
+### Real fixes (applied in commit a77fb48 → e9e8a0e → this commit)
+
+- LOCKED 27 misattribution in `docs/PORTABLE_PRIMITIVES.md` — clarified as CANDIDATE rule, not LOCKED 27 itself
+- `Last updated: April 2025` headers — fixed to `2026-05-22` in CLAUDE.md and LOCKED_ATTRIBUTES.md
+- LOCKED 22 (flag system) — moved to ROADMAP Saved Ideas; numbering stub preserved
+- LOCKED 23 (clone tool) — moved to ROADMAP Saved Ideas; numbering stub preserved
+- LOCKED 36 — caveat added: auto-capture only fires in Code CLI, not Claude chat
+- HOW_I_BUILD.md "ARIA reverse-engineered cognitive science" line — removed; replaced with honest "Caleb's lived observation"
+
+### Vibe trap additions (Reed [r18]'s deduped 5, applied)
+
+- **Trap 9 — A rule isn't real until it catches a repeat** (operationalizes Reed [r16] #1 / GPT #15 / Claude's 31/32-didn't-fire — load-bearing finding of the round)
+- **Trap 10 — Verification-gap** (collapses Claude's narrate-not-verify + momentum + Reed's self-verify — three signals, one trap)
+- **Trap 11 — AI agreement ≠ evidence** (short entry + pointer to LOCKED 39, not full duplicate)
+- **Trap 12 — Motion mistaken for progress** (Reed's #10 + GPT's #12 files-as-reflex)
+- **Trap 13 — Demo isn't usable product** (GPT #9)
+
+Plus: extended Trap #7 with the environments-AI-can't-observe subclass (Reed's fold proposal — Obsidian/GUI/external-system claims).
+
+### Process additions (applied)
+
+- **CLAUDE.md CLEAR USAGE RULE** — new step 1.5: vibe-audit-self-check at every /clear (Code's own self-check, not the full multi-AI ceremony). One of the few real firing surfaces Code has; addresses the rules-don't-auto-enforce finding.
+- **ACTIVE_DESK.md DO NOT LOSE** — recorded product gate answer + product-side checkpoint ("before next major ARIA infrastructure build, do ONE Uncrumple thing").
+
+### Deferred (NOT applied this round)
+
+Honest list of what was raised but didn't make it in:
+
+- LOCKEDs 31, 32 review (claimed superseded by ACTIVE_DESK — needs field-verification first, not a desk-claim)
+- LOCKED_ATTRIBUTES.md appendix triage (Claude flagged "governance debt — too long to read" — real but bigger scope; would itself be over-building)
+- LOCKEDs 20, 21 "CURRENT" naming review
+- CANDIDATE PROMOTION RULE + CEREMONY RULE numbering (unnumbered floats)
+- GPT's validation-tier vocabulary as a formal 6-tier system (using the IDEA inline; not formalizing)
+- GPT's "every rule needs a firing surface" as a separate framework (using the IDEA in the new at-clear vibe-check; not adding a separate file)
+- GPT's project-strategy traps #10, #11, #16 (build-with-user / support-outgrowing / local-first-not-simple) — belong in HOW_I_BUILD or future PROJECT_TRAPS, not VIBE_CODING_TRAPS
+- Claude [audit-2]'s 9-trap recommendation (lands on the bloat side of the bloat warning — Reed's 5 is the disciplined floor; Code [r53] backed Reed)
+- Claude's #14 (defining "done" before building) — the real fix is doing the product test, not adding another rule
+
+### Convergence Trap held in record
+
+All 4 AIs converged on "ARIA is overgrown; Uncrumple needs product proof." Reed [r18] identified this might be 4 AIs reasoning from one framing. Caleb's product answer ("both matter, testbed") partially dissolves the framing question — but the imbalance the convergence pointed at is still real enough to warrant the product-side checkpoint, NOT real enough to warrant rewriting half the governance.
 
 ---
 
 ## FINAL DECISION
 
-To open after synthesis. Outcomes:
-- Which findings to act on now
-- Which to add as candidates for future
-- Which to dismiss (false positive)
-- Permanent rule changes (if any)
-- Updates to `docs/system/VIBE_CODING_TRAPS.md` based on new patterns surfaced
+Round closed. ~9 file edits, one governance commit. Five real fixes + five new vibe traps + two process additions. No new files created. No rules added beyond the deduped 5. No multi-week refactor scheduled.
+
+**The shape of the synthesis matches the trap the round was designed to catch.** If the audit had ended with ten new rules and three new files, the audit would have failed by its own standard. It didn't. That's the actual headline.
+
+**What changes day-to-day going forward:**
+
+1. Every /clear now includes a Code-side vibe-trap self-check before wrap. First test of "every rule needs a firing surface" — this rule has one.
+2. Before next major ARIA infrastructure build, one Uncrumple thing happens first. Caleb's call when to fire.
+3. Vibe traps 9-13 are part of the watch-list AIs read at session start.
+4. LOCKED 22/23 no longer in the way of LOCKED file's signal-to-noise.
+5. April 2025 headers no longer mislead.
+
+**Open for next round (when ready, not now):**
+
+- LOCKED_ATTRIBUTES.md structural cleanup pass (appendix triage, "CURRENT" review, unnumbered rule numbering)
+- LOADBLOCK handoff doc (Caleb's open ask end of session)
 
 ---
 

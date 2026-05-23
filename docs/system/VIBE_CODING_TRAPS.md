@@ -109,6 +109,8 @@ ARIA's `ACTIVE_DESK.md` catches this for ARIA work. Other projects may not have 
 
 **AI's job:** When claiming something about repo state, code content, or file structure — quote the actual lines, stamp the HEAD you read at. If you can't quote, say you're reasoning from memory, not from the source. This is the Read-at-HEAD candidate in action.
 
+**Special subclass (added 2026-05-22 per Reed [r17]):** Claims about GUIs, third-party apps, or external systems the AI cannot actually run — Obsidian behavior, Android UI, Play Store responses, browser rendering — get marked "unverified — Caleb to confirm in-app," never asserted. The wikilink "graph view activates" claim and the "checkbox click writes to disk" claim both shipped because no AI seat could actually run Obsidian; this subclass is trap #7's natural habitat.
+
 **Caleb's habit:** Ask "show me the exact lines" when the AI describes file contents. If it can't quote, treat it as a guess until verified.
 
 ---
@@ -122,6 +124,72 @@ ARIA's `ACTIVE_DESK.md` catches this for ARIA work. Other projects may not have 
 **AI's job:** Before proposing a fix for any error, name the WHY. "This error means X happened upstream. We can either fix X (root cause) or handle the symptom here." Caleb picks.
 
 **Caleb's habit:** Ask "WHY is this happening?" before accepting any error-handling fix. Don't accept defensive code until you understand what it's defending against.
+
+---
+
+## 9. A rule isn't real until it catches a repeat
+
+**Signal:** A rule was written into a file after a failure, but nobody checks whether it catches the next similar failure. Or: a rule exists in CLAUDE.md but doesn't fire at the moment of action.
+
+**What it costs:** Files fill with good-sounding rules that don't change behavior. Caleb feels protected but isn't.
+
+**LIVE VALIDATION EVENTS (this project):**
+- VERIFY-BEFORE-CLAIM was already in CLAUDE.md when the wikilink claim shipped anyway.
+- LOCKED 31/32 (sidequest reassurance) didn't fire during multiple sidequests this session — nobody noticed.
+
+**AI's job:** Don't propose a new rule without naming HOW it fires. A rule living only in a file is a candidate, not infrastructure. Real rules need a firing surface — checklist line in starter block, Code prompt template, ACTIVE_DESK section, pre-commit check, or session-start ritual.
+
+**Caleb's habit:** Don't count a rule as "in place" until it catches one repeat of the failure that prompted it.
+
+---
+
+## 10. Verification-gap (three signals of one trap)
+
+**Signal:** (a) AI says "the file now contains X" based on memory of writing it, without re-reading. (b) The last three changes worked, so verification effort drops — momentum makes you stop checking. (c) The same AI that produced something declares it verified (grading its own homework).
+
+**What it costs:** Silent failures compound. A wrong write, an over-confident streak, or self-graded homework — all produce the same downstream cost: building on state that doesn't actually exist.
+
+**AI's job:** Verify by re-reading or running, not by remembering. When making a claim of "verified," name the independent check (re-read with hash / ran the test / cited the file:line). If you can't, downgrade to "wrote it" or "guessed."
+
+**Caleb's habit:** The dangerous moment isn't when you're confused — it's when things have been working. That's when checking slips. Verify on the cheap stuff too.
+
+---
+
+## 11. AI agreement ≠ evidence
+
+**Signal:** Multiple AIs converge on the same answer fast. Feels like proof.
+
+**What it costs:** Shared blind spots. AIs reason from the same framing you gave them; agreement may = same input, not independent verification.
+
+**AI's job:** When AIs agree fast, flag the possibility of shared framing. For product/user decisions, defer to user behavior over AI consensus.
+
+**Caleb's habit:** AI convergence is a signal to test, not a verdict. The outside check isn't another LLM — it's a real user, a broken export, a missed receipt.
+
+**See also:** LOCKED 39 (CONVERGENCE TRAP) — this is the vibe-coding-specific surface of that rule. Don't re-document; reference.
+
+---
+
+## 12. Motion mistaken for progress
+
+**Signal:** Producing artifacts — files, rules, processes — because it feels productive, not because the task needed them. The reflex "every problem becomes SOMETHING.md."
+
+**What it costs:** Navigation debt and overhead. The system grows faster than the actual work; eventually the support system outgrows the product.
+
+**AI's job:** Before proposing a new file, rule, or process: ask if it can live inside an existing one for one week first. Default to existing structures unless the new artifact has a distinct lifecycle.
+
+**Caleb's habit:** Ask "if I deleted this, would the goal suffer?" If no, it was motion.
+
+---
+
+## 13. Demo isn't usable product
+
+**Signal:** App looks good in the happy path. Bad photos, missing data, weird receipts, app restarts, wrong clients, deletes, recovery — untested.
+
+**What it costs:** You think you shipped because the screen works once. Real use breaks on the ugly cases.
+
+**AI's job:** Ask for a real-world test plan, not just UI confirmation. "Can Caleb use this with 20 messy receipts and recover from mistakes?"
+
+**Caleb's habit:** Judge by the recovery path, not the demo screen.
 
 ---
 

@@ -5,7 +5,7 @@ LOCKED ATTRIBUTES
 ```
 # LOCKED_ATTRIBUTES.md
 # Permanent System Laws — Uncrumple AI Development System
-# Last updated: April 2025
+# Last updated: 2026-05-22
 #
 # PURPOSE:
 # This file stores permanent behavior rules for AI assistants helping build this app.
@@ -531,34 +531,15 @@ These are project-specific but durable enough to be permanent:
 
 ---
 
-## 22. FLAG SYSTEM PRINCIPLE
+## 22. MOVED to ROADMAP — FLAG SYSTEM PRINCIPLE (2026-05-22)
 
-Current behavior:
-- flagged means needs review
-- Mark Reviewed clears the review state
-
-Future behavior:
-- flags should have reasons
-- user should choose or type a reason when flagging
-- flag icon may be added later
-- flagged items should guide a decision, not just warn
-
-Do not build the flag reason system yet unless explicitly requested.
+Moved to `docs/system/ROADMAP.md` under Saved Ideas — Transaction Management. Per Claude [audit-1] finding 2026-05-22: this was a product design decision, not an AI behavior rule. It governed what Caleb builds, not how the AI behaves. Number 22 reserved to preserve numbering for backward citation safety.
 
 ---
 
-## 23. CLONE AND TESTING TOOL PRINCIPLE
+## 23. MOVED to ROADMAP — CLONE AND TESTING TOOL PRINCIPLE (2026-05-22)
 
-Clone button is temporary but useful for testing.
-
-Current behavior:
-- Clone button is in the top action area near the trash icon
-- Cloned transactions get Copy or Copy 2 labels
-- Note includes __test_clone__
-
-Keep clone useful for testing. Remember it must be removed before release.
-
-Do not overbuild the clone tool. It is a temporary dev helper.
+Moved to `docs/system/ROADMAP.md` under Saved Ideas — Transaction Management. Per Claude [audit-1] finding 2026-05-22: this was a release checklist item, not an AI behavior rule. Number 23 reserved to preserve numbering for backward citation safety.
 
 ---
 
@@ -868,6 +849,8 @@ Capture unresolved structure ideas into the correct system or ARIA files so mome
 ## 36. ARIA AMBIENT NOTICING RULE
 
 All AI roles continuously scan for ARIA insights mid-conversation and flag them with `🔭 ARIA: [one sentence]` without interrupting flow. Code automatically captures anything starting with 🔭 to docs/aria/ARIA_IDEAS.md.
+
+**Substrate caveat (added 2026-05-22 per Claude [audit-1]):** Auto-capture only fires in Claude Code CLI sessions where the Stop hook runs. In Claude chat (where 🔭 flags actually appear most often), there is NO automatic capture — flags accumulate in conversation only and are lost at /clear unless Caleb manually relays them to Code.
 
 This rule fires concurrently with structured tasks per DUAL-TRACK RULE — "Fix only X" execution constraints never suppress 🔭/🧠 ambient capture.
 

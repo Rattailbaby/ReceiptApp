@@ -122,11 +122,12 @@ Read this file at session start before proposing architecture or tooling. Surfac
 **When to use:** Whenever multiple AIs converge quickly on the same answer.
 **How to apply:** When you notice convergence happening fast, ask: "what if this is a shared blind spot? what would prove it wrong?" Reed invoked this on the "single highest-leverage fix" claim during Cluster E — and was partly right.
 
-### Caleb Signal Stays Verbatim
+### Caleb Signal Stays Verbatim (CANDIDATE rule — not LOCKED yet)
 **Simple idea:** Don't compress Caleb's actual words into summaries before AIs react to them. The compression loses signal (emphasis, uncertainty, friction, exact phrasing).
 **When to use:** Whenever Caleb's input is being relayed to other AIs.
 **How to apply:** Quote Caleb verbatim. Preserve stars (`***`), exclamation, all-caps, repeated emphasis. Compressed `Caleb: [one line]` summaries are scan-aids only — never the primary signal.
 **Why it works:** Caleb's reactions ARE the product signal. "This is too rigid" tells AIs more than "Caleb had concerns about rigidity" ever would.
+**Status:** This is a CANDIDATE rule pending promotion in `docs/system/CANDIDATE_ATTRIBUTES.md` — extends the principle of LOCKED 27 (WORDING PRESERVATION RULE) to user-authored input. Not the same as LOCKED 27.
 
 ### Vibe coding traps (see docs/system/VIBE_CODING_TRAPS.md)
 **Simple idea:** A list of 8 patterns AIs (or Caleb) fall into when building too fast: accepting code you don't understand, over-building, not running the code, premature abstractions, getting lost, "best practice" without justification, confident-wrong outputs, error masking.

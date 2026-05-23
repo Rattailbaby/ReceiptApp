@@ -167,3 +167,7 @@ Raw 1318 flags "DESK" as not yet a word Caleb naturally says. The file is named 
 - **Read-at-HEAD candidate** — multiple live validation events today. Strong promotion candidate.
 - **Reed substrate now has 4 enforcement layers** — Anthropic tool roster (out of reach), GitHub Apps scope (limited Caleb control), Cloud env setup script (Caleb-controlled), Role block (behavioral). Setup script is the strongest layer Caleb actually controls.
 - **`soc` is locked to its meaning** — fuzzy stream-of-consciousness idea. Never repurposed for concrete deferred tasks. That's what `later`/`q`/`queue` are for.
+
+- **Product question answered 2026-05-22:** Uncrumple-as-ARIA's-testbed. Both matter. Uncrumple is a real-enough product to be an honest testbed for ARIA primitives — but its commercial measure isn't the success metric; its ability to surface ARIA primitives via real friction is. "Testbed" is a placeholder descriptor — rename when a Caleb-natural word lands.
+
+- **Product-side checkpoint (hard rule, 2026-05-22):** Before next major ARIA infrastructure build, do ONE Uncrumple thing — even small. Real receipts, real bug fix, real export test. Surfaced by the vibe trap audit; the GPT/Reed convergence on "ARIA growing while app sits" was real even after the product gate answered. Caleb's call when to fire this.

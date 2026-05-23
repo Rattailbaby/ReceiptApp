@@ -1442,6 +1442,35 @@ tagIds always array
 - Client archive — long press → Archive, preserved history, separate collapsed section
 
 ## Saved Ideas — Transaction Management
+
+### Flag system principle (moved from LOCKED 22, 2026-05-22)
+
+Current behavior:
+- flagged means needs review
+- Mark Reviewed clears the review state
+
+Future behavior:
+- flags should have reasons
+- user should choose or type a reason when flagging
+- flag icon may be added later
+- flagged items should guide a decision, not just warn
+
+Do not build the flag reason system yet unless explicitly requested.
+
+### Clone and testing tool principle (moved from LOCKED 23, 2026-05-22)
+
+Clone button is temporary but useful for testing.
+
+Current behavior:
+- Clone button is in the top action area near the trash icon
+- Cloned transactions get Copy or Copy 2 labels
+- Note includes __test_clone__
+
+Keep clone useful for testing. **Remember it must be removed before release.**
+
+Do not overbuild the clone tool. It is a temporary dev helper.
+
+
 - Swipe left to delete
 - Duplicate transaction alert (same merchant + amount + day)
 - Recurring transaction detection

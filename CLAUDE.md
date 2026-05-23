@@ -1,5 +1,5 @@
 # UNCRUMPLE PROJECT MASTER FILE (CLAUDE_CODE_MASTER.md)
-Last updated: April 2025
+Last updated: 2026-05-22
 
 This file is for Claude Code only.
 Read this entire file before editing anything.
@@ -684,6 +684,21 @@ When the user says "clear" or asks to clear Claude Code:
 
 1. Run session metrics (count patches this session, 
    estimate context heaviness) and report inline.
+
+1.5. VIBE-AUDIT SELF-CHECK (added 2026-05-22):
+   - Re-read docs/system/VIBE_CODING_TRAPS.md (do not skim — full read).
+   - Scan files Code touched this session for confident-wrong patterns:
+     "validated/proven/earned/tested" claims without evidence; rules
+     added without firing surfaces; motion-as-progress (multiple files
+     for one need); claims about environments Code couldn't actually
+     run (GUIs, external services).
+   - Surface 0-3 honest findings to Caleb before wrap. Not exhaustive —
+     pick highest-yield. If clean, say so explicitly rather than padding.
+   - This is the AT-EVERY-CLEAR application of the vibe trap protocol —
+     Code's own self-check, NOT the full multi-AI ceremony. Per Reed
+     [r16] #1 (2026-05-22 audit round): rules-in-files don't auto-enforce
+     without a firing surface; this step is one of the few real firing
+     surfaces Code has.
 
 2. Automatically run wrap session first:
    - Read docs/SESSION_LOG.md

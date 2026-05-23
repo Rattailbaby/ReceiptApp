@@ -129,7 +129,7 @@ This is the cheapest insurance against losing context across sessions. Skip it a
 
 - **Don't make architectural decisions when tired.** They calcify. Caleb specifically: your best decisions come from friction-state (your phrase). Honor that.
 - **Don't run multi-AI rounds late.** They produce a lot of reading and you'll skim what matters. Schedule rounds when you can engage.
-- **Step away when stuck.** ARIA reverse-engineered cognitive science says insight comes after the break, not during the grind.
+- **Step away when stuck.** Caleb's lived observation: insight tends to come after the break, not during the grind. Honor that pattern.
 
 ---
 
