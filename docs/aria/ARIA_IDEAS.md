@@ -4,6 +4,30 @@ Ideas specific to ARIA as a product. Not Uncrumple features.
 
 ---
 
+[2026-05-24] — Principle: "Portable Primitives, Local Shape" (also: "Vocabulary travels, structure stays local")
+
+ARIA exports primitives, not conclusions. The pattern catalog (vocabulary, named traps, awareness) travels universally between projects — knowing what "Junk Drawer" or "verification-gap" means costs nothing to carry. The structural apparatus (files, ceremonies, rules-with-firing-surfaces) does NOT travel preemptively — each project earns its own through real friction.
+
+Operational decision rule: structure emerges in a project when the cost of the next failure exceeds the cost of the structure. Same trap class, different projects, different earned-vs-not answers.
+
+Convergence event 2026-05-24: Code [r60] and Claude (chat) independently reached basically the same principle through different paths (Code: "vocabulary travels, structure stays local"; Claude chat: "scaffold don't mold / portable primitives local shape / seed crystals not transplants"). Two Claude-substrate AIs reaching the same conclusion is NOT independent validation — LOCKED 39 (Convergence Trap) flag. Principle still needs testing against a non-Claude reasoning path before promotion.
+
+Better metaphors from Claude (chat): "ARIA is a starter nervous system, not a house plan." / "Seed crystals, not transplants."
+
+[2026-05-24] — Outside-read findings worth revisiting (LBclaude, after 5-question fill-in)
+
+Three items from LoadBlock Claude's outside perspective on ARIA, worth Caleb sitting with later — not for action, for honest reflection:
+
+(a) The "which project are you actually building?" test: if Uncrumple shipped tomorrow at $1 and made $50/year and stalled, would Caleb say ARIA succeeded because it produced a shipped product, or would he feel ARIA was the actual point and Uncrumple was the excuse? The answer tells him which project is currently subordinate. Lots of great work happens when someone is officially building X but actually building Y — just know which one.
+
+(b) "No done state is avoidance" — same pattern as Ouroboros one layer up. Four possible done-states proposed: ship-a-real-product / one-other-adopter / 30-days-no-new-traps / I-stop-noticing-it. Doesn't have to be written down; pick one as internal compass.
+
+(c) Alternative frame: "ARIA is not infrastructure. ARIA is a research program with multiple test sites." Bi-directional (LoadBlock contributes back to ARIA's catalog, not just receives from it) vs one-directional (ARIA gives, LoadBlock takes). The mechanic dissolves the organic-vs-system paradox. The label ("principal investigator") is premature — adopt the mechanic, skip the label.
+
+(d) Speculative but worth flagging for later: LBclaude pushed the claim that "ARIA might be the thing you should charge money for, not Uncrumple." Methodology-as-product market is brutal (Agile/GTD/BASB shape — book + community + consulting + authority, not software). Don't act on this now. Watch for the trigger: when another builder asks "how did you do that?", that's when ARIA is ready to leave its container.
+
+---
+
 [2026-05-06] — Adaptive user modeling
 ARIA learns how a specific user works over time. Notices patterns 
 like inspiration flow states, preferred working hours, idea density 
