@@ -9,9 +9,9 @@ Cluster F topic: context drift / staleness / file citation. The packet is itself
 ## Status
 
 - [x] GPT independent response received
-- [ ] Reed independent response pending
-- [ ] Code briefing draft (after both independent responses)
-- [ ] Reed audit of Code's briefing (after briefing)
+- [x] Reed independent response received
+- [x] Code briefing draft filed (below)
+- [ ] Reed audit of Code's briefing pending
 - [ ] Caleb reviews briefing + audit side-by-side with raw → decide if briefing format is trustworthy
 - [ ] Cross-react phase (later, only if briefing format earns trust)
 
@@ -233,17 +233,164 @@ Final position:
 
 ## Reed's response (verbatim)
 
+Read at HEAD `fe103bb` (packet) · origin/main now at `6904ed6` · working tree still `9a00d01` (read via `git show`). Reed flagged the freshness gap as a Cluster F event happening inside the Cluster F round.
+
 ```
-[pending — paste verbatim when received]
+CLUSTER F REACTION (packet-driven)
+Items: 66–74 + Cluster F-adjacent + four live validation events
+Read at HEAD: fe103bb (packet) · origin/main now at 6904ed6 · my working tree still 9a00d01 (read via git show)
+Reactor: Reed
+for [p1] in [r30]
+
+1. Core problem. Context drift *disguised as agreement*. Each seat reasons from a world-model that has silently diverged from the repo (or from each other), so outputs are locally coherent and globally wrong. The danger is that it presents as confident consensus, not as error — there's no error message for "your reality lagged." Live proof: GPT told Caleb to ship a patch already shipped one commit earlier (Event 1 — model lagged repo by minutes); I've reasoned from a multi-day-stale tree all session (Events 2/4); Code and I were *both* confidently wrong on wikilinks from a shared prior, not a file-read (Event 3).
+
+2. Strongest repeated signal. *Confidence is not currency; local coherence is not global correctness.* Items 68/69/70/71/72/74 all circle one nucleus: never trust an AI's claim about repo state unless it's anchored to a checkable, current source — and surface the gap between what the AI saw and what's actually live.
+
+3. Best unique idea. #73 — "context files are written for your memory, not for cold reconstruction." It's the only *preventive* item; every other one is a *detector*. The others flag drift after it exists; #73 attacks the root — files rot into ambiguity because they're written assuming the reader already has the context. Evidence I hit first-hand: when I cold-grounded this session, ACTIVE_DESK's DONE section assumed I knew what "MPE checkbox write-back" meant — I had to infer. A cold-read test ("paste into a fresh session, ask what's ambiguous/assumed-but-unstated") catches that rot before it bites. Every other Cluster F mechanism degrades unless the underlying files survive a cold read.
+
+4. Conflict / risk inside the cluster (this is where I push hardest).
+- (a) Over-instrumentation → the anti-drift machinery becomes its own drift. Items 70+71+72+67+stamps stack into a heavy session-start ritual *on top of* a grounding list Claude's LOCKED audit and my [r16] #3 already flagged as too heavy to fully perform. A ritual nobody fully performs silently doesn't fire (the "rules don't fire" finding). Pick the ONE mechanism that auto-fires, not five that need discipline.
+- (b) 7 of 9 items detect, only #73 prevents. A pile of detectors still needs someone to *look*. A version number nobody checks is just another stale number.
+- (c) The CONTEXT_VERSION catch (#72). A manual integer that "increments per meaningful update" *lies the moment someone edits without bumping it* — and a freshness indicator that can silently lie is worse than none (false confidence). Git's HEAD hash already IS a non-fakeable, auto-incrementing version with a timestamp. #72 reinvents what Read-at-HEAD already gives, but adds a manual-maintenance failure mode git doesn't have.
+
+5. Caleb signal.
+> "code does this sometimes but hes right... this is a scary possibility and should be locked in.. or out?" (raw 1616)
+
+He names the lived symptom (Code asserting from inference, not file-read) *and* shows real ambivalence — "locked in.. or out?" That "or out?" is the tell: he's not sure the fix is *more* structure. It might be *less* — the drift may be partly caused by state sprawl (too many files/rules for anyone to hold the whole picture). The cluster's instinct is to add machinery; Caleb's own words caution against assuming that. (Plus raw 188: "SOP" isn't a name he'd say.)
+
+6. BUILD NOW — compounds on Read-at-HEAD, doesn't duplicate. Extend the stamp from `Read at HEAD <hash>` to `Read at HEAD <hash> · origin/main at <hash> · Δ N commits`. Read-at-HEAD currently tells you *which* version you read; it does NOT tell you if that's *current* — my honest stamp "read at 9a00d01" has been truthful and useless about freshness for days. The delta converts silent staleness into a visible number at the *top* of every repo-aware response. It rides on git (un-fakeable, auto), needs no new file, and would have surfaced all four live events up front. Pair with #70 (state-claims carry their `file@hash`), which I already do via `git show <hash>:file` + quote — just formalize that the quote names its hash.
+
+7. SAVE ONLY. #74 (same file ≠ same understanding) — true, but it's the *why* behind the cluster, not a build; save as awareness. #73's *monthly* cadence — save the schedule; build only the habit (see field 9). The `sop`/state-of-play command (#66) — see field 8.
+
+8. DEFER / REJECT.
+- REJECT #72 as a new manual version field — git HEAD already is the version, without the lying-when-unbumped failure mode. Use the field-6 delta instead.
+- DEFER #67's drift-prompt as a standing every-session mandate — good intent, but it adds to the already-overweight ritual; fold its intent into the freshness-delta rather than a separate paste-every-time step.
+- #66 (`sop` command): check for duplication before building. You already have the `desk` trigger that prints ACTIVE_DESK state — a state-of-play command may largely *be* `desk`. If a distinct one is still wanted, Caleb-natural names over "SOP": `where` ("where am I / where we at"), `catchup`, or `status`. His word wins; don't build until he picks and until you've confirmed it's not just `desk`.
+
+9. Smallest next action. One edit to `CANDIDATE_ATTRIBUTES.md` where the Read-at-HEAD Stamping candidate already lives: add the origin-delta to its stamp format. No new file. Separately, add a one-line habit: *when any seat grounds cold and hits an ambiguity, log it* (the lightweight, opportunistic version of #73 — earn the monthly cadence later).
+
+10. Code prompt (paste-ready).
+
+    Edit ONLY docs/system/CANDIDATE_ATTRIBUTES.md. No new files. Minimal.
+
+    1. Find the existing "Read-at-HEAD Stamping" candidate. Extend its stamp
+       format from:
+         "Read at HEAD <hash>"
+       to:
+         "Read at HEAD <hash> · origin/main at <hash> · Δ N commits behind"
+       Add one line of rationale: a stamp records WHICH version was read but
+       not whether it is CURRENT; the delta makes staleness visible up front.
+       Cite the four 2026-05-19→21 live validation events as evidence (GPT
+       ship-already-shipped; Reed multi-day sandbox staleness; Code+Reed
+       wikilink; Reed mid-round staleness).
+
+    2. Append a one-line sub-point: "Cold-read capture — when any seat grounds
+       from cold and hits an ambiguity (assumed-but-unstated context), log the
+       ambiguity. Earn the scheduled monthly cold-test later."
+
+    Do NOT create a CONTEXT_VERSION field (git HEAD already serves it).
+    Do NOT build a state-of-play command yet (may be redundant with `desk`;
+    naming pending Caleb).
+    Do not touch app code. Commit and report changed files + new HEAD.
+
+Convergence Trap watch (packet asked): every Cluster F item points the same way — *add anti-drift instrumentation* — which is exactly when a shared blind spot hides. The blind spot: the cure for drift is assumed to be more state-tracking, but more machinery is more surface to go stale, and the ritual is already too heavy to fully fire. Caleb's "or out?" is the dissenting signal. The convergence-resistant move is to prefer the *one* mechanism riding on something un-fakeable and automatic (git HEAD delta) over the five that need human discipline — which is why I'm rejecting #72 rather than adding it, even though the whole cluster leans toward it.
+
+Independent answer only — haven't seen GPT's or Claude's. Weigh against theirs.
+
+-Reed [r20]
 ```
 
 ---
 
 ## Code's briefing draft
 
-```
-[to be drafted after Reed's response lands — one-pass discipline]
-```
+> This is the test of the briefing format. Per the revised design after Reed [r19] + Claude [outside-read-1] pushback: "Code's own uncertainty" replaces "Caleb-proxy catches." Code reports its own observations, never claims to speak as Caleb's judgment. Reed audits this briefing against the raw responses in a separate step. Caleb reads raw + briefing + audit side-by-side.
+
+### What happened
+
+Caleb manually relayed the Cluster F packet (5 days old, sealed at HEAD `749ad9f`) to GPT and Reed. Both responded independently. GPT framed the core problem as "reality drift." Reed framed it as "context drift disguised as agreement." Both honored the packet's rules (Read-at-HEAD stamping, no synthesis, signed responses). Reed additionally stamped the freshness gap (origin/main moved during the round itself — Cluster F event happening inside Cluster F).
+
+### Where they agreed
+
+- **Core problem:** both named context drift / reality drift as confidence-without-evidence. Reed's framing emphasized "disguised as agreement" (the locally-coherent globally-wrong failure mode).
+- **Strongest signal:** state must be stamped/checkable before trust.
+- **Best unique idea:** both independently picked **item #73 — context files are written for your memory, not for cold reconstruction.** Both flagged it as the only PREVENTIVE item (all other items are detectors).
+- **Caleb-naming honored:** both explicitly rejected "SOP" as a command name per Caleb's verbatim signal.
+- **Compound on Read-at-HEAD, don't duplicate.**
+- **Reject `CONTEXT_VERSION`** (item #72): both rejected, slightly different reasons. GPT: "HEAD stamping already solves most repo version drift." Reed: "a manual integer lies the moment someone edits without bumping it — silently-lying freshness indicator is worse than none."
+- **Don't create a new file.**
+- **The ceremony risk:** both flagged that blanket stamping would over-instrument the workflow.
+
+### Where they disagreed
+
+The real divergence is on what to BUILD:
+
+| | GPT [r30] | Reed [r20] |
+|---|---|---|
+| Proposed build | New `state check` protocol/command | Extend Read-at-HEAD stamp format with `origin/main` delta |
+| Scale | User-facing (Caleb invokes) | AI-facing (stamp every repo-aware response) |
+| Where it lives | `ACTIVE_DESK.md` protocol section | `CANDIDATE_ATTRIBUTES.md` (existing candidate extended) |
+| Naming | "state check" (Caleb-natural) | Defers naming; flags `state check` may be redundant with existing `desk` trigger; suggests `where` / `catchup` / `status` if distinct command needed |
+| Discipline reliance | Human (Caleb says "state check") | Automatic (rides on git, un-fakeable) |
+
+GPT's contrarian flag: "blanket stamping = ceremony." Reed's contrarian flag: "every Cluster F item leans the same way = blind spot — the cure is assumed to be more state-tracking, but more machinery is more surface to go stale."
+
+These aren't mutually exclusive — both could be done, or just one, or neither. They target different scales of the same problem.
+
+### Best ideas
+
+- **Reed's origin-delta stamp** (`Read at HEAD <hash> · origin/main at <hash> · Δ N commits behind`) — automatic, un-fakeable, surfaces stale-state at the TOP of every response. Would have caught all four live validation events.
+- **#73 cold reconstruction test** (both picked) — the only preventive item; addresses why files rot into ambiguity over time.
+- **Reed's "cold-read capture" habit** — opportunistic version of #73 (log ambiguities when any seat hits one cold), earn the monthly cadence later.
+- **Reed's redundancy check** on `state check` vs existing `desk` trigger before building anything new.
+
+### Things Caleb might want to look at
+
+These are not "best for the system" — these are things Code thinks might spark Caleb personally:
+
+- **GPT's "reality drift" framing.** Cleaner naming than "context drift." If Caleb wants a public-facing name for the failure class, this is sharper.
+- **Reed's "or out?" reading of Caleb's verbatim signal.** Reed interprets Caleb's "locked in.. or out?" as real ambivalence — Caleb may be sensing that the fix is LESS structure, not more. The whole cluster instinctively adds machinery; Caleb's own words caution against assuming that's right.
+- **The recursive observation Reed surfaced:** Cluster F is about staleness, and the packet was itself stale (sealed 5 days ago), and origin/main moved DURING the round (from `fe103bb` to `6904ed6`), and Reed's working tree has been stale all session. The cluster is studying its own symptom in real time.
+- **Two of GPT's "save only" items** — monthly cold reconstruction test + model-update probe runs — feel like real future work but not now.
+
+### Code's own uncertainty
+
+Things Code is least sure about, surfaced for Caleb's eye (not "Caleb would have caught" — just Code's honest unknowns):
+
+- **I haven't actually verified Reed's claim that `state check` (GPT's proposal) would be redundant with the existing `desk` trigger.** Reed's claim is plausible — `desk` does print ACTIVE_DESK state — but `state check` as GPT defined it includes "Read" (files actually read), "Not read" (important things missed), "Stale risk" — those go beyond what `desk` shows. The two might be complementary, not redundant. Worth Caleb checking the `desk` trigger output and deciding if GPT's `state check` fields would actually add something.
+- **I'm not sure if Reed's origin-delta stamp would fire as expected in practice.** The stamp depends on the AI actually running `git rev-parse origin/main` (or equivalent) before responding. AIs in chat (Claude, GPT) don't have repo access automatically — they'd be stamping their READ-at-HEAD but not the origin/main delta. The delta is most useful for AIs that already have repo access (Code, Reed). Worth thinking about whether the stamp format applies universally or only to repo-aware seats.
+- **Convergence concern (genuine, not flag-spam):** GPT and Reed both picked #73 as the best unique idea. That convergence might be real signal OR might be both AIs reaching for the most "philosophically interesting" item over the most "operationally useful" one. Worth Caleb's read on whether #73 actually solves a problem you have or just sounds good.
+- **The frame Reed surfaced — Caleb's ambivalence might mean LESS structure, not more.** I don't know how to act on that. If "more rules" is the wrong answer, the path forward isn't another structure-cleanup pass — it might be a real triage/deletion. But that's outside this round's scope and I shouldn't pull it in.
+
+### New terms / processes proposed
+
+- **`state check` command** (GPT) — print Current / Read / Not read / Stale risk / Next.
+- **`origin/main · Δ N commits behind` stamp extension** (Reed) — append to existing Read-at-HEAD stamps for repo-aware seats.
+- **Cold-read capture** (Reed) — opportunistic logging when any seat hits ambiguity cold.
+
+### Final recommendation
+
+This is where the briefing format will be most stress-tested. I'm presenting options instead of picking:
+
+**Option A — Reed's path:** Edit `CANDIDATE_ATTRIBUTES.md` only. Extend Read-at-HEAD stamp format with origin-delta. Add cold-read capture line. No new commands. Defer `state check` until you've checked it against `desk`. Smallest possible change.
+
+**Option B — GPT's path:** Edit `ACTIVE_DESK.md` only. Add `state check` protocol with the five fields. Defer the stamp extension. User-facing command Caleb can invoke.
+
+**Option C — Both:** Do A and B. Two small commits, both small changes, different surfaces.
+
+**Option D — Neither yet:** Reed's contrarian read says the whole cluster leans toward "more instrumentation" and that might be the trap. Sit with it. Use the round as awareness signal, don't build anything. Pick later when something actually breaks.
+
+**Option E — Caleb's call:** something else entirely.
+
+Code doesn't recommend a default. The four options are honest reads of the round. Per the revised design, Code drafts, Caleb decides.
+
+### Caleb decision (post-audit)
+
+To fill in after reading the briefing + Reed's audit + raw (if desired):
+
+- [ ] Approve briefing format — proceed; pick Option A/B/C/D/E for actual implementation
+- [ ] Modify briefing format — what needs to change for next round
+- [ ] Hold — briefing format isn't trustworthy yet, fall back to raw-only
 
 ---
 
