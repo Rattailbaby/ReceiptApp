@@ -304,9 +304,94 @@ Independent answer only — haven't seen GPT's or Claude's. Weigh against theirs
 
 ## Code's briefing draft
 
-> This is the test of the briefing format. Per the revised design after Reed [r19] + Claude [outside-read-1] pushback: "Code's own uncertainty" replaces "Caleb-proxy catches." Code reports its own observations, never claims to speak as Caleb's judgment. Reed audits this briefing against the raw responses in a separate step. Caleb reads raw + briefing + audit side-by-side.
+> First version was too jargon-heavy — Caleb couldn't read it. Rewrote in plain language 2026-05-24. Original AI-internal version is preserved at the bottom (see "Original briefing — kept for the audit, not for reading").
 
-### What happened
+### What just happened, in plain language
+
+Five days ago you packaged a topic called "Cluster F." The topic is: AIs sometimes say things confidently that turn out to be based on stale or wrong information. They sound right but they're working from old data. Today you asked GPT and Reed to react to that packet and propose how to catch this problem before it bites us.
+
+Both responded. Their reactions are saved above (the "GPT's response" and "Reed's response" sections). This briefing is the short version of what they said.
+
+### What they both think the problem is
+
+Same thing, different words.
+
+- **GPT calls it "reality drift"** — each AI may be looking at a slightly different version of reality (old files, wrong assumptions, things you said but they remember differently) and outputs still sound coherent.
+- **Reed calls it "context drift disguised as agreement"** — same idea, with the extra point that the dangerous case is when multiple AIs sound CONFIDENT TOGETHER. You can't tell they're all working from the same wrong picture.
+
+Both pointed at real examples that happened this week: GPT told you to ship a patch that had already shipped; Reed has been working from a 5-day-old version of the repo all session; we both got the wikilinks thing wrong from a shared assumption.
+
+### Where they agree on what NOT to do
+
+- **Don't rename it "SOP."** You said "SOP" isn't a word you'd naturally say. Both honored that.
+- **Don't build a new file.** Both said: extend something that already exists rather than create new infrastructure.
+- **Don't add a "version counter" you have to manually bump.** Both rejected this. Reed's reason was sharp: a counter you forget to bump silently lies, which is worse than no counter.
+
+### The single best idea they both picked
+
+One specific item from the packet stood out to both of them: **"the files we write are written for our own memory, not for someone reading them cold."**
+
+Plain version: ACTIVE_DESK, JUNK_DRAWER, all the system files — they make sense to current-you, current-me, because we remember the conversations behind them. A fresh AI starting up next month wouldn't know what half of it means. The suggestion: occasionally test our own files by having a fresh AI read them cold and tell us what's unclear.
+
+This isn't a thing to BUILD right now. It's a habit to start — when an AI reads something cold and gets confused, log the confusion.
+
+### Where they actually disagree (this is your decision)
+
+Both think there should be SOME fix for the drift problem. They differ on what:
+
+**GPT's idea — add a command you type.**
+- You'd type something like "state check"
+- The AI replies with: what's active right now / what files I actually read / what I didn't read / what might be out of date / one recommended next move
+- It's something YOU invoke when you want to verify the AI's working from current reality
+
+**Reed's idea — change how AIs stamp their responses.**
+- Right now AIs say "I read this at version X" (this is called Read-at-HEAD)
+- Reed wants them to ALSO say "the current version is Y, I'm Z commits behind"
+- This way every AI response automatically shows whether they're stale, without you asking
+
+GPT's version = manual, you trigger it.
+Reed's version = automatic, happens every time.
+
+### Two things to know before you decide
+
+**1. Reed flagged a concern with the whole cluster.** Every item in Cluster F leans the same way: "add more checking machinery." Reed warned that's exactly when there's a shared blind spot — everyone reaching for the same kind of fix may be missing a different kind of fix. Reed quoted your own words from earlier ("scary possibility... locked in.. or out?") as evidence that you may be sensing the answer is LESS structure, not more. Worth sitting with.
+
+**2. There's already a "desk" command in ACTIVE_DESK** that prints what's currently happening. Reed pointed out that GPT's proposed "state check" command might overlap with the existing "desk" command. Before building anything new, worth checking if "desk" already does most of what "state check" would do.
+
+### What I'm honestly unsure about
+
+These are MY unknowns, not what you would have caught — Reed [r19] specifically called out that I shouldn't claim to speak as your judgment:
+
+- I haven't actually compared what "desk" outputs vs what GPT's "state check" would output. Reed's overlap concern is plausible but I haven't verified.
+- I'm not sure Reed's stamp extension would work for AIs that don't have repo access (like Claude in chat — they wouldn't know what "origin/main is at" because they can't run git).
+- Both GPT and Reed picked the same "best unique idea" (the cold-read test). That might be real signal, or it might be both AIs reaching for the philosophically-interesting item rather than the operationally-useful one. Worth your read.
+- The whole question of "do we even need either fix right now" is open. Drift is real but rare. Maybe sit with it.
+
+### Your options
+
+1. **GPT's fix** — add a "state check" command (after first checking it doesn't overlap with the existing "desk" command)
+2. **Reed's fix** — extend how AIs stamp their responses to include "commits behind"
+3. **Both** — they're complementary not competing
+4. **Neither yet** — Reed's warning about over-instrumentation is real; sit with the awareness, build later if/when something specific breaks
+5. **Something else entirely** — your call
+
+I'm deliberately not picking a default. Reed's pushback was specifically about me deciding for you. These are honest options.
+
+### Your decision
+
+To check after reading the raw responses + Reed's audit (when it lands):
+
+- [ ] **Approve** the briefing format — proceed; tell me which option (1/2/3/4/5)
+- [ ] **Modify** — tell me what about the briefing format needs to change for next round
+- [ ] **Hold** — briefing format still isn't working; fall back to reading raw responses only
+
+---
+
+### Original briefing — kept for the audit, not for reading
+
+> The first draft was too jargon-heavy. Preserved here so Reed can audit BOTH versions against the raw responses (the original may have been more technically precise but failed the Caleb-readable test, which is the actual purpose).
+
+#### What happened (original)
 
 Caleb manually relayed the Cluster F packet (5 days old, sealed at HEAD `749ad9f`) to GPT and Reed. Both responded independently. GPT framed the core problem as "reality drift." Reed framed it as "context drift disguised as agreement." Both honored the packet's rules (Read-at-HEAD stamping, no synthesis, signed responses). Reed additionally stamped the freshness gap (origin/main moved during the round itself — Cluster F event happening inside Cluster F).
 
