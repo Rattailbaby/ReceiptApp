@@ -16,6 +16,16 @@ ATTRIBUTION CORRECTION 2026-05-24: This entry originally credited "Claude (chat)
 
 Better metaphors from GPT: "ARIA is a starter nervous system, not a house plan." / "Seed crystals, not transplants."
 
+[2026-05-24] — Two insights from Cowork Claude's tool inventory ([r3]/[r4])
+
+After the new Cowork Claude seat surveyed its toolkit at Caleb's request, two new awareness items earned:
+
+(a) **Private AI memory is the same hazard as chat-only rules.** Claude has a file-based memory persisting across its own sessions, separate from the repo. Appropriate use: hold the seat's own operating profile (role, signature format, lessons like "fetch before stamping"). Inappropriate use: hold ARIA state, decisions, or anything trio-shared. The rule "rules must live in repo, not chat" extends directly: if a Cluster decision lived only in a Claude's private memory, GPT/Reed/Code couldn't see it and it could silently diverge. The private store is for the seat's own profile only; anything authoritative goes in the repo.
+
+(b) **Subagents are helpers, never trio seats.** Claude can spin up parallel helper agents for sub-tasks (e.g., hand a subagent the 8,800-line ARIA_IDEAS.md to extract a relevant slice). Useful and low-risk as ephemeral helpers. Hard line: a subagent must NEVER appear as an independent AI voice in a round — that would fake cross-substrate validation and trip Convergence Trap (LOCKED 39). Especially relevant now that 3 of 4 trio seats are Claude-substrate (Reed, Cowork Claude, Code) and GPT is the lone non-Claude check. A Claude-substrate subagent appearing as a fourth opinion would compound the substrate imbalance, not relieve it.
+
+Both insights apply to any Cowork-style seat with similar capabilities. Logged as awareness, not as rule additions — earn structural changes through real friction if/when these capabilities get used.
+
 [2026-05-24] — Outside-read findings worth revisiting (LBclaude, after 5-question fill-in)
 
 Three items from LoadBlock Claude's outside perspective on ARIA, worth Caleb sitting with later — not for action, for honest reflection:
