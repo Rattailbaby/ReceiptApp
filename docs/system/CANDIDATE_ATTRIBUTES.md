@@ -1503,6 +1503,16 @@ those seats:
   HEAD <hash>) and explicitly note "delta unavailable" rather than
   faking it. Per GPT [r31] practice 2026-05-24.
 
+Precondition for repo-aware seats: run `git fetch origin` IMMEDIATELY
+before computing the delta. An unfetched origin/main ref returns
+whatever your local mirror happened to have at session start — which
+makes Δ N always read 0 even when origin has moved. The stamp lies
+silently. Earned 2026-05-24 from Cowork Claude [r2] honest report:
+they had the git capability but didn't fetch before stamping, so
+their initial "Δ 0" claim was meaningless. The fetch is what makes
+the stamp truthful. Without it, the extended format is worse than
+the short format because it adds false confidence.
+
 Cluster F reaction round filed at docs/aria/round_inputs/2026-05-24_cluster_F_round.md
 
 LIVE VALIDATION EVENT (2026-05-19, same day as surfacing): GPT
