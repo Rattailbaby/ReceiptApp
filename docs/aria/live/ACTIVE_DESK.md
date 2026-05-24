@@ -24,13 +24,13 @@ This IS the desk: what is on Caleb's working surface right now.
 
 ---
 
-**LAST UPDATED:** 2026-05-24 — `back to cluster f` trigger; Cluster F restored as ACTIVE for Claude Computer Use relay test; LoadBlock parked as Branch Card
+**LAST UPDATED:** 2026-05-24 — Cluster F complete; Cowork Claude established as cross-substrate seat; two insights captured; Reed session still down; surfacing queue to Caleb
 
 ---
 
 ## ACTIVE
 
-- **Cluster F — Context drift / staleness reaction round** — Restored 2026-05-24 via `back to cluster f` trigger. Packet committed at `749ad9f` 5 days ago and itself meta-stale relative to current HEAD (`92884ad`) — meta-appropriate since the cluster is about staleness. This cluster is the test bed for the Claude Computer Use relay experiment (see [soc] in OPEN BRANCHES). Next: GPT phases 0-6 (close tabs → window setup → dry run → structure test → Cluster F pass 1 = relay packet to GPT and Reed via Computer Use, Claude responds first in chat, collect 3 independent reactions, return to Code). Code files raw + drafts briefing/recap section in the round file. Caleb reads and decides. Naming flag: "SOP" rejected by Caleb (raw 188); any state-of-play primitive needs Caleb-natural name.
+- **Waiting on Reed / deciding next cluster** — Cluster F is fully wrapped. Reed's cloud session is stuck on the violation branch — needs Caleb to restart before Cluster E reaction round can run (both GPT and Reed needed). Computer Use relay experiment deferred per the revised test sequence (manual relay validated first, Computer Use only after briefing format proven — it passed). Cowork Claude is live as the fourth seat (cross-substrate audit role). Next queued cluster is E (Junk Drawer / "why rejected" / GRAVEYARD.md signal). When Reed is back: build Cluster E packet → GPT + Reed reaction round → synthesize → build. While waiting: see QUEUE below for things that don't need Reed.
 
 ## OPEN BRANCHES
 
@@ -89,7 +89,7 @@ Concrete future tasks, distinct from PARKED (held aside long-term) and OPEN BRAN
 
 Recently completed threads. Check the box `[x]` in your editor or split-view preview (with Markdown All in One installed) and save with `Ctrl+S` — Code detects the `[x]` on disk and archives the entry to `SESSION_LOG.md`. Acknowledged entries are removed from this section.
 
-*(empty — Cluster C acknowledged 2026-05-20 and archived to SESSION_LOG)*
+- [ ] **Cluster F — Context drift / staleness reaction round** — GPT + Reed reacted independently to the Cluster F packet. Both named the same core problem (AIs sounding confident from stale data). Both picked the same best idea (cold-read test — our files are written for people who remember the context, not for a cold reader). They disagreed on the fix: GPT wanted a `state check` command you type; Reed wanted every response to automatically show "I'm N commits behind." Caleb picked both (Option 3). Three things shipped: (1) `state check` trigger in ACTIVE_DESK PROTOCOL; (2) Read-at-HEAD stamp extended to show the origin-delta; (3) briefing rules for tired-Caleb clarity. Reed audited Code's briefing and caught real bias (Code's summary quietly favored Reed's proposal over GPT's — same Claude substrate). The bias didn't affect Caleb's decision but would have on a pick-one choice. Briefing format now locked with audit step permanent. Cowork Claude joined as the fourth seat (cross-substrate auditor). Two insights from their tool inventory captured to ARIA_IDEAS. Key thing to know: GPT is now the only non-Claude seat in the four-seat trio; three-Claude convergence is a stronger red flag than two-Claude was.
 
 ## PROTOCOL — triggers, recap framing, design constraints
 

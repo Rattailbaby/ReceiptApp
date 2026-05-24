@@ -1,5 +1,32 @@
 # SESSION LOG
 
+## 2026-05-24 — Cluster F complete; Cowork Claude established as fourth seat
+
+**Cluster F topic:** Context drift / staleness — AIs sounding confident while working from stale data.
+
+**Round result:** GPT [r30] and Reed [r20] both named the same core problem. Both independently picked item #73 (cold-read test: our files are written for people who remember the context, not for a cold reader) as the strongest unique idea. Disagreed on the fix: GPT proposed a `state check` command (user-invoked); Reed proposed extending Read-at-HEAD stamps to include the origin-delta (auto-fires). Caleb picked Option 3 — both.
+
+**What shipped (commits `24c3613` through `22f0610`):**
+- `state check` trigger added to ACTIVE_DESK PROTOCOL (five-field format: Current / Read / Not read / Stale risk / Next)
+- Read-at-HEAD stamp extended: `Read at HEAD <hash> · origin/main at <hash> · Δ N commits behind` — with precondition: `git fetch origin` immediately before computing the delta (earned 2026-05-24 from Cowork Claude's honest report that unfetched stamps lie)
+- Briefing rules added to ACTIVE_DESK PROTOCOL: plain language mandatory, no AI-coined shorthand, sections preserved, Code surfaces its own uncertainty (not Caleb-proxy), no default in options
+- Scope note on origin-delta: applies to Code, Reed, Cowork Claude (real git access); chat seats without git use short stamp + "delta unavailable"
+
+**Briefing format validated:** Code drafted a plain-language briefing of the round. First draft too jargon-heavy — Caleb couldn't read it. Rewrote; second draft passed Caleb's read. Reed [r21] then audited Code's briefing and caught real bias: Code's summary (Claude substrate) subtly favored Reed's proposal (also Claude substrate) over GPT's. Bias didn't affect Caleb's Option 3 decision (bias-immune) but would have steered a pick-one choice. Concrete bias patterns now locked into briefing rules. Audit step declared permanent.
+
+**Cowork Claude established as fourth seat:**
+- Role: cross-substrate audit (specifically to catch Claude-substrate-wide convergence that Reed can't catch)
+- Substrate escalation: three of four seats now Claude-substrate (Reed, Cowork Claude, Code). GPT is the lone non-Claude. Three-Claude convergence is now a stronger Convergence Trap flag than two-Claude.
+- Two insights from Cowork Claude's tool inventory captured to ARIA_IDEAS: (a) private AI memory is same hazard as chat-only rules — private store is for the seat's own profile only, not ARIA state; (b) subagents are helpers, never trio seats — a subagent appearing as independent voice fakes cross-substrate validation.
+
+**Files changed:**
+- `docs/aria/live/ACTIVE_DESK.md` — state check trigger, briefing rules, substrate-bias watch escalation
+- `docs/system/CANDIDATE_ATTRIBUTES.md` — Read-at-HEAD stamp extended with origin-delta, cold-read capture sub-point, fetch precondition, scope note
+- `docs/aria/round_inputs/2026-05-24_cluster_F_round.md` — GPT [r30], Reed [r20], Code briefing (both versions), Reed [r21] audit
+- `docs/aria/ARIA_IDEAS.md` — two Cowork Claude insights
+
+**Current state:** Reed's cloud session stuck on violation branch — needs Caleb restart. Cluster E (Junk Drawer / "why rejected" signal) is next but needs Reed. Computer Use relay deferred (manual relay validated first per test sequence design).
+
 ## 2026-05-22 — Trio pattern propagated to LoadBlock; new Tier 1 primitive surfaced
 
 LoadBlock adopted the trio pattern (one committer Dex, drafter Reed, Caleb-approves). Both LoadBlock AIs independently surfaced "rules must live in repo, not chat" — a primitive ARIA had been using implicitly for ~40 LOCKED rules over months but never named explicitly.
