@@ -10,9 +10,11 @@ ARIA exports primitives, not conclusions. The pattern catalog (vocabulary, named
 
 Operational decision rule: structure emerges in a project when the cost of the next failure exceeds the cost of the structure. Same trap class, different projects, different earned-vs-not answers.
 
-Convergence event 2026-05-24: Code [r60] and Claude (chat) independently reached basically the same principle through different paths (Code: "vocabulary travels, structure stays local"; Claude chat: "scaffold don't mold / portable primitives local shape / seed crystals not transplants"). Two Claude-substrate AIs reaching the same conclusion is NOT independent validation — LOCKED 39 (Convergence Trap) flag. Principle still needs testing against a non-Claude reasoning path before promotion.
+Convergence event 2026-05-24: Code [r60] (Claude substrate) and GPT independently reached basically the same principle through different paths (Code: "vocabulary travels, structure stays local"; GPT: "scaffold don't mold / portable primitives local shape / seed crystals not transplants"). This IS cross-substrate convergence (Claude + GPT), which is stronger signal than within-substrate agreement — but per LOCKED 39 (Convergence Trap), fast cross-AI agreement still warrants a non-conversation-participant check. Reed and Claude (chat) had not seen the work as of this entry; their independent take would be the next validation step.
 
-Better metaphors from Claude (chat): "ARIA is a starter nervous system, not a house plan." / "Seed crystals, not transplants."
+ATTRIBUTION CORRECTION 2026-05-24: This entry originally credited "Claude (chat)" for the second half of the convergence. That was wrong — it was GPT. Code [r71] caught the error after Caleb clarified ("gpt is who im talking to"). The error was a trap #7 firing on Code itself (confident-wrong attribution, then committed to file). Caught and corrected here. The misattribution had been propagated through commits 5b4828b and previous chat responses [r60], [r64], [r65], [r66] — record corrected; chat history stands as-is.
+
+Better metaphors from GPT: "ARIA is a starter nervous system, not a house plan." / "Seed crystals, not transplants."
 
 [2026-05-24] — Outside-read findings worth revisiting (LBclaude, after 5-question fill-in)
 
