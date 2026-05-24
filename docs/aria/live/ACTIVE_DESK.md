@@ -170,6 +170,16 @@ When Code drafts a briefing/recap section for Caleb (round closeouts, multi-AI s
 - **Code does NOT pick a default in "Final recommendation" or "Options."** Present options honestly. Caleb decides. Reed [r19] specifically flagged: "Caleb-proxy catches" reframed as "Code's own uncertainty" — Code surfaces what IT is least sure about, never claims to speak as Caleb's judgment.
 - **Test of trust:** the briefing earns trust by being CHECKABLE. If Caleb can't read it, it's not even checkable. If Caleb reads it and the meaning lands without strain, the format passed.
 
+- **Substrate-bias watch (added 2026-05-24 from Reed [r21] audit):** When Code synthesizes a briefing for a multi-seat round, Code's synthesis can subtly tilt toward seats sharing Code's substrate (Reed is also Claude — Code smoothed in Reed's favor). The Reed audit step is the catch. KEEP THE AUDIT STEP PERMANENT, not one-time. Every Code-authored briefing of a multi-seat round goes through Reed audit before Caleb decides — unless Caleb explicitly waives.
+
+- **Concrete briefing fidelity rules (added 2026-05-24 from Reed [r21] audit findings):**
+  - **Distinguish "deferred" vs "rejected" precisely.** Don't flatten different positions to a single label. If one seat killed an idea and another shelved it, say both verbatim.
+  - **"Best ideas" must carry each seat's distinctive contribution, not a weighted subset.** If Reed has 3 ideas and GPT has 3 ideas, "best" should sample from both, not just from one. Otherwise the section becomes a quiet endorsement.
+  - **Don't drop nuances that complicate the briefing's narrative.** Those drops compound bias — they look like simplification but they're selection. If a seat made a balancing point that softens another's position, that point goes in.
+  - **"Options" first position reads as default** even with disclaimer. Either alphabetize, randomize, or explicitly note ordering doesn't imply preference. Don't put your-substrate's option first.
+  - **"Things Caleb might want to look at" is adjacent to Caleb-proxy.** Surfacing items for attention is still Code curating Caleb's view. Use sparingly; prefer items with clear sourcing ("Reed flagged this") over Code's own pick.
+  - **Recursive/meta observations are exactly the kind tired-Caleb values most** — don't sand them off in the plain-language rewrite. Plain doesn't mean reduced.
+
 ### Naming flag — "DESK"
 
 Raw 1318 flags "DESK" as not yet a word Caleb naturally says. The file is named ACTIVE_DESK.md as the closing decision from cluster B. Re-triage the file name after 2 weeks of lived use. Do NOT rename now.

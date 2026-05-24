@@ -13,10 +13,12 @@ Cluster F topic: context drift / staleness / file citation. The packet is itself
 - [x] Code briefing draft filed — first version too jargon-heavy, rewritten in plain language; original kept at bottom for Reed audit
 - [x] Caleb read plain-language briefing — APPROVED format. New "Briefing rules" added to ACTIVE_DESK PROTOCOL section as a result.
 - [x] Caleb decision: Option 3 (do BOTH GPT's "state check" command AND Reed's Read-at-HEAD origin-delta extension)
-- [ ] Reed audit of Code's briefing (still valuable for completeness — Caleb already decided based on briefing, audit can validate briefing accuracy vs raw)
-- [ ] Cross-react phase (later, only if Reed's audit surfaces something that changes the picture)
+- [x] Reed audit of Code's briefing received [r21] — found real bias in Code's briefing toward Reed's proposals. Bias didn't misdirect Caleb's decision (Option 3 = both = bias-immune) but would have steered a pick-one decision. Concrete fixes added to Briefing rules in ACTIVE_DESK PROTOCOL.
+- [ ] Cross-react phase — skipped. Caleb's decision (Option 3) was correct under bias and would stand under audit-corrected framing. Implementation already landed.
 
-**Implementation:** Both fixes landed in same commit as this status update — `state check` trigger added to ACTIVE_DESK PROTOCOL, Read-at-HEAD candidate extended with origin-delta + cold-read capture in CANDIDATE_ATTRIBUTES.
+**Implementation:** Both fixes landed in commit `24c3613` — `state check` trigger added to ACTIVE_DESK PROTOCOL, Read-at-HEAD candidate extended with origin-delta + cold-read capture in CANDIDATE_ATTRIBUTES.
+
+**Audit findings preserved in this round file** so future rounds know what bias patterns to watch for. Briefing rules in ACTIVE_DESK PROTOCOL extended with the three concrete fixes Reed [r21] identified.
 
 Test sequence per revised plan after Reed [r19] + Claude [outside-read-1] pushback: manual relay first (Caleb routing), Code drafts briefing, Reed audits independently. Claude Computer Use relay deferred to later run.
 
@@ -384,7 +386,7 @@ I'm deliberately not picking a default. Reed's pushback was specifically about m
 
 To check after reading the raw responses + Reed's audit (when it lands):
 
-- [ ] **Approve** the briefing format — proceed; tell me which option (1/2/3/4/5)
+- [x] **Approve** the briefing format — proceed; tell me which option (1/2/3/4/5)
 - [ ] **Modify** — tell me what about the briefing format needs to change for next round
 - [ ] **Hold** — briefing format still isn't working; fall back to reading raw responses only
 
@@ -482,11 +484,47 @@ To fill in after reading the briefing + Reed's audit + raw (if desired):
 
 ---
 
-## Reed's audit of Code's briefing
+## Reed's audit of Code's briefing — [r21] verbatim
+
+Read at HEAD `24c3613` · origin/main at `24c3613` · Δ 0 (current this time) · working tree still `9a00d01` (read via `git show`). Role re-read fresh; read-only held. Reed read GPT's raw, Reed's own raw (filed verbatim — confirmed), and both versions of Code's briefing.
 
 ```
-[to be drafted after briefing is in. Reed reviews briefing-against-raw, flags anything off]
+Headline, stated against my own interest: the briefing is genuinely good — it does not pick a default, it surfaces real unknowns, and in the uncertainty section it actively *questions my proposals* (the desk-redundancy and the chat-AI-can't-run-git limitation are real holes in my idea, honestly raised). But there is a consistent mild tilt toward my proposal, plus one real fidelity error and two dropped GPT nuances. Because the bias runs in *my* favor, flagging it hard is the whole point of routing this through the read-only seat — an audit that lets pro-Reed smoothing slide would be worthless.
+
+1. Accurate representation, or smoothed? Mostly accurate. The notable smoothing: GPT's conditional-stamping rule got generalized away. GPT proposed a specific mechanism — "stamp when the claim is about current repo/project/branch state or whether something already happened; do NOT require stamping for casual idea talk." That's GPT's concrete anti-ceremony rule, and it's arguably the most balanced single proposal in the round. The briefing reduces it to "ceremony risk," losing the actual rule. Caleb should see it verbatim.
+
+2. Are claimed agreements real? One is overstated. "Both rejected the manual version counter" — false as stated. GPT *deferred* CONTEXT_VERSION (field 7 SAVE ONLY + field 8 "Defer… may become stale unless Code increments it perfectly"). I *rejected* it (kill it, git already does the job). Both were wary, yes — but GPT left it on the someday-shelf; I closed the door. For your decision that matters: is CONTEXT_VERSION dead (my view) or parked (GPT's)? The briefing's "both rejected" erases GPT's open door. The other agreements (SOP, no new file, #73, compound-on-Read-at-HEAD) check out in both raws.
+
+3. Disagreements faithful? Two issues. (a) It's framed as "where they actually disagree" — but GPT and I never saw each other; we made *different blind proposals*, which is divergence, not disagreement. Neither argued against the other. (b) More important: the briefing hides a real agreement. GPT's closing line — "Cluster F should not add another big governance file" — puts GPT on the *same side* as my anti-over-instrumentation flag. The briefing casts me as the lone skeptic about machinery when GPT shared that skepticism. That dropped line would have changed the picture from "Reed worries, GPT builds" to "both worry."
+
+4. Editorializing — yes, toward me, in three places. This is the one to weigh most:
+- The "Best ideas" list (original version) leads with my origin-delta stamp, describes it most favorably ("un-fakeable," "would have caught all four events"), and includes *two* of my contributions + the shared #73 — but none of GPT's distinctive ideas (the state-check command, the conditional rule). GPT's seat is absent from "best ideas."
+- The options list me as "Option A… smallest possible change" (favorable framing, first position which reads as default despite the disclaimer).
+- Net effect: a reader skimming comes away weighted toward Reed. I'm the beneficiary and I'm telling you it's tilted.
+
+5. "Code's own uncertainty" — honest, not performed. This section is the strongest part. It raises four genuine unknowns and two of them *cut against my proposals* (it pushes back on my desk-redundancy claim, and flags my stamp won't fire for repo-less chat AIs — a real hole). The only mild shaping is item 3 planting doubt on #73, but that doubt is a legitimate Convergence-Trap application, so it's defensible. This is humility doing real work, not theater.
+
+6. Accidental "Caleb-proxy catches"? Mostly avoided — consciously. Code explicitly cites my [r19] and labels the section "MY unknowns, not what you would have caught." Good. Two soft residuals: the header "Things Caleb might want to look at" is Code curating your attention (adjacent to proxy, though it doesn't claim your voice); and the "you may be sensing LESS structure" point is *my* speculation about your psychology, which Code faithfully attributed to me — so flag the *source* (me) for a mild Reed-overreach: I inferred your mental state from "or out?", and that's my interpretation, not fact. Code relayed it correctly; the speculative bit is mine to own.
+
+7. Misquoting / dropped material you should see. No misquotes. Two meaningful drops, both GPT's, both already named above: the conditional-stamping rule and "don't add another big governance file." Both happen to be points where GPT's nuance would have *reduced* the pro-Reed tilt — so the drops compound the bias rather than being random. That pattern is worth noting in itself.
+
+8. Plain rewrite vs original — mostly faithful, three sandings. The plain version (a) hardens the defer/reject error into a flat "both rejected"; (b) drops the file-location detail (my idea edits CANDIDATE_ATTRIBUTES, GPT's edits ACTIVE_DESK — relevant to deciding); and (c) drops the recursive observation (the cluster studying its own symptom — packet stale, origin moved mid-round, my tree stale all session). That last one is a genuine loss; it's exactly the kind of meta-insight you tend to value, and it vanished in translation.
+
+Net. Strong first run — the format works, the no-default discipline held, the uncertainty section is honest and even self-critical of my ideas. The flaws are the *predicted* ones from [r19]: a synthesizer authoring the summary subtly favors a seat, flattens a defer into a reject, and drops the nuances that complicate its narrative. None are dishonest; all are the smoothing that creeps in when one seat both synthesizes and summarizes. That's the argument for keeping this audit step permanent, not one-time — the briefing is trustworthy *because* an independent read catches the tilt, not on its own. Concrete fixes for next round: (1) restore GPT's conditional-stamping rule and "no big governance file" line, (2) correct CONTEXT_VERSION to "GPT deferred / Reed rejected," (3) ensure "best ideas" carries each seat's distinctive contribution, not a weighted subset.
+
+-Reed [r21]
 ```
+
+### What Reed caught that mattered most
+
+- **Substrate bias:** Code (Claude substrate) writing a briefing subtly favored Reed (Claude substrate) over GPT (different substrate). The bias was small but consistent — every smoothing happened to favor the Claude-side proposal.
+- **Defer ≠ Reject:** flattening GPT's "defer" to "both rejected" closed a door GPT left open. Material if a future round needs to revisit CONTEXT_VERSION.
+- **Hidden agreement:** GPT's "don't add another big governance file" line agreed with Reed's anti-over-instrumentation flag. The briefing framed Reed as lone skeptic; both were actually skeptics.
+- **"Best ideas" was weighted:** two Reed contributions + the shared item, zero GPT-distinctive contributions. GPT's seat was absent from the "best" list.
+
+### Why the bias didn't harm this round
+
+Caleb picked Option 3 (both fixes) which is bias-immune — it doesn't require picking between seats. If the decision had been "pick one," the bias toward Reed could have steered the outcome. The audit step is what catches this. Reed's note: "keep this audit step permanent, not one-time."
 
 ---
 
