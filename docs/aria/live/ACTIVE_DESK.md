@@ -46,6 +46,8 @@ This IS the desk: what is on Caleb's working surface right now.
 
 (Junk Drawer built, round closed 2026-05-21 at HEAD `2b12a3a`. Full record in SESSION_LOG.)
 
+- [soc] Briefing Room + Claude Computer Use relay — Claude with Computer Use takes over manual prompt-routing for cluster rounds; Code produces Caleb-readable post-round briefing (proposed file: BRIEFING_ROOM.md); principle: "no hidden AI meetings without a Caleb-readable briefing." Boardroom metaphor: Code=CEO, AIs=dept heads, Caleb=President. First test: Cluster F. — return: [sidequest] New app setup (LoadBlock)
+
 ### 🫧 Cluster E (DONE earlier in queue list — placeholder removed; live cluster work continues with F)
 
 
