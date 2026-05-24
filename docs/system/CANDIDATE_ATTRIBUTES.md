@@ -1488,12 +1488,20 @@ monthly cold-test (item #73 from Cluster F packet, picked by both GPT
 and Reed as best unique idea). Earn the scheduled monthly cadence
 later if cold-read capture proves useful.
 
-Scope note: The origin-delta extension only applies to repo-aware
-seats (Code, Reed via git access). Chat AIs (Claude in chat, GPT in
-chat) typically don't have repo access and can stamp Read-at-HEAD
-only when Caleb tells them the HEAD; they can't independently
-compute the origin/main delta. For those seats the original stamp
-format (Read at HEAD <hash>) remains the rule.
+Scope note: The origin-delta extension applies to seats with real
+git access — Code (PowerShell), Reed (Claude Code Web with cloud
+git), and Cowork Claude (Computer Use with desktop git access,
+added 2026-05-24 — scope note updated retroactively after Cowork
+Claude flagged the gap in their first-session grounding).
+
+Chat seats without git access (GPT in chat without GitHub Apps file
+resolution active for a particular query, Claude in pure chat
+without Cowork) typically can't compute the origin/main delta. For
+those seats:
+- If a tool gives both hashes, use the full extended stamp.
+- If unable to compute the delta, use the short stamp (Read at
+  HEAD <hash>) and explicitly note "delta unavailable" rather than
+  faking it. Per GPT [r31] practice 2026-05-24.
 
 Cluster F reaction round filed at docs/aria/round_inputs/2026-05-24_cluster_F_round.md
 
