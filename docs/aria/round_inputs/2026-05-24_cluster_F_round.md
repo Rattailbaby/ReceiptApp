@@ -10,10 +10,13 @@ Cluster F topic: context drift / staleness / file citation. The packet is itself
 
 - [x] GPT independent response received
 - [x] Reed independent response received
-- [x] Code briefing draft filed (below)
-- [ ] Reed audit of Code's briefing pending
-- [ ] Caleb reviews briefing + audit side-by-side with raw → decide if briefing format is trustworthy
-- [ ] Cross-react phase (later, only if briefing format earns trust)
+- [x] Code briefing draft filed — first version too jargon-heavy, rewritten in plain language; original kept at bottom for Reed audit
+- [x] Caleb read plain-language briefing — APPROVED format. New "Briefing rules" added to ACTIVE_DESK PROTOCOL section as a result.
+- [x] Caleb decision: Option 3 (do BOTH GPT's "state check" command AND Reed's Read-at-HEAD origin-delta extension)
+- [ ] Reed audit of Code's briefing (still valuable for completeness — Caleb already decided based on briefing, audit can validate briefing accuracy vs raw)
+- [ ] Cross-react phase (later, only if Reed's audit surfaces something that changes the picture)
+
+**Implementation:** Both fixes landed in same commit as this status update — `state check` trigger added to ACTIVE_DESK PROTOCOL, Read-at-HEAD candidate extended with origin-delta + cold-read capture in CANDIDATE_ATTRIBUTES.
 
 Test sequence per revised plan after Reed [r19] + Claude [outside-read-1] pushback: manual relay first (Caleb routing), Code drafts briefing, Reed audits independently. Claude Computer Use relay deferred to later run.
 

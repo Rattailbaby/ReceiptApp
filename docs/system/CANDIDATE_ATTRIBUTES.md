@@ -1446,7 +1446,7 @@ Surfaced + endorsed by Claude and GPT 2026-05-19. Save-only.
 ---
 
 ### Candidate: Read-at-HEAD Stamping
-Status: Pending Review
+Status: Pending Review (extended 2026-05-24 with origin-delta per Reed [r20] + Caleb option 3)
 Surfaced: 2026-05-19 (Code blind ideas, refined by Claude + GPT)
 
 Rule: Every repo-aware AI states the HEAD commit hash it read at when
@@ -1463,6 +1463,39 @@ hash>" to any analysis that depends on repo file contents. Code stamps
 its own HEAD in handoffs and reports. If a stamp is missing on a
 substantive repo-grounded claim, treat it as unverified.
 Surfaced + endorsed by Claude and GPT 2026-05-19. Save-only.
+
+EXTENSION (2026-05-24, per Reed [r20] Cluster F reaction round):
+
+Extended stamp format from:
+  "Read at HEAD <hash>"
+to:
+  "Read at HEAD <hash> · origin/main at <hash> · Δ N commits behind"
+
+Rationale: A stamp records WHICH version was read but not whether it
+is CURRENT. The delta makes staleness visible at the TOP of every
+response instead of requiring after-the-fact discovery. Rides on git
+(un-fakeable, auto-incrementing, no manual maintenance failure mode
+the way a CONTEXT_VERSION integer would have). Would have surfaced
+all four 2026-05-19→21 live validation events up front: (1) GPT
+ship-already-shipped patch; (2) Reed multi-day sandbox staleness;
+(3) Code+Reed wikilink confident-wrong from shared prior; (4) Reed
+mid-round staleness gap.
+
+Sub-point added: Cold-read capture — when any seat grounds from cold
+and hits an ambiguity (assumed-but-unstated context in our own files),
+log the ambiguity. Lightweight opportunistic version of the scheduled
+monthly cold-test (item #73 from Cluster F packet, picked by both GPT
+and Reed as best unique idea). Earn the scheduled monthly cadence
+later if cold-read capture proves useful.
+
+Scope note: The origin-delta extension only applies to repo-aware
+seats (Code, Reed via git access). Chat AIs (Claude in chat, GPT in
+chat) typically don't have repo access and can stamp Read-at-HEAD
+only when Caleb tells them the HEAD; they can't independently
+compute the origin/main delta. For those seats the original stamp
+format (Read at HEAD <hash>) remains the rule.
+
+Cluster F reaction round filed at docs/aria/round_inputs/2026-05-24_cluster_F_round.md
 
 LIVE VALIDATION EVENT (2026-05-19, same day as surfacing): GPT
 instructed Caleb to "tell Code to add a WINDOWS NOTE to Cheatsheet.md"

@@ -118,6 +118,15 @@ Single words or short phrases Caleb may use mid-conversation. Code recognizes an
 
 - **"desk"** — Code prints current ACTIVE_DESK.md contents (read-only display, no modification).
 
+- **"state check"** (added 2026-05-24 via Cluster F round, GPT [r30] proposal + Caleb option 3) — Caleb is unsure what is current, or wants to verify an AI is reasoning from current reality (not stale state). AI responds with:
+  - **Current:** what is active right now (the current ACTIVE thread)
+  - **Read:** files / HEAD / sources actually loaded into context
+  - **Not read:** important files or context that wasn't checked
+  - **Stale risk:** anything that may be out of date (especially after a `/clear` or context summary)
+  - **Next:** one recommended next move
+
+  Plain version: *"show me what reality you are using before we decide."* Distinct from `desk` (which prints the desk file's literal contents). `state check` describes what the AI itself has actually loaded and what it's not sure about.
+
 ### Done detection (no trigger needed — auto-detected by Code)
 
 When a thread/cluster completes (Caleb says "we just finished," "moving on," "cluster X is built," or context makes completion obvious), Code does this without asking:
@@ -148,6 +157,18 @@ Principle from raw line 1223: "a ppop up for this is what you should know now be
 - **Friction-only auto-prompt:** Code MAY surface "want to park this?" ONLY on explicit friction signals (looped repetition, lost-thread questions). Never on tangent detection alone.
 - **Case-insensitive triggers:** Triggers accept case-insensitive matching and trailing punctuation.
 - **Visual destination is a TREE:** The eventual visual surface for these branches is a TREE (causal/temporal), not another web. Per raw 1011: "different ways of thinking made into their real world structures." The ARIA web is for concepts; the branch surface is for threads.
+
+### Briefing rules (added 2026-05-24 — first earned via Cluster F round)
+
+When Code drafts a briefing/recap section for Caleb (round closeouts, multi-AI synthesis, audit results):
+
+- **Plain language is mandatory.** Briefings must pass the Caleb-readable test. If Caleb says "doesn't make sense" or asks "what is X?" — rewrite in plain English with terms defined when used. First test 2026-05-24 (Cluster F round): first draft failed (too much AI-internal jargon — Read-at-HEAD, items #66-#74, Convergence Trap, "compounding on candidate"); plain-language rewrite passed Caleb's read.
+- **Section structure stays.** What happened / Where they agreed / Where they disagreed / Best ideas / Things Caleb might want to look at / Code's own uncertainty / Options / Caleb decision. Plain language applies to the CONTENT of each section, not the section names.
+- **No reference by number.** Don't say "item #73 from the packet" — say what item #73 IS in plain words.
+- **Define jargon on first use.** "Read-at-HEAD" → "the rule where AIs say what version they read." "Convergence Trap" → "when multiple AIs agree fast, that might be a shared blind spot." Don't assume Caleb remembers term definitions from previous rounds.
+- **No AI-coined shorthand.** AIs use shorthand among themselves; briefings to Caleb don't.
+- **Code does NOT pick a default in "Final recommendation" or "Options."** Present options honestly. Caleb decides. Reed [r19] specifically flagged: "Caleb-proxy catches" reframed as "Code's own uncertainty" — Code surfaces what IT is least sure about, never claims to speak as Caleb's judgment.
+- **Test of trust:** the briefing earns trust by being CHECKABLE. If Caleb can't read it, it's not even checkable. If Caleb reads it and the meaning lands without strain, the format passed.
 
 ### Naming flag — "DESK"
 
