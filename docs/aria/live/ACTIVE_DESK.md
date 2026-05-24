@@ -48,7 +48,7 @@ This IS the desk: what is on Caleb's working surface right now.
 
 (Junk Drawer built, round closed 2026-05-21 at HEAD `2b12a3a`. Full record in SESSION_LOG.)
 
-- [soc] Briefing Room + Claude Computer Use relay — Claude with Computer Use takes over manual prompt-routing for cluster rounds; Code produces Caleb-readable post-round briefing (proposed file: BRIEFING_ROOM.md); principle: "no hidden AI meetings without a Caleb-readable briefing." Boardroom metaphor: Code=CEO, AIs=dept heads, Caleb=President. First test: Cluster F. — return: [sidequest] New app setup (LoadBlock)
+- [soc] Briefing Room + Claude Computer Use relay design (revised 2026-05-24 after Reed [r19] + Claude [outside-read-1] pushback) — Code drafts briefing section in round file; Reed audits independently as the read-only catch layer; "Caleb-proxy catches" framing dropped (was Code grading own synthesis = trap #9); replaced with "Code's own uncertainty" (Code surfaces what it's least sure about, never speaks as Caleb's judgment). Plain operational role names: Caleb=decision maker / Code=executor / GPT=planner / Claude=sensemaker / Reed=read-only reviewer (no CEO/President roleplay — corrected by GPT). Principle candidate: "no hidden AI meetings without a Caleb-readable briefing." Test sequence: Step 1 manual relay + briefing draft + Reed audit (validates briefing format with Caleb still reading raw). Step 2 Computer Use relay ONLY if briefing format proves trustworthy. Don't test both variables on same first run. — return: [sidequest] LoadBlock (paused in OPEN BRANCHES)
 
 ### 🫧 Cluster E (DONE earlier in queue list — placeholder removed; live cluster work continues with F)
 
