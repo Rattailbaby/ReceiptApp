@@ -24,23 +24,25 @@ This IS the desk: what is on Caleb's working surface right now.
 
 ---
 
-**LAST UPDATED:** 2026-05-20 — Cluster C acknowledged via checkbox (split-view + MAIO + Ctrl+S workflow); archived to SESSION_LOG.md; DONE section cleared
+**LAST UPDATED:** 2026-05-24 — `back to cluster f` trigger; Cluster F restored as ACTIVE for Claude Computer Use relay test; LoadBlock parked as Branch Card
 
 ---
 
 ## ACTIVE
 
-- **[sidequest]** New app setup — Caleb spinning up a separate project on a new Windows desktop with its own Claude Code session. Don't port ARIA governance up-front; let the new project earn pieces by hitting failure modes.
+- **Cluster F — Context drift / staleness reaction round** — Restored 2026-05-24 via `back to cluster f` trigger. Packet committed at `749ad9f` 5 days ago and itself meta-stale relative to current HEAD (`92884ad`) — meta-appropriate since the cluster is about staleness. This cluster is the test bed for the Claude Computer Use relay experiment (see [soc] in OPEN BRANCHES). Next: GPT phases 0-6 (close tabs → window setup → dry run → structure test → Cluster F pass 1 = relay packet to GPT and Reed via Computer Use, Claude responds first in chat, collect 3 independent reactions, return to Code). Code files raw + drafts briefing/recap section in the round file. Caleb reads and decides. Naming flag: "SOP" rejected by Caleb (raw 188); any state-of-play primitive needs Caleb-natural name.
 
 ## OPEN BRANCHES
 
-### 🫧 Cluster F (paused) — Context drift / staleness packet sent, waiting on three independent reactions
+### 🫧 [sidequest] LoadBlock setup (paused 2026-05-24) — Trio adopted, awaiting LBclaude reply + Dex Tk question
 
-- **State:** Packet committed at `749ad9f`. Sent to GPT + Reed + Claude. Awaiting all three independent answers, then mandatory cross-react phase per the Cross-React Always Required candidate.
-- **Changed:** Built with FOUR live validation events from this session (GPT stale-instruction, Reed sandbox staleness, Code wikilink mistake, Reed mid-round staleness gap). Read-at-HEAD candidate already exists — reactions should compound, not duplicate.
-- **Next:** Wait for the three reactions, file verbatim, run cross-react phase, then closing review, then SYNTHESIZE+.
-- **Return to:** Cluster F packet wait — resume when Caleb pastes the three reactions back.
-- **Do not lose:** Naming note in the packet — Caleb rejected "SOP" as a name; any state-of-play primitive needs a Caleb-natural name.
+> Why opened: New Python/Tkinter app to test ARIA primitives on a fresh project from day 1; informs ARIA's "Portable Primitives, Local Shape" through real cross-project friction.
+
+- **State:** Trio adopted (Dex sole committer, Reed drafter, Caleb approves). SESSION_LOG.md created on LoadBlock side. Team protocol committed there. Dex idle, waiting on Caleb response to Tk 8.6 doc-drift SESSION_LOG-line question. LBclaude reply pending on the outside-perspective 5-question fill-in Caleb pasted 2026-05-22.
+- **Changed:** "Portable Primitives, Local Shape" principle emerged from this work (Code+GPT convergence 2026-05-24; attribution corrected in commit `92884ad`). New ARIA vibe traps shared with LoadBlock as awareness only — at-clear ritual NOT pushed (deferred until LoadBlock earns it via real drift events). LoadBlock-Reed signs as `-Reed [LoadBlock]` to disambiguate from ARIA-Reed.
+- **Next:** Answer Dex's Tk 8.6 question. Read LBclaude reply when it lands. Do not push new structure to LoadBlock.
+- **Return to:** When Cluster F test + recap wrap, return here.
+- **Do not lose:** Dex is sole committer; LoadBlock has its own VIBE_CODE_TRAPS.md (awareness adopted, structural at-clear ritual NOT adopted — intentional per the Portable Primitives principle); naming collision with ARIA-Reed handled via project-suffix signatures.
 
 ### 🫧 Cluster E (done — moved to SESSION_LOG)
 
