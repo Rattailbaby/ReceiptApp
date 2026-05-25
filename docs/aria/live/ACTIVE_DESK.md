@@ -24,13 +24,13 @@ This IS the desk: what is on Caleb's working surface right now.
 
 ---
 
-**LAST UPDATED:** 2026-05-24 — Cluster F complete; Cowork Claude established as cross-substrate seat; two insights captured; Reed session still down; surfacing queue to Caleb
+**LAST UPDATED:** 2026-05-25 — corrected Reed state (not a blocker); Cluster E can run now; Cowork Claude memory audit clean
 
 ---
 
 ## ACTIVE
 
-- **Waiting on Reed / deciding next cluster** — Cluster F is fully wrapped. Reed's cloud session is stuck on the violation branch — needs Caleb to restart before Cluster E reaction round can run (both GPT and Reed needed). Computer Use relay experiment deferred per the revised test sequence (manual relay validated first, Computer Use only after briefing format proven — it passed). Cowork Claude is live as the fourth seat (cross-substrate audit role). Next queued cluster is E (Junk Drawer / "why rejected" / GRAVEYARD.md signal). When Reed is back: build Cluster E packet → GPT + Reed reaction round → synthesize → build. While waiting: see QUEUE below for things that don't need Reed.
+- **Ready for Cluster E** — Cluster F fully wrapped. Reed's sandbox is frozen at `9a00d01` on the old setup branch from the 2026-05-20 role-hardening event (42 commits behind origin/main) — but Reed has been working around it cleanly the whole time via `git fetch` + `git show <hash>:file`. Does NOT block Cluster E. Reed can react now. A restart would remove the standing "forget-to-fetch = silent staleness" footgun but is not required. Cowork Claude is live as the fourth seat (cross-substrate audit role), memory audit passed — operating profile written to private memory, no trio-sensitive content found. Next: build Cluster E packet → GPT + Reed reaction round → synthesize → build.
 
 ## OPEN BRANCHES
 
@@ -89,7 +89,7 @@ Concrete future tasks, distinct from PARKED (held aside long-term) and OPEN BRAN
 
 Recently completed threads. Check the box `[x]` in your editor or split-view preview (with Markdown All in One installed) and save with `Ctrl+S` — Code detects the `[x]` on disk and archives the entry to `SESSION_LOG.md`. Acknowledged entries are removed from this section.
 
-- [ ] **Cluster F — Context drift / staleness reaction round** — GPT + Reed reacted independently to the Cluster F packet. Both named the same core problem (AIs sounding confident from stale data). Both picked the same best idea (cold-read test — our files are written for people who remember the context, not for a cold reader). They disagreed on the fix: GPT wanted a `state check` command you type; Reed wanted every response to automatically show "I'm N commits behind." Caleb picked both (Option 3). Three things shipped: (1) `state check` trigger in ACTIVE_DESK PROTOCOL; (2) Read-at-HEAD stamp extended to show the origin-delta; (3) briefing rules for tired-Caleb clarity. Reed audited Code's briefing and caught real bias (Code's summary quietly favored Reed's proposal over GPT's — same Claude substrate). The bias didn't affect Caleb's decision but would have on a pick-one choice. Briefing format now locked with audit step permanent. Cowork Claude joined as the fourth seat (cross-substrate auditor). Two insights from their tool inventory captured to ARIA_IDEAS. Key thing to know: GPT is now the only non-Claude seat in the four-seat trio; three-Claude convergence is a stronger red flag than two-Claude was.
+- [x] **Cluster F — Context drift / staleness reaction round** — GPT + Reed reacted independently to the Cluster F packet. Both named the same core problem (AIs sounding confident from stale data). Both picked the same best idea (cold-read test — our files are written for people who remember the context, not for a cold reader). They disagreed on the fix: GPT wanted a `state check` command you type; Reed wanted every response to automatically show "I'm N commits behind." Caleb picked both (Option 3). Three things shipped: (1) `state check` trigger in ACTIVE_DESK PROTOCOL; (2) Read-at-HEAD stamp extended to show the origin-delta; (3) briefing rules for tired-Caleb clarity. Reed audited Code's briefing and caught real bias (Code's summary quietly favored Reed's proposal over GPT's — same Claude substrate). The bias didn't affect Caleb's decision but would have on a pick-one choice. Briefing format now locked with audit step permanent. Cowork Claude joined as the fourth seat (cross-substrate auditor). Two insights from their tool inventory captured to ARIA_IDEAS. Key thing to know: GPT is now the only non-Claude seat in the four-seat trio; three-Claude convergence is a stronger red flag than two-Claude was.
 
 ## PROTOCOL — triggers, recap framing, design constraints
 
