@@ -188,8 +188,8 @@ Raw 1318 flags "DESK" as not yet a word Caleb naturally says. The file is named 
 
 ## WAITING ON
 
-- Caleb to restart Reed's cloud session (current Reed session is stuck on the violation branch)
-- After Reed online: GPT and Reed for Cluster E reaction round
+- Caleb to decide: Cluster E next, or one Uncrumple product-side action first (per product-side checkpoint in DO NOT LOSE)
+- Reed is NOT blocked — can participate via git fetch + git show workaround
 
 ## RETURN TO
 
