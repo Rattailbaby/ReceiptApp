@@ -93,7 +93,7 @@
       "Inline cleanup logic still exists alongside txNeedsCleanup concept",
       "Clone tool must be removed before release"
     ],
-    "next_step": "ARIA web is the active workstream (docs/aria/web/). docs/aria/web/BUILD_QUEUE.md is the execution queue — READY is empty (all renderer items shipped); the next major thread is the 6-step graph rebuild to currentize ARIA_GRAPH.json. The original Uncrumple flagged-transaction-flow inspection remains parked (see unresolved_threads) — pick it up only if Caleb redirects to app work."
+    "next_step": "ARIA reaction rounds are the active workstream. Next: build Cluster E packet ('why rejected' / GRAVEYARD.md signal — highest-leverage fix so AIs stop re-proposing already-rejected approaches) → GPT + Reed reaction round → synthesize → build. Reed can participate now (sandbox frozen at 9a00d01 but working around it cleanly via git fetch + git show — not a blocker). Cowork Claude capability test (stop hook probe) queued — approved by GPT and Reed, not yet sent to Code. ARIA web graph rebuild (6-step plan in docs/aria/web/BUILD_QUEUE.md) and Uncrumple flagged-transaction flow inspection both remain parked."
   },
 
   "assistant_behavior_clone": {
@@ -513,7 +513,22 @@
     "~50 ⭐ items on the You Should Really Look At These shelf",
     "Pre-Clear Synthesis Window pattern validated empirically — generated the deepest architectural reframings of the session (Idea Compost, Everything-is-a-tool, form-factor-flip, ARIA-already-built)",
     "Block C truncation incident produced Code-as-writer / GPT-as-reviewer role split as durable architecture pattern",
-    "User correction on locking-without-promotion-process accepted (option a): leave LOCKED entry as-is, candidate holds refinements"
+    "User correction on locking-without-promotion-process accepted (option a): leave LOCKED entry as-is, candidate holds refinements",
+    "Cluster B (Branch Cards / ACTIVE_DESK Working Memory Layer) — closed 2026-05-20; GPT and Reed converged on Branch Card schema with 🫧 format; shorthand triggers (park/back/sidequest/soc/+/pt/desk) added to ACTIVE_DESK PROTOCOL; identity-aware recap framing (past-Caleb TO future-Caleb); DONE checkbox cycle validated end-to-end",
+    "Cluster E (Junk Drawer / why-rejected / GRAVEYARD signal) — round closed 2026-05-21 at HEAD 2b12a3a; Junk Drawer built; rejected-approach tracking with signal-it's-coming-back field established",
+    "LoadBlock trio pattern established 2026-05-22 — Dex sole committer, Reed drafter, Caleb approves; both LoadBlock AIs independently surfaced 'rules must live in repo not chat' primitive on day 2",
+    "docs/PORTABLE_PRIMITIVES.md created — tiered reference for ARIA primitives portable to new projects; 'rules in repo not chat' added as Tier 1 entry",
+    "docs/HOW_I_BUILD.md created — Caleb-facing personal playbook from LoadBlock prep work",
+    "Cluster F (Context drift / staleness) reaction round — 2026-05-24; GPT [r30] + Reed [r20] independent reactions; Caleb picked Option 3 (both GPT's state check command AND Reed's origin-delta stamp extension)",
+    "state check trigger added to ACTIVE_DESK PROTOCOL — five-field format: Current / Read / Not read / Stale risk / Next",
+    "Read-at-HEAD stamp extended to include origin-delta: 'Read at HEAD <hash> · origin/main at <hash> · Δ N commits behind' — requires git fetch immediately before computing delta (fetch precondition earned from Cowork Claude honest report)",
+    "Briefing format validated — Code plain-language briefing of Cluster F round: first draft failed Caleb-readable test (too jargon-heavy), rewrite passed; briefing rules locked into ACTIVE_DESK PROTOCOL",
+    "Reed [r21] bias audit caught Code's pro-Claude-substrate tilt in briefing synthesis — Code's summary quietly favored Reed's proposal (same substrate) over GPT's; concrete fixes added to briefing rules; audit step declared permanent",
+    "Cowork Claude established as fourth seat 2026-05-24 — role: tool-using executor + cross-substrate auditor; catches Claude-substrate-wide convergence that Reed cannot catch; three of four seats now Claude-substrate (Code, Reed, Cowork); GPT is lone non-Claude",
+    "Cowork Claude memory audit passed 2026-05-25 — no trio-sensitive content in private memory; operating profile written (user_profile.md, feedback_communication.md, feedback_workflow.md)",
+    "docs/aria/COWORK_BRIEF.md created — lean operational brief for Cowork sessions (seat map, tool routing, AHK hotkeys, known bugs, stop hook probe text, key file paths, safety rules)",
+    "docs/aria/COWORK_CLAUDE_GROUNDING.md updated — now points to COWORK_BRIEF.md for operational content; contains Reed's comprehensive settings block for Cowork's settings field",
+    "Reed state corrected 2026-05-25 — sandbox frozen at 9a00d01 (42 commits behind) on old setup branch from 2026-05-20 role-hardening event; working around cleanly via git fetch + git show; does NOT block Cluster E or reaction rounds"
   ],
 
   "unresolved_threads": [
