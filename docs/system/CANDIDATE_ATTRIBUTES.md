@@ -1867,6 +1867,46 @@ Implemented as HANDOFF COMMAND. "close session" alias was dropped — only "hand
 [2026-05-07] — Documentation confidence system as signature UX — MOVED to docs/system/ROADMAP.md (2026-05-09)
 This was a product feature idea, not a system rule. Per Claude pressure-test, it doesn't belong in CANDIDATE_ATTRIBUTES which is for behavior rules awaiting validation. Saved Ideas — Transaction Management category.
 
+---
+
+### Candidate: Simplified repo-grounded handoff flow
+Status: Pending Review — do NOT change CLAUDE.md or LOCKED_ATTRIBUTES until validated
+Surfaced: 2026-05-25 (GPT proposal, caught by Caleb as unvalidated — Convergence Trap + rules-in-chat drift)
+
+Observation:
+In the 2026-05-24/25 handoff discussion, the repo-grounded flow worked cleanly without
+running HANDOFF_GENERATOR.md: Code updated ACTIVE_DESK / CURRENT_HANDOFF / SESSION_LOG,
+committed and pushed, reported HEAD + status, and fresh AIs were expected to read repo
+and state-check. No clone packet was generated and no context appeared to be lost.
+
+Proposed simplified default:
+  repo update → commit/push → HEAD/status report → fresh AI reads repo → state check → resume
+
+Generator role if this promotes:
+HANDOFF_GENERATOR.md becomes a fallback / heavy-session tool only, used when:
+- session was long or multi-day
+- many sidequests or role changes occurred
+- repo files may disagree with each other
+- Caleb is overloaded and needs one launch packet
+Not deleted. Demoted from mandatory to optional.
+
+Conflict to resolve before promoting:
+- LOCKED_ATTRIBUTES.md section 16 (HANDOFF GENERATOR SCHEMA) currently treats generator as required
+- HANDOFF_RECEIVER.md step 2 still calls generator mandatory
+- Both need explicit revision with user approval before simplified flow can be locked
+
+Validation needed:
+1. Run at least one more real handoff using simplified flow
+2. Confirm fresh GPT/Cowork/Reed resume correctly from repo + state check alone
+3. Confirm no important context was lost without the generator
+4. Then bring to candidate review: promote, revise, or reject
+
+Warning — what almost went wrong:
+GPT proposed this simplified flow in chat. Code was about to rewrite CLAUDE.md immediately.
+Caleb caught it. The flow looked clean but was not validated — that is the Convergence Trap
+plus rules-in-chat drift. The right move was candidate, not replacement.
+Do not repeat: repo-grounded simplicity is compelling but has not been stress-tested yet.
+
 ## Rejected
 
 (none)
