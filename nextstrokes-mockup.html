@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>NextStrokes — Editor Mockup</title>
+<style>
+  :root {
+    --amber: #f59e0b;
+    --green: #22c55e;
+    --bg: #09090b;
+    --panel: #18181b;
+    --panel2: #27272a;
+    --border: #3f3f46;
+    --text: #f4f4f5;
+    --muted: #a1a1aa;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+    font-size: 14px;
+  }
+
+  /* Header */
+  header {
+    height: 44px;
+    background: var(--panel);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    padding: 0 16px;
+    gap: 12px;
+    flex-shrink: 0;
+  }
+  header .brand { color: var(--amber); font-weight: 700; font-size: 15px; }
+  header .proj { color: var(--muted); font-size: 13px; }
+
+  /* Coach bar */
+  .coach {
+    background: var(--panel2);
+    border-bottom: 1px solid var(--border);
+    padding: 8px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    flex-shrink: 0;
+  }
+  .coach .reason { font-size: 13px; }
+  .coach .reason b { color: var(--amber); }
+  .coach .critique { font-size: 12px; color: var(--muted); }
+  .coach .working { font-size: 12px; color: var(--green); }
+  .coach .working b { font-weight: 600; }
+
+  /* Main row */
+  .main { display: flex; flex: 1; overflow: hidden; }
+
+  /* Panels */
+  aside {
+    background: var(--panel);
+    overflow-y: auto;
+    flex-shrink: 0;
+    padding: 10px;
+  }
+  aside.left { width: 200px; border-right: 1px solid var(--border); }
+  aside.right { width: 232px; border-left: 1px solid var(--border); }
+
+  .label {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin: 4px 2px 8px;
+  }
+  .sublabel { font-size: 12px; color: var(--muted); margin: 6px 2px 4px; }
+
+  .btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    padding: 7px 8px;
+    border-radius: 6px;
+    background: transparent;
+    border: none;
+    color: var(--text);
+    font-size: 13px;
+    text-align: left;
+    cursor: pointer;
+    transition: background 0.12s;
+  }
+  .btn:hover { background: var(--panel2); }
+  .btn.primary {
+    background: var(--amber);
+    color: #000;
+    font-weight: 700;
+    justify-content: center;
+    margin: 4px 0;
+  }
+  .btn.primary:hover { background: #fbbf24; }
+  .btn .ico { font-size: 15px; }
+  .btn.dim { color: #52525b; cursor: not-allowed; }
+
+  .divider { border-top: 1px solid var(--border); margin: 8px 0; }
+
+  /* Canvas */
+  main.canvas {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #050506;
+    overflow: hidden;
+    padding: 16px;
+  }
+  .artwrap {
+    position: relative;
+    max-width: 100%;
+    max-height: 100%;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.6);
+    border-radius: 2px;
+  }
+  svg.art { display: block; max-width: 100%; max-height: 78vh; height: auto; border-radius: 2px; }
+
+  /* Right panel controls */
+  .section { margin-bottom: 14px; }
+  .ctl { display: flex; flex-direction: column; gap: 3px; margin-bottom: 8px; }
+  .ctl .row { display: flex; justify-content: space-between; font-size: 12px; color: #d4d4d8; }
+  .ctl .row span:last-child { color: var(--muted); }
+  input[type=range] { width: 100%; accent-color: var(--amber); height: 4px; }
+  select {
+    width: 100%;
+    background: var(--panel2);
+    border: 1px solid var(--border);
+    color: var(--text);
+    border-radius: 5px;
+    padding: 5px 8px;
+    font-size: 13px;
+  }
+  .toggle-row { display: flex; align-items: center; justify-content: space-between; margin-bottom: 7px; font-size: 13px; color: #d4d4d8; }
+  .switch { width: 36px; height: 20px; border-radius: 999px; background: #52525b; position: relative; cursor: pointer; flex-shrink: 0; }
+  .switch.on { background: var(--amber); }
+  .switch .knob { position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 999px; background: #fff; transition: transform 0.15s; }
+  .switch.on .knob { transform: translateX(16px); }
+
+  .sun {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1;
+    background: var(--panel2);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    overflow: hidden;
+  }
+  .sun .hint { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: #52525b; font-size: 11px; }
+  .sun .icon { position: absolute; font-size: 18px; transform: translate(-50%,-50%); }
+
+  /* Timeline */
+  .timeline {
+    height: 66px;
+    background: var(--panel);
+    border-top: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0 14px;
+    flex-shrink: 0;
+    overflow-x: auto;
+  }
+  .timeline .journey { font-size: 11px; color: #71717a; flex-shrink: 0; margin-right: 4px; }
+  .chip {
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    padding: 5px 10px;
+    border-radius: 6px;
+    background: var(--panel2);
+    font-size: 11px;
+    color: #d4d4d8;
+    cursor: pointer;
+    border: none;
+  }
+  .chip.active { background: #b45309; color: #fff; }
+  .chip .em { font-size: 15px; }
+  .chip .nm { max-width: 78px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+  .selstroke {
+    background: var(--panel2);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 8px;
+    margin-top: 4px;
+  }
+  .selstroke .note { font-style: italic; color: var(--muted); font-size: 12px; margin-bottom: 6px; }
+  .del { width: 100%; margin-top: 6px; background: #7f1d1d; color: #fecaca; border: none; border-radius: 5px; padding: 6px; font-size: 12px; cursor: pointer; }
+  .swatch { width: 100%; height: 26px; border-radius: 5px; border: 1px solid var(--border); }
+</style>
+</head>
+<body>
+
+  <header>
+    <span class="brand">NextStrokes</span>
+    <span class="proj">self-portrait-wip.jpg</span>
+  </header>
+
+  <!-- Coach bar -->
+  <div class="coach">
+    <div class="reason"><b>Coach:</b> The focal area lacks clear light direction — these strokes reinforce the upper-left light source and push mid-tones back.</div>
+    <div class="critique">Critique: Focal point is reading well; background is competing for attention. Don't touch the hands or the lower-right shadow mass.</div>
+    <div class="working"><b>What's working — leave alone:</b> The hands and lower-right shadow mass read well — leave them.</div>
+  </div>
+
+  <div class="main">
+
+    <!-- LEFT PANEL -->
+    <aside class="left">
+      <div class="label">Tools</div>
+      <button class="btn"><span class="ico">📷</span> Upload Photo</button>
+      <button class="btn"><span class="ico">🔄</span> Re-sync (I Painted It)</button>
+      <div class="divider"></div>
+
+      <button class="btn primary"><span class="ico">✨</span> What's Next?</button>
+
+      <div class="sublabel">Quick layers</div>
+      <button class="btn"><span class="ico">🎨</span> One Color Layer</button>
+      <button class="btn"><span class="ico">☀️</span> Light Layer</button>
+      <button class="btn"><span class="ico">🌑</span> Dark Layer</button>
+      <button class="btn"><span class="ico">💥</span> Accent Layer</button>
+      <div class="divider"></div>
+
+      <button class="btn"><span class="ico">↩️</span> Undo Last</button>
+      <button class="btn"><span class="ico">💾</span> Save Project</button>
+      <button class="btn"><span class="ico">⬇️</span> Export PNG</button>
+    </aside>
+
+    <!-- CANVAS -->
+    <main class="canvas">
+      <div class="artwrap">
+        <svg class="art" viewBox="0 0 520 660" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="bg" cx="60%" cy="22%" r="90%">
+              <stop offset="0%" stop-color="#3a3326"/>
+              <stop offset="45%" stop-color="#2a2c28"/>
+              <stop offset="100%" stop-color="#15171a"/>
+            </radialGradient>
+            <radialGradient id="face" cx="50%" cy="40%" r="70%">
+              <stop offset="0%" stop-color="#9c6b3f"/>
+              <stop offset="55%" stop-color="#6e4528"/>
+              <stop offset="100%" stop-color="#3e2616"/>
+            </radialGradient>
+            <linearGradient id="ray" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#7a5a38" stop-opacity="0.5"/>
+              <stop offset="100%" stop-color="#7a5a38" stop-opacity="0"/>
+            </linearGradient>
+            <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" result="n"/><feColorMatrix in="n" type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope="0.06"/></feComponentTransfer><feComposite operator="over" in2="SourceGraphic"/></filter>
+          </defs>
+
+          <!-- canvas / painting base -->
+          <rect width="520" height="660" fill="url(#bg)"/>
+          <!-- light rays from upper-right -->
+          <g opacity="0.55">
+            <path d="M520 40 L120 250 L130 270 Z" fill="url(#ray)"/>
+            <path d="M520 70 L100 320 L112 345 Z" fill="url(#ray)"/>
+            <path d="M520 110 L120 400 L132 425 Z" fill="url(#ray)"/>
+            <path d="M520 160 L150 470 L162 498 Z" fill="url(#ray)"/>
+          </g>
+          <!-- head -->
+          <ellipse cx="300" cy="360" rx="120" ry="150" fill="url(#face)"/>
+          <!-- neck/shoulder -->
+          <path d="M250 480 Q300 540 380 560 L420 660 L180 660 L210 520 Z" fill="#4a2c19"/>
+          <!-- shadow side -->
+          <path d="M300 220 Q420 280 400 460 Q360 520 320 510 Q360 380 300 220Z" fill="#2c1a0f" opacity="0.55"/>
+          <!-- eyes hint -->
+          <ellipse cx="262" cy="345" rx="16" ry="7" fill="#1c130c"/>
+          <ellipse cx="338" cy="345" rx="16" ry="7" fill="#1c130c"/>
+          <rect width="520" height="660" fill="#000" opacity="0.04" filter="url(#rough)"/>
+          <!-- subtle frame -->
+          <rect x="6" y="6" width="508" height="648" fill="none" stroke="#000" stroke-opacity="0.35" stroke-width="12"/>
+
+          <!-- ===== STROKE OVERLAY (the suggested next layer) ===== -->
+          <g>
+            <!-- forehead light plane -->
+            <ellipse cx="300" cy="250" rx="46" ry="9" fill="#C58A32" opacity="0.85" transform="rotate(-18 300 250)"/>
+            <!-- brow -->
+            <ellipse cx="262" cy="318" rx="34" ry="7" fill="#C58A32" opacity="0.8" transform="rotate(-10 262 318)"/>
+            <ellipse cx="338" cy="316" rx="30" ry="7" fill="#C58A32" opacity="0.8" transform="rotate(8 338 316)"/>
+            <!-- nose bridge -->
+            <ellipse cx="300" cy="370" rx="34" ry="8" fill="#C58A32" opacity="0.82" transform="rotate(-72 300 370)"/>
+            <!-- cheek light (selected) -->
+            <ellipse cx="252" cy="400" rx="40" ry="9" fill="#C58A32" opacity="0.85" transform="rotate(24 252 400)"
+                     stroke="#fff" stroke-width="2.5"/>
+            <!-- jaw -->
+            <ellipse cx="300" cy="470" rx="38" ry="8" fill="#C58A32" opacity="0.78" transform="rotate(-6 300 470)"/>
+            <!-- low-confidence (dashed/faded) -->
+            <ellipse cx="190" cy="540" rx="34" ry="8" fill="none" stroke="#C58A32" stroke-width="2.5"
+                     stroke-dasharray="6 4" opacity="0.5" transform="rotate(40 190 540)"/>
+          </g>
+        </svg>
+
+        <!-- tiny floating tag for the selected stroke -->
+      </div>
+    </main>
+
+    <!-- RIGHT PANEL -->
+    <aside class="right">
+      <div class="section">
+        <div class="label">Stroke Settings</div>
+        <div class="ctl"><div class="row"><span>Count</span><span>6</span></div><input type="range" min="2" max="20" value="6"></div>
+        <div class="ctl"><div class="row"><span>Width</span><span>34</span></div><input type="range" min="4" max="60" value="34"></div>
+        <div class="ctl"><div class="row"><span>Opacity</span><span>85%</span></div><input type="range" min="10" max="100" value="85"></div>
+      </div>
+
+      <div class="section">
+        <div class="label">Brush</div>
+        <select><option>Flat</option><option>Round</option><option>Fan</option><option>Knife</option><option>Dry Brush</option></select>
+      </div>
+
+      <div class="section">
+        <div class="label">Medium</div>
+        <select><option>Acrylic</option><option>Oils</option><option>Gouache</option><option>Pencil</option><option>Digital</option></select>
+      </div>
+
+      <div class="section">
+        <div class="label">Options</div>
+        <div class="toggle-row"><span>Squint / Value mode</span><div class="switch"><div class="knob"></div></div></div>
+        <div class="toggle-row"><span>Show overlay</span><div class="switch on"><div class="knob"></div></div></div>
+        <div class="toggle-row"><span>One color only</span><div class="switch"><div class="knob"></div></div></div>
+        <div class="toggle-row"><span>One thing at a time</span><div class="switch"><div class="knob"></div></div></div>
+      </div>
+
+      <div class="section">
+        <div class="label">Light Direction</div>
+        <div class="sun"><div class="hint">click to set light</div><div class="icon" style="left:78%;top:20%">☀️</div></div>
+      </div>
+
+      <div class="section">
+        <div class="label">Selected Stroke</div>
+        <div class="selstroke">
+          <div class="note">"cheek light plane"</div>
+          <div class="ctl"><div class="row"><span>Color</span></div><div class="swatch" style="background:#C58A32"></div></div>
+          <div class="ctl"><div class="row"><span>Width</span><span>80</span></div><input type="range" min="10" max="200" value="80"></div>
+          <div class="ctl"><div class="row"><span>Opacity</span><span>85%</span></div><input type="range" min="10" max="100" value="85"></div>
+          <div class="ctl"><div class="row"><span>Angle</span><span>24°</span></div><input type="range" min="-90" max="90" value="24"></div>
+          <button class="del">Delete stroke</button>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- TIMELINE -->
+  <div class="timeline">
+    <span class="journey">Journey</span>
+    <button class="chip"><span class="em">📷</span><span class="nm">1. Start photo</span></button>
+    <button class="chip"><span class="em">🖌️</span><span class="nm">2. Dark masses</span></button>
+    <button class="chip"><span class="em">🖌️</span><span class="nm">3. Cool shadows</span></button>
+    <button class="chip active"><span class="em">🖌️</span><span class="nm">4. Warm Ochre Light</span></button>
+  </div>
+
+</body>
+</html>
